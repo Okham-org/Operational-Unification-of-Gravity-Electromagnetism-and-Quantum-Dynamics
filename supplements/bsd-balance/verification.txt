@@ -1,0 +1,164 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked PlateSource
+Checked FluxPairs
+Checked Symmetry
+Checked InternalClock
+Checked Exchange
+Checked Localization
+Checked ActionCore
+Checked RelSchrodinger
+Checked Qubit
+Checked SourceODE
+Checked RelEinstein
+Checked HilbertMatter
+Checked GravityFlow
+Checked Backreaction
+Checked FreeCoefficients
+Checked MaxwellXYZ
+Checked Stress
+Checked Radiation
+Checked Geometry
+Checked EinsteinFlow
+Checked Sectors
+Checked Rotate
+Checked SectorQuantum
+Checked CurvedMaxwell
+Checked DynamicMaxwell
+Checked LocalFields
+Checked HilbertEM
+Checked SectorStress
+Checked Stationary
+Checked TotalStress
+Checked FreeBalance
+Checked Principios.Records
+Checked Modelos
+Checked AnchorCore
+Checked CoupledAnchor
+Checked PhaseResponse
+Checked FreePhase
+Checked ScaleBalance
+Checked ScaleData
+Checked LocalScale
+Checked Exterior
+Checked NewtonClock
+Checked NewtonBridge
+Checked ActionDensity
+Checked FieldCalibration
+Checked CurvatureScale
+Checked JointScale
+Checked PhysicalSlope
+Checked JointInverse
+Checked CrossOrbit
+Checked FluxClosure
+Checked ClockSpacing
+Checked StaticRoute
+Checked JointTests
+Checked Comparison
+Checked QuantumScale
+Checked FringeBridge
+Checked Forecast
+Checked FieldBridge
+Checked StaticField
+Checked JointProtocol
+Checked GainTest
+Checked Periods
+Checked PlateAudit
+Checked PlateLink
+Checked FieldExistence
+Checked ResponseLaw
+Checked PacketResponse
+Checked ClockFlux
+Checked ClockPower
+Checked ClockCountermodels
+Checked TrialBridge
+Checked RadialGravity
+Checked ThreeRadii
+Checked ResponseNetwork
+Checked ClockSimilarity
+Checked OperationalModels
+Checked ResponseClosure
+Checked ClockSelection
+Checked MatchedSource
+Checked SharedBudget
+Checked CommonWork
+Checked ThreeRoutes
+Checked ExchangeSpan
+Checked CompositionLimits
+Checked Conductor389
+Checked TraceObstruction
+Checked TraceLattice
+Checked Mellin389
+Checked Multipliers
+Checked Operational389
+Checked LocalAnchor
+Checked LevelBridge
+Checked Separation
+Checked Sharp389
+Checked TwistBalance
+Checked SpectralAnchor
+Checked Cross389
+Checked Full389
+'Operational389.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational389.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational389.raw_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational389.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational389.indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational389.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational389.nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalAnchor.bridge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalAnchor.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalAnchor.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalAnchor.sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalAnchor.freedom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalAnchor.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.contrasts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.contrast_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.integer_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.repeat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.identify_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LevelBridge.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.enclose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.next_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sharp389.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.recompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.composed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.center_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwistBalance.at97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.scale_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.mod97' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectralAnchor.integral_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.one_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.proposals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cross389.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.accounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.enclose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.direct_excludes_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.next_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Full389.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 99 modules, 63 new theorems.

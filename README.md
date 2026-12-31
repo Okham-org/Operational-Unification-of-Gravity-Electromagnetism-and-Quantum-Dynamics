@@ -6,6 +6,8 @@
 
 [Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
+[Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md)
+
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
 The paper follows this prediction from the source to the detector. It also examines feedback in a coupled model, where the quantum state contributes to the current and stress that generate the fields governing its evolution. Gravity remains classical in that model. The three starting postulates leave the physical action and coupling constants open.
@@ -32,9 +34,15 @@ $$
 
 The [supplement on gravitational coupling](supplements/gravity-necessity/README.md) constructs two cases with the same field solution, net transfer and first clock reading. Only one admits a common coupling. The second clock reading distinguishes them. The three operational requirements alone therefore leave the field and source responses free to differ.
 
-For any finite number of sectors, an [exact criterion](supplements/gravity-necessity/ExchangeSpan.lean#L143) characterizes when an additional weighted balance forces equal couplings. The [field calculation](supplements/gravity-necessity/FieldTransfer.lean#L42) identifies an initial exchange between field and spin and derives the correction for expansion. A physical exchange connecting this preparation to the static source and the independent justification of the weighted balance remain open.
+For any finite number of sectors, an [exact criterion](supplements/gravity-necessity/ExchangeSpan.lean#L143) characterizes when an additional weighted balance forces equal couplings. The [field calculation](supplements/gravity-necessity/FieldTransfer.lean#L42) identifies an initial exchange between field and spin and derives the correction for expansion. Applying this criterion requires a second exchange involving the receiver and a physical reason for the weighted balance.
 
 [Download the standalone ZIP](Gravity_Three_Routes_Necessity.zip) · [Two synthetic trials](supplements/gravity-necessity/controls.txt) · [Lean audit of 88 new theorems](supplements/gravity-necessity/verification.txt) · [31 related questions and comparisons](supplements/gravity-necessity/README.md#5-comparisons-and-open-questions)
+
+### What reaches the source?
+
+The [source and radiation study](supplements/source-exchange/README.md) derives a weighted balance from the propagation of geometric constraints. A second argument uses a common local radiation rule and an absorbing shell. If the shell receives positive net energy under those hypotheses, the [field and shell coefficients must agree](supplements/source-exchange/Joined.lean#L19). Their absolute scale remains free. In a synthetic control two different source responses produce the same clock readings when only half the emitted energy reaches one receiver. The proposed comparison needs a separate record of the energy received.
+
+[Download the exchange ZIP](Source_Exchange_and_Weighted_Balance.zip) · [Pulse and loss controls](supplements/source-exchange/controls.txt) · [Lean audit of 135 new theorems](supplements/source-exchange/verification.txt)
 
 ## Find a result
 
@@ -45,8 +53,10 @@ Pages 1–5 map the argument. Sections 21.3–21.3.8 (starting on p. 272) collec
 | What fixes the power of the clock rate? | §§16.10.3–16.10.10 | [Response theorem and counterexamples](source/response/README.md) |
 | Could a field and spin experiment predict a clock reading? | §§17.36–17.36.3, 19.3.2–19.3.5, F.1–F.2 | [Field and clock comparison](source/joint/README.md) |
 | What would force the three gravitational estimates to agree? | Supplement to §§2, 17.10.2, 17.36 and 19.3.4 | [Counterexample](supplements/gravity-necessity/ThreeRoutes.lean#L145) · [Conditional criterion](supplements/gravity-necessity/ExchangeSpan.lean#L143) |
+| What changes if the source receives only part of the energy? | Extension of §19.3.4 | [Losses](supplements/source-exchange/Leakage.lean) · [Pulse calculation](supplements/source-exchange/Joined.lean#L114) |
 | Can a mixed phase identify a gravitational mediator? | F.3 | [Pure state criterion](source/response/BranchTest.lean) |
 | How do arithmetic comparisons constrain a scale? | B.1.1–B.1.3 | [Regulator](source/response/MathComparison.lean) · [Finite reflection test](source/response/ReflectionCheck.lean) |
+| Can weighted balance fix the coefficient for 389a1? | Extension of Appendix B.1 | [Joint test](supplements/bsd-balance/Cross389.lean#L30) · [Working precision](supplements/bsd-balance/Full389.lean#L74) |
 | How do curvature and relative clock rates constrain the interference signal? | §§16.27, 17.4–17.8 | [Curvature](source/extension/CurvatureFamily.md) · [Interference](source/interference/README.md) |
 | What would a measurement of Newton’s constant require? | §§17.32.1, 17.35 | [Calibration](source/normalization/README.md) · [Precision](source/precision/README.md) |
 | When does energy conservation determine how a transfer is shared? | §§6.6–6.8, 17.3 | [Rational systems and controls](source/exchange/README.md) |
@@ -71,6 +81,14 @@ The [follow-up supplement](supplements/bsd-exactness/README.md) separates two re
 
 [Download the reproducible ZIP](BSD_389_Exactness_and_Sha.zip) · [Audit of 86 new theorems and 52 prerequisites](supplements/bsd-exactness/verification.txt)
 
+### Does the same balance fix the arithmetic scale?
+
+The [weighted balance study](supplements/bsd-balance/README.md) asks whether internal exchanges determine the ratio $D=L''(E,1)/(2\Omega_E\operatorname{Reg}(E))$. The normalized weights agree, yet all internal transfers are insensitive to their common factor. [Two different positive scalars](supplements/bsd-balance/Full389.lean#L74) satisfy the model and the numerical bounds even before display rounding. They are alternatives for the stated constraints. They do not assign two values to the actual curve.
+
+The [denominator criterion](supplements/bsd-balance/Full389.lean#L54) gives a precise arithmetic target that would imply $D=1$. The required integrality has yet to be established independently. This argument proves neither the exact coefficient nor the triviality of the Tate–Shafarevich group.
+
+[Download the balance ZIP](BSD_389_Weighted_Balance.zip) · [Numerical controls](supplements/bsd-balance/controls.txt) · [Lean audit of 63 new theorems](supplements/bsd-balance/verification.txt)
+
 ## Run a first check
 
 The [source directory](source/) matches the main 0.25 source archive. Each supplement has its own manifest. The quick checks below need Git and Python 3.10 or later with its standard library. The numerical and formal tests run without OKHAM services.
@@ -83,6 +101,8 @@ sha256sum --quiet -c SHA256SUMS
 (cd supplements/bsd-exactness && sha256sum --quiet -c SHA256SUMS)
 (cd supplements/equations && sha256sum --quiet -c SHA256SUMS)
 (cd supplements/gravity-necessity && sha256sum --quiet -c SHA256SUMS && python3 -I -B check.py)
+(cd supplements/source-exchange && sha256sum --quiet -c SHA256SUMS && python3 -I -B check.py)
+(cd supplements/bsd-balance && sha256sum --quiet -c SHA256SUMS && python3 -I -B checks.py)
 cd source
 sha256sum --quiet -c SHA256SUMS
 python3 -B interference/checks.py

@@ -1,0 +1,238 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked PlateSource
+Checked FluxPairs
+Checked Symmetry
+Checked InternalClock
+Checked Exchange
+Checked Localization
+Checked ActionCore
+Checked RelSchrodinger
+Checked Qubit
+Checked SourceODE
+Checked RelEinstein
+Checked HilbertMatter
+Checked GravityFlow
+Checked Backreaction
+Checked FreeCoefficients
+Checked MaxwellXYZ
+Checked Stress
+Checked Radiation
+Checked Geometry
+Checked EinsteinFlow
+Checked Sectors
+Checked Rotate
+Checked SectorQuantum
+Checked CurvedMaxwell
+Checked DynamicMaxwell
+Checked LocalFields
+Checked HilbertEM
+Checked SectorStress
+Checked Stationary
+Checked TotalStress
+Checked FreeBalance
+Checked Principios.Records
+Checked Modelos
+Checked AnchorCore
+Checked CoupledAnchor
+Checked PhaseResponse
+Checked FreePhase
+Checked ScaleBalance
+Checked ScaleData
+Checked LocalScale
+Checked Exterior
+Checked NewtonClock
+Checked NewtonBridge
+Checked ActionDensity
+Checked FieldCalibration
+Checked CurvatureScale
+Checked JointScale
+Checked PhysicalSlope
+Checked JointInverse
+Checked CrossOrbit
+Checked FluxClosure
+Checked ClockSpacing
+Checked StaticRoute
+Checked JointTests
+Checked Comparison
+Checked QuantumScale
+Checked FringeBridge
+Checked Forecast
+Checked FieldBridge
+Checked StaticField
+Checked JointProtocol
+Checked GainTest
+Checked Periods
+Checked PlateAudit
+Checked PlateLink
+Checked ResponseLaw
+Checked PacketResponse
+Checked ClockFlux
+Checked ClockPower
+Checked ClockCountermodels
+Checked TrialBridge
+Checked RadialGravity
+Checked ThreeRadii
+Checked ResponseNetwork
+Checked ClockSimilarity
+Checked OperationalModels
+Checked ResponseClosure
+Checked ClockSelection
+Checked MatchedSource
+Checked FieldExistence
+Checked SharedBudget
+Checked CommonWork
+Checked BoundaryTest
+Checked ThreeRoutes
+Checked ExchangeSpan
+Checked FourReadings
+Checked FieldTransfer
+Checked BeamScale
+Checked ComovingSource
+Checked GeometricBalance
+Checked CompositionLimits
+Checked Incoming
+Checked ReceivingShell
+Checked AnyDirection
+Checked Leakage
+Checked RadiationMix
+Checked PulseBridge
+Checked ShellWindow
+Checked Joined
+Checked StaticEnds
+Checked Precision
+'BeamScale.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamScale.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamScale.endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamScale.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamScale.ratio_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamScale.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BeamScale.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.radiant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.total_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.pressure_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.initial_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.power_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.supported_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.path_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ComovingSource.volume_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.with_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.vacuum_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.flrw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.defect_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.endpoints_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricBalance.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.parallel_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.rebracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.cell_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.portions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.two_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.full_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.crossing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositionLimits.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.inverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.metric_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.trace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.dtr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.radial_vv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.divergence_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.ricci_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.scalar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incoming.tensor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.jump_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.dominant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.density_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.continuity_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.static_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.strict_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReceivingShell.local_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.null_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.proper_rotations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.diagonalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.four_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnyDirection.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.scans_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.false_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Leakage.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.null_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.directed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.skew_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.skew_beam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationMix.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.oblique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.dust_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.read_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.rate_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseBridge.match_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellWindow.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellWindow.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShellWindow.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joined.arbitrary_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joined.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joined.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joined.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Joined.free_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.on_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.after_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.continuous_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StaticEnds.observed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Precision.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Precision.six_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Precision.diagnostic' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 101 modules, 135 new theorems.

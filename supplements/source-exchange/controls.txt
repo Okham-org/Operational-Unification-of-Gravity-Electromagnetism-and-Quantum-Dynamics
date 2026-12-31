@@ -1,0 +1,8 @@
+12 rays, density 12, exact second moment diag(12,4,4,4)
+Nonadditive response, isotropic slope 1, beam slope 2, opposite-pair gap 4
+Synthetic pulse, 1001 points on [0,T] and two exterior points, T=128
+   k  eta   pair  clk/sent clk/recv    spacing  max|H-px|  min(s-|P|)
+ 1.0  1.0  1.000     1.000    1.000   6.464102  0.0000e+00  1.2734e-03
+ 2.0  1.0  2.000     2.000    2.000   3.097168  3.4217e-05  6.3280e-04
+ 2.0  0.5  2.000     1.000    2.000   6.464102  1.1927e-05  6.3670e-04
+Identical clock scans can conceal different pair responses. PASS
