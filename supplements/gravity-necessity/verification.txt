@@ -1,0 +1,177 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked PlateSource
+Checked FluxPairs
+Checked Symmetry
+Checked InternalClock
+Checked Exchange
+Checked Localization
+Checked ActionCore
+Checked RelSchrodinger
+Checked Qubit
+Checked SourceODE
+Checked RelEinstein
+Checked HilbertMatter
+Checked GravityFlow
+Checked Backreaction
+Checked FreeCoefficients
+Checked MaxwellXYZ
+Checked Stress
+Checked Radiation
+Checked Geometry
+Checked EinsteinFlow
+Checked Sectors
+Checked Rotate
+Checked SectorQuantum
+Checked CurvedMaxwell
+Checked DynamicMaxwell
+Checked LocalFields
+Checked HilbertEM
+Checked SectorStress
+Checked Stationary
+Checked TotalStress
+Checked FreeBalance
+Checked Principios.Records
+Checked Modelos
+Checked AnchorCore
+Checked CoupledAnchor
+Checked PhaseResponse
+Checked FreePhase
+Checked ScaleBalance
+Checked ScaleData
+Checked LocalScale
+Checked Exterior
+Checked NewtonClock
+Checked NewtonBridge
+Checked ActionDensity
+Checked FieldCalibration
+Checked CurvatureScale
+Checked JointScale
+Checked PhysicalSlope
+Checked JointInverse
+Checked CrossOrbit
+Checked FluxClosure
+Checked ClockSpacing
+Checked StaticRoute
+Checked JointTests
+Checked Comparison
+Checked QuantumScale
+Checked FringeBridge
+Checked Forecast
+Checked FieldBridge
+Checked StaticField
+Checked JointProtocol
+Checked GainTest
+Checked Periods
+Checked PlateAudit
+Checked PlateLink
+Checked ResponseLaw
+Checked PacketResponse
+Checked ClockFlux
+Checked ClockPower
+Checked ClockCountermodels
+Checked TrialBridge
+Checked RadialGravity
+Checked ThreeRadii
+Checked ResponseNetwork
+Checked ClockSimilarity
+Checked OperationalModels
+Checked ResponseClosure
+Checked ClockSelection
+Checked MatchedSource
+Checked FieldExistence
+Checked SharedBudget
+Checked CommonWork
+Checked BoundaryTest
+Checked ThreeRoutes
+Checked ExchangeSpan
+Checked FourReadings
+Checked FieldTransfer
+'MatchedSource.fixed_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.energy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.contrast_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.contrast_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.realize_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.support_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MatchedSource.realize_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldExistence.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldExistence.local_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldExistence.mode_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldExistence.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldExistence.retime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldExistence.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBudget.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBudget.reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBudget.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBudget.split_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBudget.one_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBudget.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.affine_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.total_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.bounded_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.bounded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.one_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.work_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.by_total_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.split_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.two_exchanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.reciprocal_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.symmetry_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.quadrant_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonWork.flux_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.area_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.fixed_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.from_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.detection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundaryTest.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.clock_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.agreed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.operational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.label_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.swap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRoutes.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.total_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeSpan.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourReadings.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourReadings.iff_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourReadings.perturb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourReadings.tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourReadings.beyond_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.initial_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldTransfer.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 87 modules, 88 new theorems.

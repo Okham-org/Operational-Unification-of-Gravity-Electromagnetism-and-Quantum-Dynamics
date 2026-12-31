@@ -1,0 +1,7 @@
+Synthetic K values, spacings in periods and compactness
+K_Phi     K_pair    K_clock   P1         P2_pred   P2_model  Z_pred    Z_model
+1.000000  1.000000  1.000000  16.485281  6.464102  6.464102  0.200000  0.200000
+1.000000  2.000000  2.000000  16.485281  6.464102  3.097168  0.200000  0.300000
+Exchange rows u, v. Weighted residuals at g = (1, 3/4, 1/2) are 0 1/4
+u + 2v = (1, 0, -1). Error bound for first minus third weight is err_u + 2 err_v.
+Four readings. 80 quadratic controls passed. Cubic residuals are 0 and -9.

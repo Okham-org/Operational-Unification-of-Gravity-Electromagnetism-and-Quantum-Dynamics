@@ -4,7 +4,7 @@
 
 [Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Preprint 0.25 · 31 December 2026 · 321 pages · Not peer reviewed
 
-[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
+[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
@@ -28,6 +28,14 @@ $$
 
 [Vector PDF](supplements/equations/equations-v5.pdf) · [Assumptions and Lean proofs](supplements/equations/README.md) · [Link to the withheld clock reading](supplements/equations/PlateLink.lean)
 
+### When must the three estimates agree?
+
+The [supplement on gravitational coupling](supplements/gravity-necessity/README.md) constructs two cases with the same field solution, net transfer and first clock reading. Only one admits a common coupling. The second clock reading distinguishes them. The three operational requirements alone therefore leave the field and source responses free to differ.
+
+For any finite number of sectors, an [exact criterion](supplements/gravity-necessity/ExchangeSpan.lean#L143) characterizes when an additional weighted balance forces equal couplings. The [field calculation](supplements/gravity-necessity/FieldTransfer.lean#L42) identifies an initial exchange between field and spin and derives the correction for expansion. A physical exchange connecting this preparation to the static source and the independent justification of the weighted balance remain open.
+
+[Download the standalone ZIP](Gravity_Three_Routes_Necessity.zip) · [Two synthetic trials](supplements/gravity-necessity/controls.txt) · [Lean audit of 88 new theorems](supplements/gravity-necessity/verification.txt) · [31 related questions and comparisons](supplements/gravity-necessity/README.md#5-comparisons-and-open-questions)
+
 ## Find a result
 
 Pages 1–5 map the argument. Sections 21.3–21.3.8 (starting on p. 272) collect fourteen conditional results and their proposed tests.
@@ -36,6 +44,7 @@ Pages 1–5 map the argument. Sections 21.3–21.3.8 (starting on p. 272) collec
 | --- | --- | --- |
 | What fixes the power of the clock rate? | §§16.10.3–16.10.10 | [Response theorem and counterexamples](source/response/README.md) |
 | Could a field and spin experiment predict a clock reading? | §§17.36–17.36.3, 19.3.2–19.3.5, F.1–F.2 | [Field and clock comparison](source/joint/README.md) |
+| What would force the three gravitational estimates to agree? | Supplement to §§2, 17.10.2, 17.36 and 19.3.4 | [Counterexample](supplements/gravity-necessity/ThreeRoutes.lean#L145) · [Conditional criterion](supplements/gravity-necessity/ExchangeSpan.lean#L143) |
 | Can a mixed phase identify a gravitational mediator? | F.3 | [Pure state criterion](source/response/BranchTest.lean) |
 | How do arithmetic comparisons constrain a scale? | B.1.1–B.1.3 | [Regulator](source/response/MathComparison.lean) · [Finite reflection test](source/response/ReflectionCheck.lean) |
 | How do curvature and relative clock rates constrain the interference signal? | §§16.27, 17.4–17.8 | [Curvature](source/extension/CurvatureFamily.md) · [Interference](source/interference/README.md) |
@@ -64,7 +73,7 @@ The [follow-up supplement](supplements/bsd-exactness/README.md) separates two re
 
 ## Run a first check
 
-The [source directory](source/) matches the main 0.25 source archive. Each supplement has its own manifest. The quick checks below need Git and the Python standard library. The numerical and formal tests run without OKHAM services.
+The [source directory](source/) matches the main 0.25 source archive. Each supplement has its own manifest. The quick checks below need Git and Python 3.10 or later with its standard library. The numerical and formal tests run without OKHAM services.
 
 ```sh
 git clone --branch main --single-branch https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics.git foundations
@@ -73,6 +82,7 @@ sha256sum --quiet -c SHA256SUMS
 (cd supplements/bsd-independent && sha256sum --quiet -c SHA256SUMS && python3 -E -B manin.py && python3 -E -B compare.py)
 (cd supplements/bsd-exactness && sha256sum --quiet -c SHA256SUMS)
 (cd supplements/equations && sha256sum --quiet -c SHA256SUMS)
+(cd supplements/gravity-necessity && sha256sum --quiet -c SHA256SUMS && python3 -I -B check.py)
 cd source
 sha256sum --quiet -c SHA256SUMS
 python3 -B interference/checks.py
