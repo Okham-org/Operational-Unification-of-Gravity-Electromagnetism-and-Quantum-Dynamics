@@ -1,0 +1,50 @@
+{
+  "mixed_only": {
+    "preparations": 4,
+    "distinct_readings": 3,
+    "single_observations_resolving_ambiguity": [
+      "F01"
+    ]
+  },
+  "mixed_and_flux": {
+    "preparations": 4,
+    "distinct_readings": 4,
+    "single_observations_resolving_ambiguity": []
+  },
+  "flux_scan": {
+    "preparations": 16,
+    "distinct_readings": 9,
+    "single_observations_resolving_ambiguity": []
+  },
+  "clock_intervention": {
+    "preparations": 16,
+    "distinct_readings": 9,
+    "single_observations_resolving_ambiguity": [
+      "M"
+    ]
+  },
+  "after_pulse": {
+    "preparations": 16,
+    "distinct_readings": 16,
+    "single_observations_resolving_ambiguity": []
+  },
+  "uncalibrated": {
+    "preparations": 64,
+    "distinct_readings": 16,
+    "single_observations_resolving_ambiguity": [
+      "g"
+    ]
+  },
+  "calibrated": {
+    "preparations": 64,
+    "distinct_readings": 64,
+    "single_observations_resolving_ambiguity": []
+  },
+  "coherence": {
+    "preparations": 2,
+    "distinct_readings": 1,
+    "single_observations_resolving_ambiguity": [
+      "ZX"
+    ]
+  }
+}

@@ -1,0 +1,4160 @@
+[
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 2,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=0, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 1,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1/2",
+        "1",
+        "1",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=0, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=0",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta1",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "g2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "alpha2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  },
+  {
+    "test": "fixed ratio=1, fixed g1=1, fixed g2=1",
+    "answer": {
+      "variables": [
+        "g1",
+        "alpha1",
+        "beta1",
+        "g2",
+        "alpha2",
+        "beta2"
+      ],
+      "equations": [
+        "alpha product 1",
+        "beta product 1",
+        "alpha product 2",
+        "beta product 2",
+        "ratio unchanged",
+        "g1 fixed",
+        "g2 fixed"
+      ],
+      "augmented": [
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "target": "beta2",
+      "dimension": 0,
+      "point": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  }
+]

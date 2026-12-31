@@ -1,0 +1,6 @@
+SymPy 1.13.1
+mixed Ricci [-v*(3*w + 1)/(2*r**2), -v*(w - 1)/(2*r**2), -v*(w - 1)/(2*r**2), -v*(w - 1)/(2*r**2)]
+Ricci^2 v**2*(3*w**2 + 1)/r**4
+Riemann^2 (12*u**2 - 8*u*v + 3*v**2*w**2 + 2*v**2*w + 3*v**2)/r**4
+ratio (12*u**2 - 8*u*v + 3*v**2*w**2 + 2*v**2*w + 3*v**2)/(v**2*(3*w**2 + 1))
+PASSED reduced dv and ratio for arbitrary constant w>0

@@ -1,0 +1,350 @@
+CellAccount.origin	CellAccount.lean	28
+CellAccount.pressure_work	CellAccount.lean	31
+CellAccount.continuous_power	CellAccount.lean	39
+CellAccount.loss	CellAccount.lean	50
+CellAccount.accumulated	CellAccount.lean	54
+CellAccount.conservation	CellAccount.lean	66
+CellAccount.reserve_rate	CellAccount.lean	71
+CellAccount.initial_work	CellAccount.lean	79
+CellAccount.uniqueness	CellAccount.lean	85
+CellAccount.window	CellAccount.lean	112
+CellAccount.tick_iff	CellAccount.lean	134
+CellAccount.laws	CellAccount.lean	139
+CellAccount.transfer	CellAccount.lean	160
+CellAccount.visible	CellAccount.lean	180
+CellAccount.response	CellAccount.lean	196
+CellAccount.admissible	CellAccount.lean	209
+CommonCone.equal	CommonCone.lean	39
+CommonCone.reciprocal	CommonCone.lean	42
+CommonCone.rest	CommonCone.lean	51
+CommonCone.composition	CommonCone.lean	64
+CommonCone.common	CommonCone.lean	68
+CommonCone.normalization	CommonCone.lean	84
+CommonCone.admissible	CommonCone.lean	93
+CommonCone.gamma	CommonCone.lean	96
+CommonCone.signal	CommonCone.lean	106
+CommonCone.finite_speed	CommonCone.lean	116
+CommonCone.unique_speed	CommonCone.lean	127
+CommonCone.galilean	CommonCone.lean	135
+CommonCone.interval	CommonCone.lean	141
+CommonCone.realize	CommonCone.lean	161
+CommonCone.family	CommonCone.lean	169
+CommonCone.nonnegative	CommonCone.lean	177
+CommonCone.future_invariant	CommonCone.lean	199
+CommonCone.rest_scale	CommonCone.lean	226
+CommonCone.classify	CommonCone.lean	237
+CommonCone.weight_rest	CommonCone.lean	257
+CommonCone.arbitrary	CommonCone.lean	263
+CommonCone.clock_action	CommonCone.lean	273
+CommonCone.domain	CommonCone.lean	288
+CommonCone.lagrangian	CommonCone.lean	294
+CommonCone.canonical_momentum	CommonCone.lean	299
+CommonCone.charges	CommonCone.lean	307
+CommonCone.mass_response	CommonCone.lean	320
+CommonCone.mass_shell	CommonCone.lean	336
+CommonCone.closure	CommonCone.lean	354
+CommonCone.radial	CommonCone.lean	395
+CommonCone.boundary	CommonCone.lean	407
+CommonCone.shift_momentum	CommonCone.lean	410
+CommonCone.obstruction	CommonCone.lean	416
+CommonCone.one_trajectory	CommonCone.lean	432
+ElectricFreedom.positive	ElectricFreedom.lean	29
+ElectricFreedom.stored_strict	ElectricFreedom.lean	34
+ElectricFreedom.closed	ElectricFreedom.lean	42
+ElectricFreedom.actual_transfer	ElectricFreedom.lean	68
+ElectricFreedom.recover	ElectricFreedom.lean	79
+ElectricFreedom.split	ElectricFreedom.lean	84
+ElectricFreedom.realize	ElectricFreedom.lean	102
+ElectricFreedom.arbitrary	ElectricFreedom.lean	108
+ElectricFreedom.not_selected	ElectricFreedom.lean	116
+ElectricFreedom.units	ElectricFreedom.lean	123
+FieldReference.transverse	FieldReference.lean	30
+FieldReference.change	FieldReference.lean	40
+FieldReference.forward	FieldReference.lean	54
+FieldReference.identify	FieldReference.lean	62
+FieldReference.action	FieldReference.lean	74
+FieldReference.forecast	FieldReference.lean	82
+FieldReference.linear_gain	FieldReference.lean	93
+FieldReference.ambiguity	FieldReference.lean	105
+GaussAnnulus.regular_residual	GaussAnnulus.lean	17
+GaussAnnulus.variation	GaussAnnulus.lean	21
+GaussAnnulus.square_test	GaussAnnulus.lean	33
+GaussAnnulus.gauss	GaussAnnulus.lean	44
+GaussAnnulus.positive	GaussAnnulus.lean	70
+GaussAnnulus.smooth	GaussAnnulus.lean	76
+GaussAnnulus.solution	GaussAnnulus.lean	79
+GaussAnnulus.geometry	GaussAnnulus.lean	83
+GaussAnnulus.read	GaussAnnulus.lean	86
+GaussAnnulus.energy	GaussAnnulus.lean	106
+GaussAnnulus.charge_work	GaussAnnulus.lean	119
+GaussAnnulus.identify	GaussAnnulus.lean	129
+JointCalibration.extend	JointCalibration.lean	34
+JointCalibration.predict	JointCalibration.lean	39
+JointCalibration.inverse	JointCalibration.lean	48
+JointCalibration.realize	JointCalibration.lean	63
+JointCalibration.no_unique_ratio	JointCalibration.lean	76
+JointDynamics.coupled	JointDynamics.lean	40
+JointDynamics.signs	JointDynamics.lean	54
+JointDynamics.ratio_limit	JointDynamics.lean	75
+JointDynamics.joint_limit	JointDynamics.lean	87
+JointDynamics.resampled	JointDynamics.lean	111
+JointDynamics.every_ratio	JointDynamics.lean	120
+JointDynamics.distinguish	JointDynamics.lean	135
+QuantumScale.unit	QuantumScale.lean	21
+QuantumScale.add	QuantumScale.lean	23
+QuantumScale.schrodinger	QuantumScale.lean	28
+QuantumScale.frequency	QuantumScale.lean	36
+QuantumScale.rectangle	QuantumScale.lean	59
+QuantumScale.construct	QuantumScale.lean	81
+QuantumScale.criterion	QuantumScale.lean	98
+QuantumScale.reciprocity	QuantumScale.lean	114
+QuantumScale.separated	QuantumScale.lean	131
+QuantumScale.selection	QuantumScale.lean	149
+QuantumScale.free	QuantumScale.lean	171
+QuantumScale.hbar	QuantumScale.lean	174
+QuantumScale.isolated	QuantumScale.lean	179
+QuantumScale.gauge	QuantumScale.lean	183
+QuantumScale.calibrate	QuantumScale.lean	191
+QuantumScale.rescale	QuantumScale.lean	197
+QuantumScale.product_test	QuantumScale.lean	210
+QuantumScale.phase_test	QuantumScale.lean	216
+QuantumScale.pulse	QuantumScale.lean	224
+QuantumScale.entangle	QuantumScale.lean	233
+QuantumScale.contact_gap	QuantumScale.lean	254
+QuantumScale.contact_active	QuantumScale.lean	257
+QuantumScale.contact_fails	QuantumScale.lean	260
+QuantumScale.wrapped	QuantumScale.lean	264
+QuantumScale.time_units	QuantumScale.lean	285
+QuantumScale.hidden_units	QuantumScale.lean	292
+QuantumScale.transport	QuantumScale.lean	306
+QuantumScale.connected	QuantumScale.lean	324
+QuantumScale.components	QuantumScale.lean	331
+QuantumScale.origin	QuantumScale.lean	345
+QuantumScale.physical	QuantumScale.lean	352
+QuantumScale.dynamics	QuantumScale.lean	363
+QuantumScale.conserved	QuantumScale.lean	368
+QuantumScale.signed	QuantumScale.lean	373
+QuantumScale.joint	QuantumScale.lean	385
+RadialAction.shift_reg	RadialAction.lean	52
+RadialAction.weight_reg	RadialAction.lean	55
+RadialAction.pair_sym	RadialAction.lean	59
+RadialAction.pair_add	RadialAction.lean	65
+RadialAction.voltage_add	RadialAction.lean	77
+RadialAction.expansion	RadialAction.lean	84
+RadialAction.works	RadialAction.lean	93
+RadialAction.difference	RadialAction.lean	108
+RadialAction.along_line	RadialAction.lean	118
+RadialAction.unique	RadialAction.lean	135
+RadialAction.charges	RadialAction.lean	149
+RadialAction.exists_iff	RadialAction.lean	161
+SectorClock.cancel	SectorClock.lean	25
+SectorClock.magnetic_eq	SectorClock.lean	54
+SectorClock.electric_eq	SectorClock.lean	64
+SectorClock.valid	SectorClock.lean	73
+SectorClock.gain	SectorClock.lean	80
+SectorClock.consistency	SectorClock.lean	94
+SectorClock.recover	SectorClock.lean	108
+UniversalGravity.weighted_div	UniversalGravity.lean	28
+UniversalGravity.compatible_iff	UniversalGravity.lean	39
+UniversalGravity.universal	UniversalGravity.lean	54
+UniversalGravity.joint_selection	UniversalGravity.lean	61
+UniversalGravity.admissible	UniversalGravity.lean	78
+UniversalGravity.scaled_ricci	UniversalGravity.lean	82
+UniversalGravity.scaled_scalar	UniversalGravity.lean	90
+UniversalGravity.active	UniversalGravity.lean	101
+UniversalGravity.fixed_balance	UniversalGravity.lean	106
+UniversalGravity.nonzero_total	UniversalGravity.lean	116
+UniversalGravity.fixed_law	UniversalGravity.lean	121
+UniversalGravity.independent	UniversalGravity.lean	127
+UniversalGravity.calibrated_iff	UniversalGravity.lean	139
+UniversalGravity.all_strengths	UniversalGravity.lean	159
+UniversalGravity.inequivalent	UniversalGravity.lean	174
+WholeTrajectory.initial	WholeTrajectory.lean	24
+WholeTrajectory.calibration	WholeTrajectory.lean	29
+WholeTrajectory.predict	WholeTrajectory.lean	39
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Built ActionCore CommonCone Gravity Localization MaxwellXYZ Modelos Principios.Records QuantumScale RadialAction
+Built GaussAnnulus Mechanics RelEinstein RelSchrodinger Sectors
+Built Qubit Relational Stress
+Built ClockReadout HilbertMatter LapseInverse Radiation Rotate SourceODE
+Built CouplingScales CurvedMaxwell Geometry GravityFlow SectorQuantum Stationary
+Built ActionInterval Backreaction DynamicMaxwell ElectricFreedom SectorStress UniversalGravity
+Built EinsteinFlow FreeCoefficients HilbertEM LocalFields
+Built SectorSelection TotalStress
+Built FreeBalance FreeStationary
+Built FreeFields
+Built PhysicalPairs
+Built CellAccount JointDynamics
+Built JointCalibration
+Built WholeTrajectory
+Built FieldReference
+Built SectorClock
+PASS 39 archived modules and 12 new modules
+'CellAccount.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.pressure_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.continuous_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.accumulated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.reserve_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.initial_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.tick_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CellAccount.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.finite_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.unique_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.galilean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.future_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.rest_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.weight_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.clock_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.lagrangian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.canonical_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.mass_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.mass_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.shift_momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonCone.one_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.stored_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.actual_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.not_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElectricFreedom.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.linear_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldReference.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.regular_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.square_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.charge_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussAnnulus.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCalibration.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCalibration.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCalibration.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCalibration.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointCalibration.no_unique_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.joint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.resampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.every_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointDynamics.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.schrodinger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.hbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.product_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.phase_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.entangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.contact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.contact_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.contact_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.wrapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.time_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.hidden_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumScale.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.shift_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.weight_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.pair_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.pair_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.voltage_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.along_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialAction.exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.magnetic_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.electric_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorClock.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.weighted_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.joint_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.scaled_ricci' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.scaled_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.fixed_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.nonzero_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.fixed_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.calibrated_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.all_strengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniversalGravity.inequivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeTrajectory.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeTrajectory.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WholeTrajectory.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bodies 164 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

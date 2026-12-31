@@ -1,0 +1,13 @@
+Network / profile         Sum E   Rank      Volume      Max FD error
+uniform / point          10.00000      0              0     7.841E-50
+uniform / line           10.00000      1              0     7.607E-50
+uniform / plane          10.00000      2              0     7.823E-50
+uniform / tetrahedron    10.00000      3    1.798343E-8     7.790E-50
+uniform / same load      27.18282      3    3.247352E-9     6.717E-50
+cycle / same load        27.18282      1              0     7.856E-50
+uniform / gap 0.1        10.00000      3   1.063845E-14     7.841E-50
+uniform / gap 0.01       10.00000      3   1.058827E-20     7.841E-50
+uniform / gap 0.001      10.00000      3   1.058777E-26     7.841E-50
+Finite differences use positive interior loads and step 1e-24.
+The 86-digit computation uses an absolute pivot threshold of 1e-49.
+Euclidean volumes are in the chosen channel units. Tiny volumes need not imply rank loss.

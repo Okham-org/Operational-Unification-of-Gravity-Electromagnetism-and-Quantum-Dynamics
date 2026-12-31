@@ -1,0 +1,24 @@
+Grid 5 x 5: nullity after affine normalization = 1. One non-equilibrium reading fixes 24 other cells.
+Five calibrations. 120 held cells matched. A proportional reading leaves nullity 1.
+Binary test, degrees of freedom 3 adding all ternary tests 0 g(1/3)=1/3. Nonlinear control gives 7/9 in thirds.
+Identical endpoints (6,4)->(5,5). Allowed plans [[3,3],[2,2]] and [[5,1],[0,4]].
+B=10 p= 7 q= 6 affine fixed nonnegative unique x bounds 4 4
+B=10 p= 7 q= None affine free nonnegative ambiguous x bounds 0 7
+B=10 p= 0 q= None affine free nonnegative unique x bounds 0 0
+B=10 p= 3 q= 2 affine fixed nonnegative empty x bounds 8 3
+B=10 p= 4 q= 6 affine fixed nonnegative unique x bounds 4 4
+Synthetic preparations. Common target 20 30 50 coefficients 1/2 1/4
+Third input (60, 20, 20) observed 36. Outputs and coefficient ['36', '26', '38', '2/5']
+Controls: collinear free, reversed or negative rejected, changed output conserving total rejected.
+cycle weights 1/5 3/10 1/2 scales 60 80 50 sixth 15
+over_budget weights 1/5 3/10 1/2 scales 120 80 50 sixth 15
+Liu et al. conditional D31 prediction (dB) -503/10
+D31 observed +23 dB. Cycle residual +73.3 dB. Diagnostic, not a significance test.
+exponent 1 geometric I 2/9 advance 9/11 spin 2/11
+exponent 2 geometric I 1/3 advance 3/4 spin 1/4
+exponent 3 geometric I 2/5 advance 5/7 spin 2/7
+exponent 4 geometric I 4/9 advance 9/13 spin 4/13
+exponent 5 geometric I 10/21 advance 21/31 spin 10/31
+Systems solved 66
+Only d=3 represents the assumed uniform sphere. Other d values are sensitivity tests.
+RMSE in punti [(1, 125.65981), (2, 68.633842), (3, 38.420657), (4, 20.992843), (5, 13.203125)]

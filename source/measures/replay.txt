@@ -1,0 +1,12 @@
+PASS check_radial.py reproduced radial.txt
+PASS check_state.py reproduced state.json
+PASS curvature.py reproduced curvature.txt
+PASS linear_metric.py reproduced linear_metric.log
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+PASS compiled ClockSpacing.lean
+PASS compiled LinearFluidInvariant.lean
+PASS compiled Radial.lean
+PASS compiled RadiationInvariant.lean
+PASS compiled StateShape.lean
+Lean default kernel accepts the solution
+PASS measures default Lean kernel replay of 40 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']

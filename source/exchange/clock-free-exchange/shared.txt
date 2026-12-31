@@ -1,0 +1,20 @@
+range squared exact fit to all recorded centers: inconsistent
+ H 600 predicted range 1131.37085 vs 1172.0
+ H 800 predicted range 1306.39453 vs 1328.0
+ H 1000 predicted range 1460.59349 vs 1500.0
+photocell exact fit to all recorded centers: inconsistent
+ nm 405 predicted V 1.106017 vs 1.17
+ nm 436 predicted V 0.908793 vs 0.8600000000000001
+ nm 546 predicted V 0.389693 vs 0.43
+peak energy exact fit to all recorded centers: inconsistent
+ degrees 45 predicted total 595.7 vs 645.2
+ degrees 60 predicted total 595.7 vs 637.8
+ degrees 90 predicted total 595.7 vs 648.3
+ degrees 120 predicted total 595.7 vs 644.2
+ degrees 135 predicted total 595.7 vs 643.4
+ degrees 150 predicted total 595.7 vs 642.1
+nuclear exact fit to all recorded centers: inconsistent
+ delta ppm -1.0900659086022433
+Nuclear (Si/S - 1) ppm, unrounded center and extrema in marginal box -1.0900902 -2.6689033 +0.4887255
+Photo common gain (eV nm), necessary lower and upper bounds 1550.64 1050.627878787879
+Systems solved 17

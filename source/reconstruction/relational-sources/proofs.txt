@@ -1,0 +1,471 @@
+EnergyHistory.laws	EnergyHistory.lean	44
+EnergyHistory.same	EnergyHistory.lean	59
+EnergyHistory.measured	EnergyHistory.lean	72
+EnergyHistory.arbitrary	EnergyHistory.lean	79
+EnergyHistory.impossible	EnergyHistory.lean	84
+EnergyHistory.drift	EnergyHistory.lean	106
+EnergyHistory.exchange	EnergyHistory.lean	131
+EntropyLink.derivative	EntropyLink.lean	15
+EntropyLink.calibrated	EntropyLink.lean	26
+EntropyLink.balance	EntropyLink.lean	34
+EntropyLink.thermal	EntropyLink.lean	41
+EntropyLink.photon	EntropyLink.lean	48
+EntropyLink.unweighted	EntropyLink.lean	58
+Hydrostatic.fluid	Hydrostatic.lean	28
+Hydrostatic.local_iff	Hydrostatic.lean	39
+Hydrostatic.integral	Hydrostatic.lean	60
+Hydrostatic.predict	Hydrostatic.lean	69
+Hydrostatic.vacuum	Hydrostatic.lean	81
+Hydrostatic.mass	Hydrostatic.lean	104
+Hydrostatic.lapse	Hydrostatic.lean	114
+Hydrostatic.tov	Hydrostatic.lean	124
+Hydrostatic.radiating	Hydrostatic.lean	128
+Hydrostatic.slope_eq	Hydrostatic.lean	142
+Hydrostatic.recover	Hydrostatic.lean	150
+Hydrostatic.consistency	Hydrostatic.lean	168
+Hydrostatic.candidate	Hydrostatic.lean	178
+Hydrostatic.test_iff	Hydrostatic.lean	197
+Hydrostatic.uniform_impossible	Hydrostatic.lean	222
+Hydrostatic.sample	Hydrostatic.lean	240
+Hydrostatic.singular_solution	Hydrostatic.lean	258
+Hydrostatic.sample_ratio	Hydrostatic.lean	274
+JointSource.contracted	JointSource.lean	22
+JointSource.well_posed	JointSource.lean	35
+JointSource.equal_cell	JointSource.lean	43
+JointSource.upstream	JointSource.lean	72
+JointSource.sources	JointSource.lean	89
+JointSource.slower	JointSource.lean	107
+JointSource.distinct	JointSource.lean	113
+JointSource.residual	JointSource.lean	127
+JointSource.barrier	JointSource.lean	143
+JointSource.stability	JointSource.lean	149
+JointSource.conditional_error	JointSource.lean	173
+LagrangeDynamics.smooth	LagrangeDynamics.lean	24
+LagrangeDynamics.line	LagrangeDynamics.lean	28
+LagrangeDynamics.along	LagrangeDynamics.lean	32
+LagrangeDynamics.lineX	LagrangeDynamics.lean	36
+LagrangeDynamics.lineY	LagrangeDynamics.lean	40
+LagrangeDynamics.speed_change	LagrangeDynamics.lean	44
+LagrangeDynamics.momentum	LagrangeDynamics.lean	49
+LagrangeDynamics.hessian	LagrangeDynamics.lean	57
+LagrangeDynamics.speed_nonneg	LagrangeDynamics.lean	69
+LagrangeDynamics.definite	LagrangeDynamics.lean	73
+LagrangeDynamics.regular	LagrangeDynamics.lean	85
+LagrangeDynamics.velocity_dependence	LagrangeDynamics.lean	92
+LagrangeDynamics.same_energy	LagrangeDynamics.lean	97
+LagrangeDynamics.position_gradient	LagrangeDynamics.lean	104
+LagrangeDynamics.common_start	LagrangeDynamics.lean	118
+LagrangeDynamics.velocity	LagrangeDynamics.lean	121
+LagrangeDynamics.unit_speed	LagrangeDynamics.lean	127
+LagrangeDynamics.budget	LagrangeDynamics.lean	131
+LagrangeDynamics.projection	LagrangeDynamics.lean	136
+LagrangeDynamics.dynamics	LagrangeDynamics.lean	144
+LagrangeDynamics.trace	LagrangeDynamics.lean	153
+LagrangeDynamics.distinct	LagrangeDynamics.lean	160
+LagrangeSpace.firstC	LagrangeSpace.lean	31
+LagrangeSpace.secondC	LagrangeSpace.lean	34
+LagrangeSpace.energyC	LagrangeSpace.lean	37
+LagrangeSpace.gradient	LagrangeSpace.lean	40
+LagrangeSpace.tensor	LagrangeSpace.lean	51
+LagrangeSpace.radial	LagrangeSpace.lean	61
+LagrangeSpace.reconstruction	LagrangeSpace.lean	77
+LagrangeSpace.hessian_eq	LagrangeSpace.lean	89
+LagrangeSpace.regular_iff	LagrangeSpace.lean	95
+LagrangeSpace.kernel	LagrangeSpace.lean	101
+LagrangeSpace.conic	LagrangeSpace.lean	129
+LagrangeSpace.degenerate	LagrangeSpace.lean	140
+LagrangeSpace.force	LagrangeSpace.lean	176
+PhotonClosure.prescribed	PhotonClosure.lean	29
+PhotonClosure.reduced_iff	PhotonClosure.lean	34
+PhotonClosure.rate_iff	PhotonClosure.lean	47
+PhotonClosure.residual	PhotonClosure.lean	52
+PhotonClosure.upper	PhotonClosure.lean	57
+PhotonClosure.peak	PhotonClosure.lean	61
+PhotonClosure.derivative	PhotonClosure.lean	73
+PhotonClosure.left	PhotonClosure.lean	77
+PhotonClosure.right	PhotonClosure.lean	84
+PhotonClosure.two	PhotonClosure.lean	93
+PhotonClosure.critical	PhotonClosure.lean	116
+PhotonClosure.above	PhotonClosure.lean	122
+QuantumGravity.realizable	QuantumGravity.lean	38
+QuantumGravity.shared_mass	QuantumGravity.lean	54
+QuantumGravity.newton	QuantumGravity.lean	58
+QuantumGravity.closer	QuantumGravity.lean	64
+QuantumGravity.gap	QuantumGravity.lean	72
+QuantumGravity.slower	QuantumGravity.lean	78
+QuantumGravity.rates	QuantumGravity.lean	82
+QuantumGravity.same_mean	QuantumGravity.lean	89
+QuantumGravity.phase_gap	QuantumGravity.lean	96
+QuantumGravity.witness	QuantumGravity.lean	113
+QuantumGravity.equal_hamiltonian	QuantumGravity.lean	139
+QuantumGravity.common_energy	QuantumGravity.lean	152
+QuantumGravity.joint_control	QuantumGravity.lean	164
+QuantumSource.phase_add	QuantumSource.lean	27
+QuantumSource.phase_zero	QuantumSource.lean	31
+QuantumSource.initial	QuantumSource.lean	33
+QuantumSource.group	QuantumSource.lean	37
+QuantumSource.schrodinger	QuantumSource.lean	42
+QuantumSource.population	QuantumSource.lean	51
+QuantumSource.half_norm	QuantumSource.lean	58
+QuantumSource.half_ne	QuantumSource.lean	61
+QuantumSource.controlled	QuantumSource.lean	71
+QuantumSource.separable	QuantumSource.lean	85
+QuantumSource.joint_distinct	QuantumSource.lean	113
+QuantumSource.conserved	QuantumSource.lean	127
+QuantumSource.same_clock	QuantumSource.lean	134
+QuantumSource.diagonal	QuantumSource.lean	141
+QuantumSource.off_diagonal	QuantumSource.lean	150
+QuantumSource.source_phase_cancels	QuantumSource.lean	160
+QuantumWitness.admissible	QuantumWitness.lean	36
+QuantumWitness.normalized	QuantumWitness.lean	40
+QuantumWitness.same_means	QuantumWitness.lean	44
+QuantumWitness.same_energy	QuantumWitness.lean	49
+QuantumWitness.phaseA	QuantumWitness.lean	58
+QuantumWitness.phaseB	QuantumWitness.lean	64
+QuantumWitness.no_contrast	QuantumWitness.lean	70
+QuantumWitness.full_contrast	QuantumWitness.lean	75
+QuantumWitness.separation	QuantumWitness.lean	83
+QuantumWitness.common_phase	QuantumWitness.lean	90
+QuantumWitness.output	QuantumWitness.lean	98
+QuantumWitness.entangled	QuantumWitness.lean	102
+QuantumWitness.local_ambiguity	QuantumWitness.lean	109
+QuantumWitness.isometry	QuantumWitness.lean	121
+QuantumWitness.local_gate	QuantumWitness.lean	128
+QuantumWitness.product_bound	QuantumWitness.lean	141
+QuantumWitness.mixture_bound	QuantumWitness.lean	159
+QuantumWitness.cancel_A	QuantumWitness.lean	171
+QuantumWitness.cancel_B	QuantumWitness.lean	186
+QuantumWitness.distinguishes	QuantumWitness.lean	204
+QuantumWitness.action	QuantumWitness.lean	224
+QuantumWitness.rotate_pure	QuantumWitness.lean	228
+QuantumWitness.commute	QuantumWitness.lean	241
+QuantumWitness.operational_test	QuantumWitness.lean	246
+Radiation.trace_formula	Radiation.lean	31
+Radiation.active_formula	Radiation.lean	34
+Radiation.active_add	Radiation.lean	38
+Radiation.null	Radiation.lean	44
+Radiation.opposite	Radiation.lean	49
+Radiation.component	Radiation.lean	51
+Radiation.beam_time	Radiation.lean	55
+Radiation.beam_trace	Radiation.lean	58
+Radiation.beam_active	Radiation.lean	64
+Radiation.beam_flux	Radiation.lean	67
+Radiation.stream_data	Radiation.lean	70
+Radiation.no_flux	Radiation.lean	79
+Radiation.equal_source	Radiation.lean	90
+Radiation.fluid_active	Radiation.lean	98
+Radiation.matter	Radiation.lean	102
+Radiation.time	Radiation.lean	117
+Radiation.static	Radiation.lean	128
+Radiation.counterstream	Radiation.lean	134
+Radiation.one_way	Radiation.lean	140
+Radiation.swap	Radiation.lean	152
+Radiation.contract	Radiation.lean	155
+Radiation.zero_square	Radiation.lean	162
+Radiation.maxwell	Radiation.lean	177
+Radiation.maxwell_trace	Radiation.lean	197
+RadiationSolution.scale_deriv	RadiationSolution.lean	21
+RadiationSolution.scale_slope	RadiationSolution.lean	29
+RadiationSolution.scale_mass	RadiationSolution.lean	35
+RadiationSolution.forced	RadiationSolution.lean	44
+RadiationSolution.clock_deriv	RadiationSolution.lean	68
+RadiationSolution.speed	RadiationSolution.lean	72
+RadiationSolution.mass_deriv	RadiationSolution.lean	78
+RadiationSolution.radial_metric	RadiationSolution.lean	81
+RadiationSolution.radial_deriv	RadiationSolution.lean	86
+RadiationSolution.density_pos	RadiationSolution.lean	90
+RadiationSolution.solution	RadiationSolution.lean	94
+RadiationSolution.fourth	RadiationSolution.lean	115
+RadiationSolution.ratio	RadiationSolution.lean	121
+RadiationSolution.clock_second	RadiationSolution.lean	133
+RadiationSolution.angular	RadiationSolution.lean	147
+RadiationSolution.forced_clock	RadiationSolution.lean	163
+RadiativeBalance.planck	RadiativeBalance.lean	27
+RadiativeBalance.link_iff	RadiativeBalance.lean	31
+RadiativeBalance.every_mode	RadiativeBalance.lean	46
+RadiativeBalance.density	RadiativeBalance.lean	55
+RadiativeBalance.predict	RadiativeBalance.lean	61
+RadiativeBalance.read	RadiativeBalance.lean	73
+RadiativeBalance.fits	RadiativeBalance.lean	78
+RadiativeBalance.closes	RadiativeBalance.lean	85
+RadiativeBalance.held_out	RadiativeBalance.lean	88
+RadiativeBalance.tolman	RadiativeBalance.lean	96
+RadiativeBalance.normalized	RadiativeBalance.lean	104
+RadiativeBalance.unpaired	RadiativeBalance.lean	119
+RateBalance.row	RateBalance.lean	48
+RateBalance.minimum	RateBalance.lean	51
+RateBalance.compare	RateBalance.lean	73
+RateBalance.bijective	RateBalance.lean	76
+RateBalance.exists_unique	RateBalance.lean	82
+RateBalance.bounds	RateBalance.lean	86
+RateBalance.shift	RateBalance.lean	108
+RateBalance.slows	RateBalance.lean	113
+RateBalance.identify	RateBalance.lean	123
+SourceCompatibility.pressure_family	SourceCompatibility.lean	16
+SourceCompatibility.candidate	SourceCompatibility.lean	27
+SourceCompatibility.traceless	SourceCompatibility.lean	38
+SourceCompatibility.sphere	SourceCompatibility.lean	56
+SourceLaw.form	SourceLaw.lean	20
+SourceLaw.wire	SourceLaw.lean	35
+SourceLaw.sink	SourceLaw.lean	49
+SourceLaw.derive	SourceLaw.lean	59
+SourceLaw.adjustable	SourceLaw.lean	75
+SourceLaw.discriminate	SourceLaw.lean	84
+StellarRates.accumulate	StellarRates.lean	21
+StellarRates.relative	StellarRates.lean	33
+StellarRates.recover	StellarRates.lean	53
+StellarRates.unique	StellarRates.lean	65
+ThermalCounters.propagate	ThermalCounters.lean	17
+ThermalCounters.characterize	ThermalCounters.lean	30
+ThermalCounters.compatible	ThermalCounters.lean	47
+ThermalStress.spectrum	ThermalStress.lean	19
+ThermalStress.differential	ThermalStress.lean	30
+ThermalStress.first_integral	ThermalStress.lean	41
+ThermalStress.one_anchor	ThermalStress.lean	51
+ThermalStress.selection	ThermalStress.lean	63
+ThermalStress.photons	ThermalStress.lean	81
+VacuumRates.exterior	VacuumRates.lean	12
+VacuumRates.predict	VacuumRates.lean	33
+VacuumRates.distinct	VacuumRates.lean	39
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Built ActionCore Exterior LagrangeSpace Localization MaxwellStress Modelos PhotonClosure Principios.Records RateBalance StaticTides TransportRates
+Built LagrangeDynamics Mechanics Operational Radiation RadiativeBalance SourceLaw
+Built EnergyHistory EntropyLink Hydrostatic JointSource Relational
+Built ClockReadout RadiationSolution StellarRates ThermalCounters ThermalStress
+Built QuantumSource SourceCompatibility VacuumRates
+Built QuantumWitness
+Built QuantumGravity
+PASS 12 archived modules and 20 new modules
+'EnergyHistory.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyHistory.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyHistory.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyHistory.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyHistory.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyHistory.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyHistory.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntropyLink.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntropyLink.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntropyLink.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntropyLink.thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntropyLink.photon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EntropyLink.unweighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.fluid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.lapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.tov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.radiating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.uniform_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.singular_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hydrostatic.sample_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.contracted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.well_posed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.equal_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.upstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.slower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSource.conditional_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.along' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.lineX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.lineY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.speed_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.momentum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.hessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.speed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.definite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.velocity_dependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.same_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.position_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.common_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.unit_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeDynamics.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.firstC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.secondC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.energyC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.hessian_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.regular_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.conic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.degenerate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LagrangeSpace.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.reduced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.rate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhotonClosure.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.shared_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.closer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.slower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.same_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.equal_hamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.common_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumGravity.joint_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.phase_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.phase_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.schrodinger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.population' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.half_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.half_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.separable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.joint_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.same_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.off_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumSource.source_phase_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.same_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.same_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.phaseA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.phaseB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.no_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.full_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.common_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.entangled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.local_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.local_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.mixture_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.cancel_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.cancel_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.distinguishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.rotate_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantumWitness.operational_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.trace_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.active_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.active_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.beam_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.beam_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.beam_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.beam_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.stream_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.no_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.equal_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.fluid_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.matter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.counterstream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.zero_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.maxwell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radiation.maxwell_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.scale_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.scale_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.scale_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.clock_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.mass_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.radial_metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.radial_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.density_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.clock_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationSolution.forced_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.planck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.link_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.every_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.closes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.held_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.tolman' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiativeBalance.unpaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.slows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RateBalance.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCompatibility.pressure_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCompatibility.candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCompatibility.traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceCompatibility.sphere' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceLaw.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceLaw.wire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceLaw.sink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceLaw.derive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceLaw.adjustable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SourceLaw.discriminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StellarRates.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StellarRates.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StellarRates.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StellarRates.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalCounters.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalCounters.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalCounters.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalStress.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalStress.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalStress.first_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalStress.one_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalStress.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThermalStress.photons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VacuumRates.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VacuumRates.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VacuumRates.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bodies 229 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

@@ -1,0 +1,56 @@
+Optional performance measurement for the fixed-calibration projectile example
+
+Run python3 -B check.py from the benchmark folder, or use its packaged name.
+Requires Python 3.8+ and a compatible NumPy. It loads VIDEO from observable_tests.py
+in the same folder, ../examples or ../release/examples. No network is needed.
+
+Source
+WPI PH-111X E23, Lab 1, slide 48, Tracker data for BallTossOut.mov.
+https://bpb-us-w2.wpmucdn.com/wp.wpi.edu/dist/7/497/files/2024/07/Lab-1-PH-111X-E23.pdf#page=48
+OpenStax, University Physics Volume 1, section 4.3, Projectile Motion.
+https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion
+
+Design
+A single calibration fits x=x0+v t and y=a t^2+b t+c to frames 1–7 using time
+relative to frame 1. All routes take the four measured horizontal coordinates of
+frames 8–11. The benchmark excludes the separate regression of y on x, which
+changes the objective. For each query the first route recovers t=(x-x0)/v.
+The second computes (x-x0) times a cached 1/v. Both use Horner evaluation for
+height in t. The last route evaluates the quadratic in x after substituting for t,
+also by Horner evaluation. Its coefficients are A=a/v^2, B=b/v-2 A x0 and
+C=c-x0 (b/v-A x0). Standard classical elimination uses this identical code.
+
+Timing protocol
+The script requests affinity to one logical CPU when available and limits common
+numerical libraries to one thread. CPython scalar floats are used in each loop.
+The four measured x values are cycled in memory for 65,536 queries per block.
+These repeated queries provide no additional observations. Four warm-up rounds
+precede 24 measured rounds per run. Block order cycles across the three routes
+and one setup loop. perf_counter_ns measures elapsed time. Cyclic garbage
+collection is disabled for this part. The timed kernels calculate every height
+and retain only the last. Calibration, input preparation, result validation,
+array allocation and input/output are outside these loops. The setup benchmark
+includes loop, function-call and coefficient tuple construction costs.
+Percentiles summarize variation among block means, with no confidence-level
+interpretation. Coefficient preparation is charged in full. Reciprocal preparation
+is ignored to favor that comparison. Break-even is the median setup time divided
+by the median paired difference in per-query times. This estimates steady-state
+amortization, with no direct measurement of small batches.
+
+Measurements
+Two consecutive runs with CPython 3.14.4 and NumPy 2.3.5 pinned to one logical CPU.
+Median [10th, 90th percentiles] of the 24 block means, in ns per operation.
+
+                                Run 1                  Run 2
+Time by division            27.15 [26.75, 27.54]   27.23 [27.14, 27.43]
+Time by reciprocal          20.50 [20.31, 20.82]   21.58 [21.46, 21.95]
+Classical eliminated form   13.33 [13.24, 13.50]   14.03 [13.98, 14.24]
+Setup per quadratic         78.00 [77.79, 78.58]   78.90 [78.62, 79.10]
+
+Estimated break-even versus division was 5.65 and 5.98 queries. Against the
+cached reciprocal it was 10.93 and 10.38. The four test coordinates by
+themselves fall below both estimated thresholds. The largest disagreement
+among the three forecasts was 1.11e-16 m, with a common test RMSE of 15.8646 mm.
+The observed timings are specific to this interpreter, machine and workload.
+Compiler optimizations, vectorization, runtime load and power states can alter
+these costs. No timing threshold is used as a correctness criterion.

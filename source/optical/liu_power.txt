@@ -1,0 +1,13 @@
+3,1 limiting contrast from 11 to 13 dBm: 18.916542 dB
+3,1 limiting contrast from 11 to 15 dBm: 22.882865 dB
+3,1 limiting contrast from 13 to 15 dBm: 22.966967 dB
+Central 3,1 values at 11 and 13 dBm violate the saturation inequality.
+Illustrative +/-0.5 dB on the two 3,1 inputs only, powers exact
+Certified outer range: [20.74, 23.40] dB
+Certified feasible interior: [20.75, 23.39] dB
+15 dBm, pairs 1,2 / 2,3 / 3,1 (dB)
+Observed: [17.3, 33.0, 23.0]
+constant dB increment: [14.5, 31.0, 23.0], errors [-2.8, -2.0, 0.0], RMSE 1.9866
+constant at 13 dBm: [12.5, 27.0, 19.0], errors [-4.8, -6.0, -4.0], RMSE 5.0013
+dB affine in power: [15.6698, 33.3396, 25.3396], errors [-1.6302, 0.3396, 2.3396], RMSE 1.6580
+3,1 observed in certified feasible interior: True

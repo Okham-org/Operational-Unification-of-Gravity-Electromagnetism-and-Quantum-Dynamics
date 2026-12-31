@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo preprint and identify the version of the supplement used."
+type: software
+title: "Operational Unification of Gravity, Electromagnetism and Quantum Dynamics"
+authors:
+  - family-names: "Teixeira Muñoz"
+    given-names: "Alejandro"
+    orcid: "https://orcid.org/0009-0004-0151-035X"
+version: "0.23"
+date-released: "2026-12-31"
+repository-code: "https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics"
+url: "https://zenodo.org/records/25843931"
+license: MIT
+preferred-citation:
+  type: report
+  title: "On the Relational Foundations of Physical Reality"
+  authors:
+    - family-names: "Teixeira Muñoz"
+      given-names: "Alejandro"
+      orcid: "https://orcid.org/0009-0004-0151-035X"
+  year: 2026
+  version: "0.23"
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25843931"
+  url: "https://zenodo.org/records/25843931"

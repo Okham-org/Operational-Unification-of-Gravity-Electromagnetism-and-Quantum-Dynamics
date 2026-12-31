@@ -1,0 +1,52 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+relational-covariance compiled 2 modules from lean
+relational-sources compiled 2 modules from lean
+relational-selection compiled 2 modules from lean
+relational-clocks compiled 2 modules from lean
+'AgentLanguage.exactMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.stableMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.signatureClosed' depends on axioms: [Quot.sound]
+'AgentLanguage.signatureMinimal' depends on axioms: [Classical.choice, Quot.sound]
+'AgentLanguage.sameMomentInsufficient' does not depend on any axioms
+'RelationalComposition.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalComposition.Realizes.run' does not depend on any axioms
+'RelationalComposition.Realizes.observe' does not depend on any axioms
+'RelationalComposition.Realizes.trans' does not depend on any axioms
+'RelationalComposition.Realizes.feedback' does not depend on any axioms
+'RelationalComposition.Realizes.link' does not depend on any axioms
+'RelationalComposition.Realizes.cascade' does not depend on any axioms
+'RelationalComposition.Realizes.link_observe' does not depend on any axioms
+'RelationalComposition.Hidden.locals' does not depend on any axioms
+'RelationalComposition.Hidden.no_next_reader' does not depend on any axioms
+'RelationalComposition.Hidden.no_realization' does not depend on any axioms
+relational-families compiled 5 modules from lean
+relational-sources compiled 4 modules from ../dynamics/relational-action
+relational-clocks compiled 4 modules from ../dynamics/relational-action
+relational-covariance compiled 5 modules from ../dynamics/relational-action
+relational-selection compiled 6 modules from ../dynamics/relational-action
+relational-families compiled 6 modules from ../dynamics/relational-action
+relational-clocks compiled 3 modules from relational-covariance
+relational-sources compiled 4 modules from relational-covariance
+relational-sources compiled 2 modules from relational-clocks
+relational-selection compiled 7 modules from ../dynamics/relational-field
+relational-families compiled 7 modules from ../dynamics/relational-field
+relational-covariance compiled 16 modules from relational-covariance
+relational-clocks compiled 14 modules from relational-clocks
+relational-sources compiled 20 modules from relational-sources
+relational-selection compiled 17 modules from ../dynamics/relational-backreaction
+relational-families compiled 17 modules from ../dynamics/relational-backreaction
+relational-families compiled 1 modules from ../dynamics/universal-closure
+relational-selection compiled 13 modules from relational-selection
+relational-families compiled 13 modules from relational-selection
+relational-families compiled 15 modules from relational-families
+Lean default kernel accepts the solution
+PASS relational-clocks default Lean kernel replay of 153 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS relational-covariance default Lean kernel replay of 181 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS relational-sources default Lean kernel replay of 229 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS relational-families default Lean kernel replay of 134 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS relational-selection default Lean kernel replay of 138 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']
+PASS 5 Lean batches, 835 theorem bodies and 61 finite records

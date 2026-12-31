@@ -1,0 +1,12 @@
+Three-state systems. 29160 comparisons, 9990 sufficient, 19170 counterexamples.
+Recomputed split classes 9 -> 37. Exchange classes 5 -> 14 on both energy scales.
+Dissipation. Absolute radial speed distinguishes the heat on all 25 rows.
+P14 summary checked. 19 trajectories, 313219 records, peak residual 5.226e-17.
+Midpoint identities checked on 13200 rational steps and 1089 ordered rate pairs.
+Omitted, observed, count error, predicted, prediction error, standardized residual
+1 0.496611 0.018451 0.603568 0.009833 -5.116
+2 0.587423 0.017664 0.573298 0.009992 +0.696
+3 0.688606 0.015449 0.539570 0.010392 +8.004
+4 0.534676 0.017875 0.590880 0.009951 -2.747
+Rate classes. Full 27, half 30, full plus order or half 33.
+Three two-row controls. Second response, signed momentum and triple trace separate each pair.

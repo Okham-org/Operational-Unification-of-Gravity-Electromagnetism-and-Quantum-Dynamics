@@ -1,0 +1,11 @@
+Full complex scan composition, 2401 pairs, max error 1.256e-15
+Population 0.50. Relative lengths recover 0.000000000+1.000000000i
+Population 0.20. Relative lengths recover 0.000000000+2.000000001i
+Halving in beta at m=2, g=7, kappa=1/5, expanding. Unscaled joint probabilities.
+n    P(2^-n)        P(2^(-n-1))    ratio
+10   7.1494767e-16   1.0893896e-17   0.0152373330
+12   1.6810159e-19   2.6102501e-21   0.0155278137
+14   4.0658260e-23   6.3429679e-25   0.0156006868
+16   9.9031755e-27   1.5467691e-28   0.0156189207
+18   2.4163566e-30   3.7751899e-32   0.0156234801
+PASS: two reconstructed moduli and five step comparisons.

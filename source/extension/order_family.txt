@@ -1,0 +1,10 @@
+constant a = 1 b = 1
+  raw P, areas at 2^-20: 0.000000000e+00 6.938893904e-18 -6.938893904e-18
+  J, M+, M-, paired J: 0.000000000 8.000000000 -8.000000000 0.000000000
+tilted a = 1 b = 2
+  raw P, areas at 2^-20: 1.880790483e-35 3.469535185e-18 -3.816400470e-17
+  J, M+, M-, paired J: 25.000000000 4.000000000 -44.000000000 25.000000000
+equatorial a = 1 b = 1
+  raw P, areas at 2^-20: 5.898160454e-34 -9.713960448e-17 -9.714942477e-17
+  J, M+, M-, paired J: 784.000000000 -112.000000000 -112.000000000 784.000000000
+PASS. Three linear generators at three scales. Synthetic comparisons only.

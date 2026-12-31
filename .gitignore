@@ -1,0 +1,22 @@
+# Local Lean builds
+.lake/
+*.olean
+*.ilean
+source/lean/lake-manifest.json
+
+# Python and manuscript builds
+__pycache__/
+*.pyc
+.venv/
+source/*.aux
+source/*.log
+source/*.out
+source/*.pdf
+source/*.synctex.gz
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+
+foundations-env/

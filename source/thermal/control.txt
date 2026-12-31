@@ -1,0 +1,6 @@
+Direct C1 D1 C2 D2: 1/3 1/27 1/4 1/64
+Slope ratio, products and reserved power: 3/2 6 4 1292
+Ring 1 g/T, alpha*T^2, beta*T^2: 1/2 4 36
+Ring 2 g/T, alpha*T^2, beta*T^2: 1 1 16
+Rise over bath, log-odds ratio, reserved odds and excited fraction: 1/2 2/3 4 1/5
+Four dilations, unknown absorption and finite-copy controls passed.

@@ -1,0 +1,296 @@
+ActionObstruction.compose	ActionObstruction.lean	36
+ActionObstruction.laws	ActionObstruction.lean	58
+ActionObstruction.live	ActionObstruction.lean	70
+ActionObstruction.variation	ActionObstruction.lean	93
+ActionObstruction.flatten	ActionObstruction.lean	114
+ActionObstruction.swap	ActionObstruction.lean	131
+ActionObstruction.factor	ActionObstruction.lean	139
+ActionObstruction.clock_slope	ActionObstruction.lean	147
+ActionObstruction.reciprocity	ActionObstruction.lean	153
+ActionObstruction.primitive_slope	ActionObstruction.lean	166
+ActionObstruction.classify	ActionObstruction.lean	177
+ActionObstruction.reciprocal_budget	ActionObstruction.lean	197
+ActionObstruction.boundary_slope	ActionObstruction.lean	240
+ActionObstruction.recorded	ActionObstruction.lean	256
+ActionObstruction.leg_slope	ActionObstruction.lean	264
+ActionObstruction.compose_iff	ActionObstruction.lean	279
+ActionObstruction.action_iff	ActionObstruction.lean	296
+ActionObstruction.calibrated	ActionObstruction.lean	305
+ActionObstruction.obstruction	ActionObstruction.lean	325
+ActionObstruction.contrast	ActionObstruction.lean	334
+ActionObstruction.cross_readings	ActionObstruction.lean	346
+ActionObstruction.countermodel	ActionObstruction.lean	353
+ClockRecovery.increasing	ClockRecovery.lean	30
+ClockRecovery.slopes	ClockRecovery.lean	34
+ClockRecovery.equations	ClockRecovery.lean	43
+ClockRecovery.inverse	ClockRecovery.lean	47
+ClockRecovery.cubic	ClockRecovery.lean	54
+ClockRecovery.realizable	ClockRecovery.lean	64
+ClockRecovery.gain_unique	ClockRecovery.lean	81
+ClockRecovery.identify	ClockRecovery.lean	97
+ClockRecovery.singular	ClockRecovery.lean	110
+ClockRecovery.singular_pair	ClockRecovery.lean	118
+ClockRecovery.without_curvature	ClockRecovery.lean	130
+FreeStationary.hamiltonian	FreeStationary.lean	31
+FreeStationary.flow_jet	FreeStationary.lean	38
+FreeStationary.rescale_jet	FreeStationary.lean	46
+FreeStationary.conformal	FreeStationary.lean	62
+FreeStationary.polarization	FreeStationary.lean	68
+FreeStationary.cubic	FreeStationary.lean	76
+FreeStationary.endpoint_rate	FreeStationary.lean	90
+FreeStationary.first_variation	FreeStationary.lean	111
+FreeStationary.stationary	FreeStationary.lean	146
+IndependentLapse.form	IndependentLapse.lean	24
+IndependentLapse.lapse	IndependentLapse.lean	32
+IndependentLapse.radius	IndependentLapse.lean	45
+IndependentLapse.momentum_eq	IndependentLapse.lean	60
+IndependentLapse.einstein_iff	IndependentLapse.lean	78
+InverseLaw.affine_of_doubling	InverseLaw.lean	23
+InverseLaw.units	InverseLaw.lean	97
+InverseLaw.axis	InverseLaw.lean	105
+InverseLaw.readout	InverseLaw.lean	131
+InverseLaw.classify	InverseLaw.lean	138
+InverseLaw.mirror_iff	InverseLaw.lean	164
+InverseLaw.reflection_test	InverseLaw.lean	176
+InverseLaw.recovered	InverseLaw.lean	189
+InverseLaw.realize	InverseLaw.lean	197
+InverseLaw.independent	InverseLaw.lean	216
+InverseLaw.no_mirror	InverseLaw.lean	223
+InverseLaw.symmetric	InverseLaw.lean	237
+InverseLaw.beyond	InverseLaw.lean	251
+InverseLaw.no_doubling	InverseLaw.lean	259
+InverseLaw.no_regularity	InverseLaw.lean	269
+InverseLaw.two_probes	InverseLaw.lean	288
+InverseLaw.energy_rate	InverseLaw.lean	320
+InverseLaw.work_iff	InverseLaw.lean	342
+InverseLaw.perpendicular	InverseLaw.lean	355
+InverseLaw.inverse_dynamics	InverseLaw.lean	382
+InverseLaw.skew	InverseLaw.lean	415
+InverseLaw.global_rate	InverseLaw.lean	440
+InverseLaw.torque_laws	InverseLaw.lean	475
+InverseLaw.universal_iff	InverseLaw.lean	486
+InverseLaw.calibrated	InverseLaw.lean	498
+JointSelection.phase_value	JointSelection.lean	23
+JointSelection.selection	JointSelection.lean	76
+JointSelection.manuscript	JointSelection.lean	91
+JointSelection.phase_test	JointSelection.lean	106
+JointSelection.realizable	JointSelection.lean	118
+LapseInverse.linear_of_regular	LapseInverse.lean	22
+LapseInverse.ambiguity	LapseInverse.lean	46
+LapseInverse.add_form	LapseInverse.lean	66
+LapseInverse.canonical_response	LapseInverse.lean	79
+LapseInverse.canonical_covariant	LapseInverse.lean	89
+LapseInverse.reconstruct	LapseInverse.lean	98
+LapseInverse.one_setting	LapseInverse.lean	114
+LapseInverse.reversible	LapseInverse.lean	135
+MagneticPair.laws	MagneticPair.lean	28
+MagneticPair.clock	MagneticPair.lean	42
+MagneticPair.same_energy	MagneticPair.lean	47
+MagneticPair.selects	MagneticPair.lean	107
+MagneticPair.balance	MagneticPair.lean	128
+MagneticPair.tick	MagneticPair.lean	132
+MagneticPair.witness	MagneticPair.lean	139
+MagneticPair.ordered	MagneticPair.lean	159
+MagneticPair.simultaneous	MagneticPair.lean	168
+ObservableAction.irredundant	ObservableAction.lean	18
+ObservableAction.determine	ObservableAction.lean	31
+ObservableAction.recover_worked	ObservableAction.lean	47
+PhysicalPairs.initial	PhysicalPairs.lean	31
+PhysicalPairs.matched	PhysicalPairs.lean	37
+PhysicalPairs.residual	PhysicalPairs.lean	43
+PhysicalPairs.admissible	PhysicalPairs.lean	52
+PhysicalPairs.joint	PhysicalPairs.lean	87
+PhysicalPairs.flat_trace	PhysicalPairs.lean	95
+PhysicalPairs.ratio	PhysicalPairs.lean	109
+PhysicalPairs.responses	PhysicalPairs.lean	119
+PhysicalPairs.identify	PhysicalPairs.lean	133
+PhysicalPairs.gravity_response	PhysicalPairs.lean	149
+PhysicalPairs.reaches	PhysicalPairs.lean	173
+PhysicalPairs.compare_limits	PhysicalPairs.lean	202
+PhysicalPairs.separate	PhysicalPairs.lean	215
+PhysicalPairs.gravity_separate	PhysicalPairs.lean	226
+PhysicalPairs.initial_tensor	PhysicalPairs.lean	236
+PhysicalPairs.initial_current	PhysicalPairs.lean	246
+PhysicalPairs.witness	PhysicalPairs.lean	254
+PhysicalPairs.cell_rate	PhysicalPairs.lean	282
+PhysicalPairs.initial_cell	PhysicalPairs.lean	294
+PhysicalPairs.expanding_cell	PhysicalPairs.lean	307
+SectorSelection.gravity	SectorSelection.lean	16
+SectorSelection.transverse	SectorSelection.lean	36
+SectorSelection.projection	SectorSelection.lean	56
+SectorSelection.phase_form	SectorSelection.lean	65
+SectorSelection.quantum	SectorSelection.lean	78
+SectorSelection.phase_free	SectorSelection.lean	95
+SectorSelection.phase_read	SectorSelection.lean	108
+SectorSelection.published	SectorSelection.lean	121
+Selection.exists_candidate	Selection.lean	22
+Selection.determined	Selection.lean	32
+Selection.identify_action	Selection.lean	38
+Selection.stationary	Selection.lean	53
+Selection.attainable	Selection.lean	68
+ShareWitness.selected	ShareWitness.lean	30
+ShareWitness.stationary	ShareWitness.lean	60
+ShareWitness.init	ShareWitness.lean	64
+ShareWitness.total	ShareWitness.lean	66
+ShareWitness.ordered	ShareWitness.lean	70
+ShareWitness.reading	ShareWitness.lean	79
+ShareWitness.hit	ShareWitness.lean	83
+ShareWitness.different_shares	ShareWitness.lean	99
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Built ActionCore InverseLaw Localization MaxwellXYZ Modelos Principios.Records
+Built ActionObstruction Mechanics RelEinstein RelMaxwell RelSchrodinger Sectors WaveLift
+Built QuantumWork Qubit Relational Stress
+Built HilbertMatter LapseInverse Radiation Rotate SourceODE ThreeWaves Together
+Built CurvedMaxwell Feedback Geometry GravityFlow MagneticPair MatterVariation SectorQuantum Stationary
+Built ActionInterval Backreaction DynamicMaxwell SectorStress ShareWitness Unified
+Built EinsteinFlow FreeCoefficients HilbertEM LocalFields Readout ThreeLive
+Built CoefficientTests SectorSelection ThreeBalance TotalStress TwoStates
+Built Coupled FreeBalance FreeStationary JointSelection Lapse Spacetime
+Built FeedbackTest FreeFields IndependentLapse
+Built Curvature PhysicalPairs
+Built ClockRecovery
+Built ObservableAction
+Built Selection
+PASS 50 archived modules and 13 new modules
+'ActionObstruction.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.clock_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.primitive_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.reciprocal_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.boundary_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.recorded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.leg_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.compose_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.action_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.cross_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ActionObstruction.countermodel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.slopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.gain_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.singular_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRecovery.without_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.hamiltonian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.flow_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.rescale_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.conformal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.endpoint_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FreeStationary.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentLapse.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentLapse.lapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentLapse.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentLapse.momentum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentLapse.einstein_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.affine_of_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.mirror_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.reflection_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.no_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.no_doubling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.no_regularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.two_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.energy_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.work_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.perpendicular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.inverse_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.global_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.torque_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.universal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseLaw.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSelection.phase_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSelection.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSelection.manuscript' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSelection.phase_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointSelection.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.linear_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.add_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.canonical_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.canonical_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.one_setting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LapseInverse.reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.same_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.selects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MagneticPair.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableAction.irredundant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableAction.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableAction.recover_worked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.flat_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.responses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.gravity_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.compare_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.gravity_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.initial_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.initial_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.cell_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.initial_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalPairs.expanding_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.gravity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.phase_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.quantum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.phase_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.phase_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SectorSelection.published' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.exists_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.identify_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Selection.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShareWitness.different_shares' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bodies 138 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

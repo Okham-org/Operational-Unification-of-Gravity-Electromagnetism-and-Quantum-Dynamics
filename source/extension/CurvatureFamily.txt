@@ -1,0 +1,6 @@
+SymPy 1.13.1
+r^2 Ricci mixed diagonal [-(y + 3*z)/2, (y - z)/2, (y - z)/2, (y - z)/2]
+r^2 R y - 3*z
+r^4 J y**2 + 3*z**2
+r^4 K 12*x**2 - 8*x*y + 3*y**2 + 2*y*z + 3*z**2
+PASS: arbitrary isotropic pressure. Static spherical reduced equations supplied.

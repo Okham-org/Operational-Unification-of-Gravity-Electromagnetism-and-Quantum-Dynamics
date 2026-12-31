@@ -1,0 +1,431 @@
+{
+  "fuente": "https://www.uwosh.edu/faculty_staff/gutow/Chem_106_F07/VG_Example_Calorimetry_Report.pdf",
+  "llamadas": 12,
+  "cp": "523/125",
+  "pruebas": {
+    "1.1": {
+      "solo_suma": {
+        "variables": [
+          "eh",
+          "ec"
+        ],
+        "equations": [
+          "conservación"
+        ],
+        "augmented": [
+          [
+            10000,
+            10000,
+            12717221
+          ]
+        ],
+        "target": "ec",
+        "dimension": 1,
+        "point": [
+          "12717221/10000",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "equilibrio": {
+        "variables": [
+          "eh",
+          "ec",
+          "T"
+        ],
+        "equations": [
+          "conservación",
+          "agua caliente al equilibrio",
+          "agua fría al equilibrio"
+        ],
+        "augmented": [
+          [
+            10000,
+            10000,
+            0,
+            12717221
+          ],
+          [
+            10000,
+            0,
+            -509300,
+            -10048489
+          ],
+          [
+            0,
+            5000,
+            -252700,
+            -4985771
+          ]
+        ],
+        "target": "T",
+        "dimension": 0,
+        "point": [
+          "64768806553/101470000",
+          "32136417467/50735000",
+          "8184313/253675"
+        ],
+        "status": "fixed",
+        "value": "8184313/253675"
+      },
+      "clasico": "8184313/253675",
+      "prediccion": "8184313/253675",
+      "entrada_mh_mc_Th_Tc": [
+        "50.93",
+        "50.54",
+        "44.7",
+        "19.73"
+      ],
+      "observada": "176/5",
+      "diagnostico": {
+        "variables": [
+          "C"
+        ],
+        "equations": [
+          "recipiente inicialmente caliente"
+        ],
+        "augmented": [
+          [
+            156250,
+            20508399
+          ]
+        ],
+        "target": "C",
+        "dimension": 0,
+        "point": [
+          "20508399/156250"
+        ],
+        "status": "fixed",
+        "value": "20508399/156250"
+      },
+      "capacidad": "20508399/156250",
+      "intervalo": [
+        "3032311637/24000000",
+        "640446449/4700000"
+      ],
+      "error": "-745047/253675"
+    },
+    "1.2": {
+      "solo_suma": {
+        "variables": [
+          "eh",
+          "ec"
+        ],
+        "equations": [
+          "conservación"
+        ],
+        "augmented": [
+          [
+            2000,
+            2000,
+            2910337
+          ]
+        ],
+        "target": "ec",
+        "dimension": 1,
+        "point": [
+          "2910337/2000",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "equilibrio": {
+        "variables": [
+          "eh",
+          "ec",
+          "T"
+        ],
+        "equations": [
+          "conservación",
+          "agua caliente al equilibrio",
+          "agua fría al equilibrio"
+        ],
+        "augmented": [
+          [
+            2000,
+            2000,
+            0,
+            2910337
+          ],
+          [
+            2000,
+            0,
+            -130100,
+            -2566873
+          ],
+          [
+            0,
+            1250,
+            -104100,
+            -2053893
+          ]
+        ],
+        "target": "T",
+        "dimension": 0,
+        "point": [
+          "3786348437/5933200",
+          "3029660817/3708250",
+          "21908597/741650"
+        ],
+        "status": "fixed",
+        "value": "21908597/741650"
+      },
+      "clasico": "21908597/741650",
+      "prediccion": "21908597/741650",
+      "entrada_mh_mc_Th_Tc": [
+        "65.05",
+        "83.28",
+        "42.1",
+        "19.73"
+      ],
+      "observada": "281/10",
+      "diagnostico": {
+        "variables": [
+          "C"
+        ],
+        "equations": [
+          "recipiente inicialmente caliente"
+        ],
+        "augmented": [
+          [
+            1093750,
+            -69835667
+          ]
+        ],
+        "target": "C",
+        "dimension": 0,
+        "point": [
+          "-69835667/1093750"
+        ],
+        "status": "fixed",
+        "value": "-69835667/1093750"
+      },
+      "capacidad": "-69835667/1093750",
+      "intervalo": [
+        "-2353039237/35250000",
+        "-423290573/6950000"
+      ],
+      "error": "534116/370825"
+    },
+    "2.1": {
+      "solo_suma": {
+        "variables": [
+          "eh",
+          "ec"
+        ],
+        "equations": [
+          "conservación"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            2232
+          ]
+        ],
+        "target": "ec",
+        "dimension": 1,
+        "point": [
+          "2232/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "equilibrio": {
+        "variables": [
+          "eh",
+          "ec",
+          "T"
+        ],
+        "equations": [
+          "conservación",
+          "agua caliente al equilibrio",
+          "agua fría al equilibrio"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            0,
+            2232
+          ],
+          [
+            5,
+            0,
+            -124,
+            -2480
+          ],
+          [
+            0,
+            100,
+            -2827,
+            -56540
+          ]
+        ],
+        "target": "T",
+        "dimension": 0,
+        "point": [
+          "369024/1769",
+          "2103288/8845",
+          "50260/1769"
+        ],
+        "status": "fixed",
+        "value": "50260/1769"
+      },
+      "clasico": "50260/1769",
+      "prediccion": "50260/1769",
+      "entrada_mh_mc_Th_Tc": [
+        "24.80",
+        "28.27",
+        "38.0",
+        "20.0"
+      ],
+      "observada": "149/5",
+      "diagnostico": {
+        "variables": [
+          "C"
+        ],
+        "equations": [
+          "recipiente inicialmente caliente"
+        ],
+        "augmented": [
+          [
+            512500,
+            19268889
+          ]
+        ],
+        "target": "C",
+        "dimension": 0,
+        "point": [
+          "19268889/512500"
+        ],
+        "status": "fixed",
+        "value": "19268889/512500"
+      },
+      "capacidad": "19268889/512500",
+      "intervalo": [
+        "35668077/1037500",
+        "4600831/112500"
+      ],
+      "error": "-12281/8845"
+    },
+    "2.2": {
+      "solo_suma": {
+        "variables": [
+          "eh",
+          "ec"
+        ],
+        "equations": [
+          "conservación"
+        ],
+        "augmented": [
+          [
+            50,
+            50,
+            26527
+          ]
+        ],
+        "target": "ec",
+        "dimension": 1,
+        "point": [
+          "26527/50",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "equilibrio": {
+        "variables": [
+          "eh",
+          "ec",
+          "T"
+        ],
+        "equations": [
+          "conservación",
+          "agua caliente al equilibrio",
+          "agua fría al equilibrio"
+        ],
+        "augmented": [
+          [
+            50,
+            50,
+            0,
+            26527
+          ],
+          [
+            100,
+            0,
+            -3235,
+            -65347
+          ],
+          [
+            0,
+            500,
+            -11715,
+            -236643
+          ]
+        ],
+        "target": "T",
+        "dimension": 0,
+        "point": [
+          "17162969/55780",
+          "62152761/278900",
+          "414324/13945"
+        ],
+        "status": "fixed",
+        "value": "414324/13945"
+      },
+      "clasico": "414324/13945",
+      "prediccion": "414324/13945",
+      "entrada_mh_mc_Th_Tc": [
+        "32.35",
+        "23.43",
+        "36.6",
+        "20.2"
+      ],
+      "observada": "59/2",
+      "diagnostico": {
+        "variables": [
+          "C"
+        ],
+        "equations": [
+          "recipiente inicialmente caliente"
+        ],
+        "augmented": [
+          [
+            6250,
+            -43409
+          ]
+        ],
+        "target": "C",
+        "dimension": 0,
+        "point": [
+          "-43409/6250"
+        ],
+        "status": "fixed",
+        "value": "-43409/6250"
+      },
+      "capacidad": "-43409/6250",
+      "intervalo": [
+        "-1145893/112500",
+        "-790253/218750"
+      ],
+      "error": "5893/27890"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+CPython 3.14.4 NumPy 2.3.5
+Affinity 1
+Median microseconds per dimension query, 18 timed blocks, 3 warm-ups
+   n m d   profiles       scan        set
+  16 3 2     45.745      0.263      0.195
+  16 4 3     45.653      0.231      0.199
+  64 3 2     46.641      0.714      0.586
+  64 4 3     47.966      0.696      0.595
+ 256 3 2     53.492      2.542      2.188
+ 256 4 3     53.742      2.524      2.188
+CPython 3.14.4 NumPy 2.3.5
+Affinity 1
+Median microseconds per dimension query, 18 timed blocks, 3 warm-ups
+   n m d   profiles       scan        set
+  16 3 2     45.800      0.263      0.202
+  16 4 3     45.739      0.241      0.206
+  64 3 2     47.078      0.725      0.597
+  64 4 3     47.208      0.709      0.598
+ 256 3 2     53.576      2.615      2.189
+ 256 4 3     53.640      2.634      2.185

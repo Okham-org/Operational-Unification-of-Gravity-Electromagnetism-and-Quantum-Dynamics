@@ -1,0 +1,910 @@
+{
+  "denominators": {
+    "ket": 5,
+    "bloch": 25,
+    "slope": 25,
+    "energy": 25,
+    "work": 25,
+    "growth": 625
+  },
+  "rows": [
+    {
+      "ket": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "bloch": [
+        0,
+        0,
+        25
+      ],
+      "slope": [
+        0,
+        -350,
+        0
+      ],
+      "energy": 50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        5,
+        0,
+        0
+      ],
+      "bloch": [
+        0,
+        0,
+        25
+      ],
+      "slope": [
+        0,
+        -350,
+        0
+      ],
+      "energy": 50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        -5,
+        0,
+        0,
+        0
+      ],
+      "bloch": [
+        0,
+        0,
+        25
+      ],
+      "slope": [
+        0,
+        -350,
+        0
+      ],
+      "energy": 50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        -5,
+        0,
+        0
+      ],
+      "bloch": [
+        0,
+        0,
+        25
+      ],
+      "slope": [
+        0,
+        -350,
+        0
+      ],
+      "energy": 50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "bloch": [
+        0,
+        0,
+        -25
+      ],
+      "slope": [
+        0,
+        350,
+        0
+      ],
+      "energy": -50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "bloch": [
+        0,
+        0,
+        -25
+      ],
+      "slope": [
+        0,
+        350,
+        0
+      ],
+      "energy": -50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        0,
+        -5,
+        0
+      ],
+      "bloch": [
+        0,
+        0,
+        -25
+      ],
+      "slope": [
+        0,
+        350,
+        0
+      ],
+      "energy": -50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        0,
+        0,
+        -5
+      ],
+      "bloch": [
+        0,
+        0,
+        -25
+      ],
+      "slope": [
+        0,
+        350,
+        0
+      ],
+      "energy": -50,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        3,
+        0,
+        4,
+        0
+      ],
+      "bloch": [
+        24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        194,
+        0
+      ],
+      "energy": 154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        3,
+        0,
+        4
+      ],
+      "bloch": [
+        24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        194,
+        0
+      ],
+      "energy": 154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        -4,
+        0
+      ],
+      "bloch": [
+        24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        194,
+        0
+      ],
+      "energy": 154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        0,
+        -4
+      ],
+      "bloch": [
+        24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        194,
+        0
+      ],
+      "energy": 154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        3,
+        0,
+        0,
+        4
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "slope": [
+        -96,
+        98,
+        336
+      ],
+      "energy": -14,
+      "work": 168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        0,
+        3,
+        -4,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "slope": [
+        -96,
+        98,
+        336
+      ],
+      "energy": -14,
+      "work": 168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        0,
+        -4
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "slope": [
+        -96,
+        98,
+        336
+      ],
+      "energy": -14,
+      "work": 168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        4,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "slope": [
+        -96,
+        98,
+        336
+      ],
+      "energy": -14,
+      "work": 168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        3,
+        0,
+        -4,
+        0
+      ],
+      "bloch": [
+        -24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        2,
+        0
+      ],
+      "energy": -182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        3,
+        0,
+        -4
+      ],
+      "bloch": [
+        -24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        2,
+        0
+      ],
+      "energy": -182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        4,
+        0
+      ],
+      "bloch": [
+        -24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        2,
+        0
+      ],
+      "energy": -182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        0,
+        4
+      ],
+      "bloch": [
+        -24,
+        0,
+        -7
+      ],
+      "slope": [
+        0,
+        2,
+        0
+      ],
+      "energy": -182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        3,
+        0,
+        0,
+        -4
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "slope": [
+        96,
+        98,
+        -336
+      ],
+      "energy": -14,
+      "work": -168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "slope": [
+        96,
+        98,
+        -336
+      ],
+      "energy": -14,
+      "work": -168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        0,
+        4
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "slope": [
+        96,
+        98,
+        -336
+      ],
+      "energy": -14,
+      "work": -168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        -4,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "slope": [
+        96,
+        98,
+        -336
+      ],
+      "energy": -14,
+      "work": -168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "bloch": [
+        24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -2,
+        0
+      ],
+      "energy": 182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        4,
+        0,
+        3
+      ],
+      "bloch": [
+        24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -2,
+        0
+      ],
+      "energy": 182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        -3,
+        0
+      ],
+      "bloch": [
+        24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -2,
+        0
+      ],
+      "energy": 182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        0,
+        -3
+      ],
+      "bloch": [
+        24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -2,
+        0
+      ],
+      "energy": 182,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        4,
+        0,
+        0,
+        3
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "slope": [
+        -96,
+        -98,
+        336
+      ],
+      "energy": 14,
+      "work": 168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        0,
+        4,
+        -3,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "slope": [
+        -96,
+        -98,
+        336
+      ],
+      "energy": 14,
+      "work": 168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        0,
+        -3
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "slope": [
+        -96,
+        -98,
+        336
+      ],
+      "energy": 14,
+      "work": 168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        3,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "slope": [
+        -96,
+        -98,
+        336
+      ],
+      "energy": 14,
+      "work": 168,
+      "growth": -230496
+    },
+    {
+      "ket": [
+        4,
+        0,
+        -3,
+        0
+      ],
+      "bloch": [
+        -24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -194,
+        0
+      ],
+      "energy": -154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        4,
+        0,
+        -3
+      ],
+      "bloch": [
+        -24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -194,
+        0
+      ],
+      "energy": -154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        3,
+        0
+      ],
+      "bloch": [
+        -24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -194,
+        0
+      ],
+      "energy": -154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        0,
+        3
+      ],
+      "bloch": [
+        -24,
+        0,
+        7
+      ],
+      "slope": [
+        0,
+        -194,
+        0
+      ],
+      "energy": -154,
+      "work": 0,
+      "growth": 0
+    },
+    {
+      "ket": [
+        4,
+        0,
+        0,
+        -3
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "slope": [
+        96,
+        -98,
+        -336
+      ],
+      "energy": 14,
+      "work": -168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        0,
+        4,
+        3,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "slope": [
+        96,
+        -98,
+        -336
+      ],
+      "energy": 14,
+      "work": -168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        0,
+        3
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "slope": [
+        96,
+        -98,
+        -336
+      ],
+      "energy": 14,
+      "work": -168,
+      "growth": 230496
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        -3,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "slope": [
+        96,
+        -98,
+        -336
+      ],
+      "energy": 14,
+      "work": -168,
+      "growth": 230496
+    }
+  ],
+  "cases": {
+    "instant": {
+      "distinct_readings": 5,
+      "distinct_behaviours": 10,
+      "identifiable": false,
+      "additional_observations": [
+        "population_sign"
+      ],
+      "transitions_permitted": null
+    },
+    "with_sign": {
+      "distinct_readings": 10,
+      "distinct_behaviours": 10,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "with_energy": {
+      "distinct_readings": 10,
+      "distinct_behaviours": 10,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "populations": {
+      "distinct_readings": 4,
+      "distinct_behaviours": 10,
+      "identifiable": false,
+      "additional_observations": [
+        "u",
+        "v"
+      ],
+      "transitions_permitted": null
+    },
+    "zero_potential": {
+      "distinct_readings": 5,
+      "distinct_behaviours": 5,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "power_only": {
+      "distinct_readings": 5,
+      "distinct_behaviours": 5,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "growth": {
+      "distinct_readings": 5,
+      "distinct_behaviours": 7,
+      "identifiable": false,
+      "additional_observations": [
+        "population_sign"
+      ],
+      "transitions_permitted": null
+    }
+  }
+}

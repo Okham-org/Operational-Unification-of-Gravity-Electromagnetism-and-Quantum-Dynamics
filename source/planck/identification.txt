@@ -1,0 +1,7 @@
+no energy hbar, G, c, E: 1/2 1/2 -3/2 0
+energy threshold hbar, G, c, E: 0 1 -4 1
+exposure hbar, G, c, E: 2/3 1/3 -2/3 -1/3
+Single-shot length exponents for h g c a t k z : 1/2 1/2 -3/2 1/2 1/2 -1/2 -1/2
+Fixed cutoff: 25 of 64. Minimal: AB akB aktz tzA
+Cap fraction fixed. Energy, phase, shot and exposure slopes: 1 2 -4 -3
+Checked systems: 89

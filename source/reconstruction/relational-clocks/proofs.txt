@@ -1,0 +1,317 @@
+ClockRelease.expand	ClockRelease.lean	21
+ClockRelease.variation	ClockRelease.lean	30
+ClockRelease.momentum_eq	ClockRelease.lean	42
+ClockRelease.duality	ClockRelease.lean	53
+ClockRelease.unique_release	ClockRelease.lean	60
+ClockRelease.cross_deriv	ClockRelease.lean	75
+ClockRelease.change	ClockRelease.lean	92
+ClockRelease.position	ClockRelease.lean	108
+ClockRelease.release	ClockRelease.lean	115
+EchoForm.zero	EchoForm.lean	27
+EchoForm.flip	EchoForm.lean	32
+EchoForm.nonneg	EchoForm.lean	37
+EchoForm.symm	EchoForm.lean	42
+EchoForm.diag	EchoForm.lean	46
+EchoForm.midpoint	EchoForm.lean	52
+EchoForm.add	EchoForm.lean	61
+EchoForm.scale	EchoForm.lean	73
+EchoForm.represents	EchoForm.lean	92
+EchoForm.unique	EchoForm.lean	94
+EchoForm.necessary	EchoForm.lean	103
+EchoForm.cone	EchoForm.lean	110
+EchoForm.rejection	EchoForm.lean	127
+EchoTides.null_speed	EchoTides.lean	28
+EchoTides.separation	EchoTides.lean	39
+EchoTides.normalized	EchoTides.lean	57
+EchoTides.chain	EchoTides.lean	60
+EchoTides.first	EchoTides.lean	66
+EchoTides.second	EchoTides.lean	70
+EchoTides.recover	EchoTides.lean	85
+EchoTides.geodesic	EchoTides.lean	98
+EchoTides.zero_iff	EchoTides.lean	107
+EchoTides.stationary	EchoTides.lean	116
+EchoTides.interval	EchoTides.lean	155
+EchoTides.same_readings	EchoTides.lean	161
+EchoTides.length_derivative	EchoTides.lean	169
+EchoTides.lapse_derivative	EchoTides.lean	177
+EchoTides.base_rate	EchoTides.lean	188
+EchoTides.base_gradient	EchoTides.lean	191
+EchoTides.base_second	EchoTides.lean	195
+EchoTides.arbitrary_tide	EchoTides.lean	211
+EchoTides.echo_selects	EchoTides.lean	229
+EnergyLoops.pulse_balance	EnergyLoops.lean	25
+EnergyLoops.measured	EnergyLoops.lean	37
+EnergyLoops.trip_balance	EnergyLoops.lean	42
+EnergyLoops.repeated_bound	EnergyLoops.lean	53
+EnergyLoops.no_gain	EnergyLoops.lean	71
+EnergyLoops.closure	EnergyLoops.lean	82
+EnergyLoops.normalized	EnergyLoops.lean	89
+EnergyLoops.pulse_exists	EnergyLoops.lean	96
+EnergyLoops.trip_exists	EnergyLoops.lean	102
+EnergyLoops.exchange_iff	EnergyLoops.lean	113
+EnergyLoops.one_way	EnergyLoops.lean	137
+EnergyLoops.reusable_iff	EnergyLoops.lean	148
+EnergyLoops.lossy_network	EnergyLoops.lean	164
+FiniteBounds.remainder	FiniteBounds.lean	24
+FiniteBounds.coefficients	FiniteBounds.lean	40
+FiniteBounds.order_two	FiniteBounds.lean	48
+FiniteBounds.order_three	FiniteBounds.lean	57
+FiniteBounds.first_bound	FiniteBounds.lean	77
+FiniteBounds.second_bound	FiniteBounds.lean	88
+FiniteBounds.noise_attained	FiniteBounds.lean	103
+FiniteBounds.slope_optimum	FiniteBounds.lean	112
+FiniteBounds.second_optimum	FiniteBounds.lean	125
+FiniteBounds.log_derivatives	FiniteBounds.lean	143
+FiniteBounds.channel_bounds	FiniteBounds.lean	161
+FiniteBounds.exclude_zero	FiniteBounds.lean	178
+FromRecords.network	FromRecords.lean	21
+FromRecords.arbitrary_rates	FromRecords.lean	35
+FromRecords.potential	FromRecords.lean	50
+FromRecords.delay	FromRecords.lean	57
+FromRecords.fringe	FromRecords.lean	68
+FromRecords.joint	FromRecords.lean	85
+FromRecords.finite_fringes	FromRecords.lean	108
+IntervalLink.linear	IntervalLink.lean	23
+IntervalLink.regular_iff	IntervalLink.lean	33
+IntervalLink.positive	IntervalLink.lean	53
+IntervalLink.fit	IntervalLink.lean	57
+IntervalLink.matches_iff	IntervalLink.lean	62
+IntervalLink.normalized_iff	IntervalLink.lean	67
+IntervalLink.weak_normalized_iff	IntervalLink.lean	73
+IntervalLink.held_out	IntervalLink.lean	81
+IntervalLink.observed_iff	IntervalLink.lean	103
+IntervalLink.operational_iff	IntervalLink.lean	121
+Kinematics.square	Kinematics.lean	23
+Kinematics.example_rule	Kinematics.lean	29
+Kinematics.interval	Kinematics.lean	48
+Kinematics.resting	Kinematics.lean	60
+Kinematics.measured_rate	Kinematics.lean	69
+Kinematics.synchronization	Kinematics.lean	84
+Kinematics.mixed	Kinematics.lean	94
+MassTest.test_mass	MassTest.lean	16
+MassTest.independent	MassTest.lean	26
+MassTest.radius_order	MassTest.lean	42
+MassTest.mass_order	MassTest.lean	47
+MassTest.same_rate_iff	MassTest.lean	53
+MassTest.rescale	MassTest.lean	67
+MassTest.doubled	MassTest.lean	82
+Operational.share_strict	Operational.lean	29
+Operational.instrument_laws	Operational.lean	44
+Operational.transfer	Operational.lean	61
+Operational.compose	Operational.lean	70
+Operational.compose_advance	Operational.lean	91
+Operational.reading	Operational.lean	96
+Operational.base	Operational.lean	100
+Operational.internal	Operational.lean	105
+Operational.local_step	Operational.lean	122
+Operational.all_tick	Operational.lean	127
+Operational.projection	Operational.lean	133
+Operational.view_laws	Operational.lean	157
+Operational.active	Operational.lean	166
+Operational.aggregate_laws	Operational.lean	184
+Operational.calibrated	Operational.lean	202
+Operational.survey_eq	Operational.lean	215
+Operational.replace_rate	Operational.lean	227
+Operational.identifiable	Operational.lean	243
+RadialSurvey.positive	RadialSurvey.lean	17
+RadialSurvey.data	RadialSurvey.lean	42
+RadialSurvey.light	RadialSurvey.lean	50
+RadialSurvey.support	RadialSurvey.lean	56
+RadialSurvey.radial_tide	RadialSurvey.lean	59
+RadialSurvey.arbitrary	RadialSurvey.lean	69
+SmoothEcho.radial	SmoothEcho.lean	31
+SmoothEcho.test	SmoothEcho.lean	55
+SmoothEcho.mixed_scale	SmoothEcho.lean	75
+SmoothEcho.parallelogram	SmoothEcho.lean	81
+SmoothEcho.line	SmoothEcho.lean	87
+SmoothEcho.survey	SmoothEcho.lean	96
+SmoothEcho.rays_insufficient	SmoothEcho.lean	102
+SparseClocks.interpolate	SparseClocks.lean	21
+SparseClocks.jets	SparseClocks.lean	40
+SparseClocks.finite_rates	SparseClocks.lean	62
+SparseClocks.finite_survey	SparseClocks.lean	94
+TransportRates.single	TransportRates.lean	34
+TransportRates.append	TransportRates.lean	37
+TransportRates.walk_positive	TransportRates.lean	43
+TransportRates.telescope	TransportRates.lean	48
+TransportRates.closed_of_fit	TransportRates.lean	56
+TransportRates.obstruction	TransportRates.lean	61
+TransportRates.path_unique	TransportRates.lean	66
+TransportRates.reconstruct	TransportRates.lean	74
+TransportRates.normalized_iff	TransportRates.lean	87
+TransportRates.fits_iff	TransportRates.lean	94
+TransportRates.rescale	TransportRates.lean	103
+TransportRates.unique_scale	TransportRates.lean	109
+TransportRates.reversible_positive	TransportRates.lean	124
+TransportRates.reversible_fits	TransportRates.lean	129
+TransportRates.weak_normalized_iff	TransportRates.lean	141
+TransportRates.weak_unique_scale	TransportRates.lean	146
+TransportRates.conflicting_routes	TransportRates.lean	152
+TransportRates.held_out	TransportRates.lean	159
+TransportRates.same_region	TransportRates.lean	180
+TransportRates.local_rescale	TransportRates.lean	188
+TransportRates.identifiable_iff	TransportRates.lean	206
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Built ActionCore EchoForm Exterior Localization Modelos Principios.Records StaticTides TransportRates
+Built EchoTides EnergyLoops Kinematics Mechanics Operational SmoothEcho
+Built ClockRelease FiniteBounds IntervalLink Relational SparseClocks
+Built ClockReadout MassTest RadialSurvey
+Built FromRecords
+PASS 9 archived modules and 14 new modules
+'ClockRelease.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.momentum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.unique_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.cross_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRelease.release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoForm.rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.null_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.same_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.length_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.lapse_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.base_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.base_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.base_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.arbitrary_tide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EchoTides.echo_selects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.pulse_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.trip_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.repeated_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.no_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.pulse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.trip_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.exchange_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.reusable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnergyLoops.lossy_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.order_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.first_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.noise_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.slope_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.second_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.log_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.channel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBounds.exclude_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.arbitrary_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FromRecords.finite_fringes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.regular_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.matches_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.normalized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.weak_normalized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.held_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.observed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntervalLink.operational_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.example_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.resting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.measured_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.synchronization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kinematics.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.test_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.radius_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.mass_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.same_rate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassTest.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.share_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.instrument_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.compose_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.local_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.all_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.view_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.aggregate_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.survey_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.replace_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Operational.identifiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialSurvey.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialSurvey.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialSurvey.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialSurvey.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialSurvey.radial_tide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialSurvey.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.mixed_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.survey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmoothEcho.rays_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseClocks.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseClocks.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseClocks.finite_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseClocks.finite_survey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.walk_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.closed_of_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.path_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.normalized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.fits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.unique_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.reversible_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.reversible_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.weak_normalized_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.weak_unique_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.conflicting_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.held_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.same_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.local_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransportRates.identifiable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bodies 153 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

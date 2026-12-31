@@ -1,0 +1,9 @@
+{
+  "name":"Two order readings and one curvature slope",
+  "P":-56, "W":14,
+  "observations":[
+    {"label":"A","kind":"J","p":2,"value":196},
+    {"label":"B","kind":"J","p":-1,"value":784},
+    {"label":"curvature","kind":"R","value":108}
+  ]
+}

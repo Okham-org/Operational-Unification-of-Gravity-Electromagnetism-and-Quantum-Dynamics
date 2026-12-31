@@ -1,0 +1,306 @@
+Accounts.transport	Accounts.lean	35
+Accounts.joint_laws	Accounts.lean	66
+Channels.fiber_sum	Channels.lean	22
+Channels.exact_iff	Channels.lean	30
+Channels.rows_iff	Channels.lean	35
+Channels.exists_iff	Channels.lean	53
+Channels.compose	Channels.lean	72
+Channels.words_iff	Channels.lean	81
+Channels.support_insufficient	Channels.lean	104
+Channels.phase_visible	Channels.lean	126
+Channels.no_intensity_rule	Channels.lean	148
+Colony.balance_iff	Colony.lean	49
+Colony.join_iff	Colony.lean	54
+Colony.maximal	Colony.lean	83
+CommonRecord.invariant	CommonRecord.lean	41
+CommonRecord.same	CommonRecord.lean	56
+CommonRecord.distinguish	CommonRecord.lean	59
+CommonRecord.complete	CommonRecord.lean	69
+CommonRecord.minimal	CommonRecord.lean	87
+CommonRecord.realizes_iff	CommonRecord.lean	98
+CommonRecord.joint	CommonRecord.lean	131
+CommonRecord.pooled_readout	CommonRecord.lean	146
+CommonRecord.old_iff	CommonRecord.lean	169
+CrossCalibration.pullback	CrossCalibration.lean	19
+CrossCalibration.split	CrossCalibration.lean	28
+CrossCalibration.rank	CrossCalibration.lean	37
+CrossCalibration.identify	CrossCalibration.lean	62
+CrossCalibration.predicts	CrossCalibration.lean	82
+CrossCalibration.stationary	CrossCalibration.lean	95
+CrossCalibration.hidden_family	CrossCalibration.lean	110
+ExchangeRates.probe_unit	ExchangeRates.lean	41
+ExchangeRates.probe_drift	ExchangeRates.lean	47
+ExchangeRates.reciprocal_suffices	ExchangeRates.lean	72
+ExchangeRates.balance_iff_reciprocal	ExchangeRates.lean	97
+ExchangeRates.balance_iff_linked	ExchangeRates.lean	109
+ExchangeRates.unweighted_balance_iff	ExchangeRates.lean	127
+ExchangeRates.inverse_weights	ExchangeRates.lean	132
+ExchangeRates.aligned_blind	ExchangeRates.lean	138
+ExchangeRates.smooth	ExchangeRates.lean	151
+ExchangeRates.local_flow	ExchangeRates.lean	158
+ExchangeRates.dot_deriv	ExchangeRates.lean	167
+ExchangeRates.dot_comm	ExchangeRates.lean	183
+ExchangeRates.norm_deriv	ExchangeRates.lean	187
+ExchangeRates.spin_deriv	ExchangeRates.lean	193
+ExchangeRates.energy_deriv	ExchangeRates.lean	198
+ExchangeRates.constant_on_interval	ExchangeRates.lean	225
+ExchangeRates.conserved_energy_norm	ExchangeRates.lean	231
+ExchangeRates.conserved_iff_balance	ExchangeRates.lean	242
+ExchangeRates.conserved_iff_linked	ExchangeRates.lean	270
+ExchangeRates.rate_of_torque	ExchangeRates.lean	274
+ExchangeRates.free_common_rate	ExchangeRates.lean	277
+ExchangeRates.distinct_rates	ExchangeRates.lean	284
+ExchangeRates.calibrated_generator	ExchangeRates.lean	304
+ExchangeRates.probe_gap	ExchangeRates.lean	316
+Experiments.faithful	Experiments.lean	31
+Experiments.probe	Experiments.lean	47
+Experiments.same_iff	Experiments.lean	56
+Experiments.common	Experiments.lean	67
+Families.finite_test	Families.lean	35
+Families.first_order	Families.lean	51
+Families.project	Families.lean	73
+Families.universal	Families.lean	91
+Families.preserves_iff	Families.lean	98
+Families.continuous_paths	Families.lean	112
+Families.coupled	Families.lean	144
+FormComposition.eval_pull	FormComposition.lean	26
+FormComposition.restrict_twice	FormComposition.lean	37
+FormComposition.common_covariance	FormComposition.lean	42
+FormComposition.common_response	FormComposition.lean	49
+FormComposition.common_derivative	FormComposition.lean	57
+FormComposition.common_ambiguity	FormComposition.lean	64
+FormComposition.invisible	FormComposition.lean	77
+FormComposition.cancellation	FormComposition.lean	82
+FormComposition.separate	FormComposition.lean	88
+FormComposition.edge_sum	FormComposition.lean	108
+FormComposition.polygon_sum	FormComposition.lean	121
+FormComposition.periods_iff	FormComposition.lean	133
+FormComposition.projected_periods	FormComposition.lean	151
+FormComposition.spin_kinetic	FormComposition.lean	167
+FormComposition.paired_difference	FormComposition.lean	178
+FormComposition.affine_integral	FormComposition.lean	184
+FormComposition.chord	FormComposition.lean	193
+FormComposition.square_period	FormComposition.lean	207
+FormComposition.boundary_iff	FormComposition.lean	212
+FormComposition.velocity_eval	FormComposition.lean	228
+FormComposition.paired_response	FormComposition.lean	236
+FormComposition.identify	FormComposition.lean	261
+FormComposition.all_periods	FormComposition.lean	276
+GlobalJoin.necessary	GlobalJoin.lean	37
+GlobalJoin.exists_iff	GlobalJoin.lean	47
+GlobalJoin.exists_row	GlobalJoin.lean	54
+GlobalJoin.lift_old	GlobalJoin.lean	78
+GlobalJoin.grow_exact	GlobalJoin.lean	112
+GlobalJoin.singleton_exact	GlobalJoin.lean	144
+GlobalJoin.exact_iff	GlobalJoin.lean	152
+GlobalJoin.views_realized	GlobalJoin.lean	171
+GlobalJoin.recombine_iff	GlobalJoin.lean	180
+GlobalJoin.full_port	GlobalJoin.lean	231
+GlobalJoin.triangle_matches	GlobalJoin.lean	241
+GlobalJoin.no_triangle	GlobalJoin.lean	260
+GlobalJoin.cycle	GlobalJoin.lean	267
+GlobalJoin.running_pair	GlobalJoin.lean	279
+GlobalJoin.all_projections	GlobalJoin.lean	300
+GlobalJoin.hidden_parity	GlobalJoin.lean	318
+GlobalJoin.running_spurious	GlobalJoin.lean	326
+Prediction.mechanical	Prediction.lean	15
+Prediction.reachable	Prediction.lean	25
+Prediction.calibrated	Prediction.lean	58
+Prediction.predicts_curvature	Prediction.lean	68
+Prediction.missing_link	Prediction.lean	81
+Residuals.first_order	Residuals.lean	18
+Residuals.project	Residuals.lean	40
+Residuals.simultaneous	Residuals.lean	50
+Residuals.joint_iff	Residuals.lean	66
+Residuals.realizes_iff	Residuals.lean	77
+SharedClock.normalized	SharedClock.lean	52
+SharedClock.single	SharedClock.lean	61
+SharedClock.scale_event	SharedClock.lean	74
+SharedClock.attained	SharedClock.lean	82
+SharedClock.same_leading	SharedClock.lean	105
+SharedClock.calibration	SharedClock.lean	114
+SharedClock.identify	SharedClock.lean	128
+SharedClock.profile_identifies	SharedClock.lean	132
+Variations.stationary_iff	Variations.lean	19
+Variations.first_variation	Variations.lean	43
+Variations.balance	Variations.lean	46
+Variations.interaction	Variations.lean	50
+Variations.independent	Variations.lean	58
+Variations.opposite	Variations.lean	77
+Variations.detection_iff	Variations.lean	96
+Variations.shared_squares	Variations.lean	115
+Wiring.replacement	Wiring.lean	26
+Wiring.sufficient	Wiring.lean	43
+Wiring.private_gate	Wiring.lean	59
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Built ActionCore Channels GlobalJoin InverseLaw Localization MaxwellXYZ Modelos Principios.Records
+Built ActionObstruction Colony ExchangeRates Mechanics Principios.Representation RelEinstein RelMaxwell RelSchrodinger Sectors WaveLift
+'AgentLanguage.exactMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.stableMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.signatureClosed' depends on axioms: [Quot.sound]
+'AgentLanguage.signatureMinimal' depends on axioms: [Classical.choice, Quot.sound]
+'AgentLanguage.sameMomentInsufficient' does not depend on any axioms
+Built Language QuantumWork Qubit Relational Stress
+'RelationalComposition.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalComposition.Realizes.run' does not depend on any axioms
+'RelationalComposition.Realizes.observe' does not depend on any axioms
+'RelationalComposition.Realizes.trans' does not depend on any axioms
+'RelationalComposition.Realizes.feedback' does not depend on any axioms
+'RelationalComposition.Realizes.link' does not depend on any axioms
+'RelationalComposition.Realizes.cascade' does not depend on any axioms
+'RelationalComposition.Realizes.link_observe' does not depend on any axioms
+'RelationalComposition.Hidden.locals' does not depend on any axioms
+'RelationalComposition.Hidden.no_next_reader' does not depend on any axioms
+'RelationalComposition.Hidden.no_realization' does not depend on any axioms
+Built Composition HilbertMatter LapseInverse Radiation Rotate SourceODE ThreeWaves Together
+Built CurvedMaxwell Feedback Geometry GravityFlow MagneticPair MatterVariation SectorQuantum Stationary Universal
+Built ActionInterval Backreaction CommonRecord DynamicMaxwell SectorStress ShareWitness Unified
+Built Accounts EinsteinFlow Experiments FreeCoefficients HilbertEM LocalFields Readout ThreeLive Wiring
+Built CoefficientTests Families SectorSelection ThreeBalance TotalStress TwoStates
+Built Coupled FormComposition FreeBalance FreeStationary JointSelection Lapse Spacetime
+Built FeedbackTest FreeFields IndependentLapse Variations
+Built Curvature PhysicalPairs Residuals
+Built ClockRecovery
+Built ObservableAction SharedClock
+Built Selection
+Built CrossCalibration
+Built Prediction
+PASS 67 archived modules and 15 new modules
+'Accounts.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Accounts.joint_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.fiber_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.rows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.exists_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.words_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.support_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.phase_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channels.no_intensity_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Colony.balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Colony.join_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Colony.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonRecord.invariant' depends on axioms: [propext]
+'CommonRecord.same' does not depend on any axioms
+'CommonRecord.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonRecord.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonRecord.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonRecord.realizes_iff' depends on axioms: [Classical.choice, Quot.sound]
+'CommonRecord.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonRecord.pooled_readout' does not depend on any axioms
+'CommonRecord.old_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.predicts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossCalibration.hidden_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.probe_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.probe_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.reciprocal_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.balance_iff_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.balance_iff_linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.unweighted_balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.inverse_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.aligned_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.local_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.dot_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.dot_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.norm_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.spin_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.energy_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.constant_on_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.conserved_energy_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.conserved_iff_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.conserved_iff_linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.rate_of_torque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.free_common_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.distinct_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.calibrated_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeRates.probe_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Experiments.faithful' depends on axioms: [propext]
+'Experiments.probe' does not depend on any axioms
+'Experiments.same_iff' depends on axioms: [propext, Quot.sound]
+'Experiments.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.preserves_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.continuous_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Families.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.eval_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.restrict_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.common_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.common_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.common_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.common_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.edge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.polygon_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.periods_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.projected_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.spin_kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.paired_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.affine_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.square_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.velocity_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.paired_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FormComposition.all_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalJoin.necessary' does not depend on any axioms
+'GlobalJoin.exists_iff' does not depend on any axioms
+'GlobalJoin.exists_row' does not depend on any axioms
+'GlobalJoin.lift_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalJoin.grow_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalJoin.singleton_exact' does not depend on any axioms
+'GlobalJoin.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalJoin.views_realized' does not depend on any axioms
+'GlobalJoin.recombine_iff' depends on axioms: [propext, Quot.sound]
+'GlobalJoin.full_port' depends on axioms: [propext]
+'GlobalJoin.triangle_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalJoin.no_triangle' does not depend on any axioms
+'GlobalJoin.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalJoin.running_pair' depends on axioms: [propext, Quot.sound]
+'GlobalJoin.all_projections' does not depend on any axioms
+'GlobalJoin.hidden_parity' does not depend on any axioms
+'GlobalJoin.running_spurious' depends on axioms: [propext, Quot.sound]
+'Prediction.mechanical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prediction.reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prediction.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prediction.predicts_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prediction.missing_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residuals.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residuals.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residuals.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residuals.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residuals.realizes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.scale_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.same_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedClock.profile_identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.stationary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.detection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Variations.shared_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wiring.replacement' depends on axioms: [Classical.choice, Quot.sound]
+'Wiring.sufficient' depends on axioms: [Classical.choice, Quot.sound]
+'Wiring.private_gate' does not depend on any axioms
+
+Bodies 134 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

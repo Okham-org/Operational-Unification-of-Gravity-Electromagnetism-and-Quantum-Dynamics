@@ -1,0 +1,27 @@
+Projectile. Height RMSE in mm at the observed horizontal position
+train  test  direct_y(x)  via_inverse_x(t)
+    3     8        6.719            25.343
+    4     7       30.115            21.301
+    5     6       19.170            15.256
+    6     5       17.960            16.302
+    7     4       15.165            15.865
+  direct coefficients (x², x, 1) [-1.68242599e+00  1.36284938e+00  3.63209216e-04]
+  eliminated coefficients         [-1.68072917e+00  1.35928333e+00  1.29375714e-03]
+    8     3       15.715            18.154
+    9     2       15.603            20.217
+   10     1       12.945            21.993
+Fixed-fit elimination agrees with evaluation via time within 1e-12 m.
+
+Dimer transfer from 189.5 C to 204.5 C. Normalized weight percentages
+min_high  conversion  matched_min_low  predicted  observed  error_pp
+     440        13.4           1484.8      1.896       0.6    +1.296
+     825        25.0           3284.5      3.162       1.6    +1.562
+    1200        34.0           4727.6      5.490       3.4    +2.090
+    1500        40.6           5992.6      7.103       5.1    +2.003
+    2040        51.1           8115.0      9.595       8.3    +1.295
+    3060        67.2          12442.5     14.026      13.8    +0.226
+    6060        88.5          26251.6     22.237      22.5    -0.263
+MAE 1.248 pp. RMSE 1.429 pp.
+Mean signed error +1.173 pp.
+Largest reversal: (23.60, 2.80) to (25.00, 1.60).
+Lower bound on maximum absolute error under monotonicity: 0.600 pp.

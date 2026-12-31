@@ -1,0 +1,19 @@
+400 rational detector checks. Retuned gain 1/6.
+p 0.50 k 1.000000 cutoff 1.77245385 in Planck lengths
+p 1.00 k 1.000000 cutoff 2.50662827 in Planck lengths
+p 0.50 k 3.141593 cutoff 1.00000000 in Planck lengths
+p 0.50 k 4.000000 cutoff 0.88622693 in Planck lengths
+length    E   single-click   minimum N   exposure   N*x^4    W*x^3
+1.00000 0.2500000 0.0155437891         45     11.25000  45.00000  11.25000
+0.50000 0.1250000 0.00097624465        710     88.75000  44.37500  11.09375
+0.25000 0.0625000 6.10339145e-05      11357    709.81250  44.36328  11.09082
+0.12500 0.0312500 3.81469241e-06     181705   5678.28125  44.36157  11.09039
+0.06250 0.0156250 2.3841856e-07    2907270  45426.09375  44.36142  11.09035
+0.03125 0.0078125 1.49011611e-08   46516320 363408.75000  44.36142  11.09035
+0.01562 0.0039062 9.31322574e-10  744261118 2907269.99219  44.36142  11.09035
+If independent false-click probability is 1e-6 at zero displacement:
+N 45 false-positive probability 0.0000450
+N 710 false-positive probability 0.0007097
+N 11357 false-positive probability 0.0112928
+N 181705 false-positive probability 0.1661528
+N 2907270 false-positive probability 0.9453754

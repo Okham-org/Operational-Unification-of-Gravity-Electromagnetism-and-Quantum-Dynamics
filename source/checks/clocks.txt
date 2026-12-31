@@ -1,0 +1,19 @@
+Stationary spherical model with equal basal g and upward proper height
+k per m 1.090397054933E-16 m=GM/c^2 in metres 4.425882497642E-3
+height(m)  exp-1   Schwarzschild-1   exp-Rindler   exp-Schwarzschild   Rindler-Schwarzschild(radar)   proper_exp-Schwarzschild(radar)
+0.001 +1.090397055E-19 +1.090397055E-19 +5.944828687E-39 +1.711500635E-29 +1.711500634E-29 +1.711500635E-29
+0.33 +3.598310281E-17 +3.598310095E-17 +6.473918440E-34 +1.863824095E-24 +1.863824094E-24 +1.863824095E-24
+452.596 +4.935093455E-14 +4.934742890E-14 +1.217757370E-27 +3.505642587E-18 +3.505642586E-18 +3.505642587E-18
+1000 +1.090397055E-13 +1.090225932E-13 +5.944828687E-27 +1.711232038E-17 +1.711232037E-17 +1.711232038E-17
+10000000 +1.090397056E-9 +4.243430236E-10 +5.944828689E-19 +6.660540319E-10 +6.660540319E-10 +6.660540325E-10
+20200000 +2.202602053E-9 +5.281238068E-10 +2.425727899E-18 +1.674478247E-9 +1.674478246E-9 +1.674478249E-9
+The last two columns use a common base radar distance numerically equal to the first column.
+Three clocks, d=1 km. Schwarzschild and exponential second differences, Schwarzschild multiplicative defect
+-3.421390023E-17 +1.188965737E-26 -3.421390025E-17
+Chou. exp-linear, exp-Schwarzschild, absolute model gap / quoted uncertainty
+-1.961793467E-35 -5.647954516E-26 +3.529971572E-9
+Bothwell. Common local slope per downward mm and (observation-model)/quoted uncertainty
+-1.090397055E-19 +4.799871954E-1
+Tokyo Skytree. Uniform, trapezoid, gap in 1e-18. Then (observation-model)/clock uncertainty only
++49340.581426 +49337.074740 +3.506686 -0.646843 +0.168665
+PASS. Cross-checked at 70 and 100 decimal places.

@@ -1,0 +1,5 @@
+# Preserve the bytes covered by the Zenodo checksums.
+source/** -text
+SHA256SUMS -text
+*.pdf binary
+*.zip binary

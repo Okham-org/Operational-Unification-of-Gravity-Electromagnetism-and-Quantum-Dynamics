@@ -1,0 +1,10 @@
+Two order readings and one curvature slope
+Joint slopes: []
+Minimal conflicts: [('A', 'B', 'curvature')]
+  retain ('B', 'curvature') possible slopes ['-3']
+  retain ('A', 'curvature') possible slopes ['3']
+  retain ('A', 'B') possible slopes ['1']
+Positive control
+Joint slopes: ['1']
+Minimal conflicts: []
+PASS. Exact scalar model with a common signed branch. Synthetic inputs.

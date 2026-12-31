@@ -1,0 +1,15 @@
+Error = predicción − observación. T en °C y capacidad C en J/K.
+
+Ensayo 1 (descartado)
+Caso    RREF     Clásico   Registro    Error     C exigida   C con redondeo
+1.1   32.2630   32.2630   35.2000   -2.9370  131.2538 [126.3463, 136.2652]
+1.2   29.5403   29.5403   28.1000    1.4403  -63.8498 [-66.7529, -60.9051]
+n = 2, MAE = 2.1887 °C, RMSE = 2.3131 °C
+
+Ensayo 2 (retenido)
+Caso    RREF     Clásico   Registro    Error     C exigida   C con redondeo
+2.1   28.4115   28.4115   29.8000   -1.3885   37.5978 [34.3789, 40.8963]
+2.2   29.7113   29.7113   29.5000    0.2113   -6.9454 [-10.1857, -3.6126]
+n = 2, MAE = 0.7999 °C, RMSE = 0.9931 °C
+
+Sistemas resueltos = 12

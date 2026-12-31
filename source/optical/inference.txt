@@ -1,0 +1,6 @@
+Two-ring inverse floor parameter: 3773/599580 + 19/11991600 p + 1/666200 q
+Equal steps 12 23 31 in dB: 29/2 31 23
+Predicted minus reported in dB: -14/5 -2 0
+Static prediction and observed minus predicted in dB: -503/10 733/10
+Cycle change and minimum worst edge change, dB: 124/5 124/15
+Verified matrices: 29

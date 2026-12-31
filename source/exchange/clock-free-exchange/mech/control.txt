@@ -1,0 +1,14 @@
+Galileo. Punti. Signed errors are prediction minus observation.
+H  observed  rolling  error  sliding
+300 800 842.445420 +42.445420 996.794864
+600 1172 1191.397739 +19.397739 1409.680815
+800 1328 1375.707610 +47.707610 1627.759196
+1000 1500 1538.087867 +38.087867 1819.890107
+rolling MAE=36.909659 RMSE=38.420657 punti
+sliding MAE=263.531245 RMSE=268.051135 punti
+Joule. First series. One aggregate comparison.
+gross=8261.648352481 J   resistance=57.708188993 J   capacity=14681.104449969 J/degF
+rise=0.558809468 degF   raw=0.575250 degF   corrected=0.563209 degF
+vs raw -0.016440532 degF   -2.857980%
+vs corrected -0.004399532 degF   -0.781154%
+ignoring resistance 0.562740248 degF

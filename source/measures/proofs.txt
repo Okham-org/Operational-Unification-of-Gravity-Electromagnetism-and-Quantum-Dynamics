@@ -1,0 +1,92 @@
+name	source	line
+ClockSpacing.visibility_period	ClockSpacing.lean	24
+ClockSpacing.zeros_after	ClockSpacing.lean	34
+ClockSpacing.next_zero	ClockSpacing.lean	49
+ClockSpacing.measured_gap	ClockSpacing.lean	66
+ClockSpacing.rate_pos	ClockSpacing.lean	73
+ClockSpacing.ratio	ClockSpacing.lean	78
+LinearFluidInvariant.freezeRatio	LinearFluidInvariant.lean	27
+LinearFluidInvariant.affine	LinearFluidInvariant.lean	54
+LinearFluidInvariant.fixedShape	LinearFluidInvariant.lean	66
+LinearFluidInvariant.identifyRadiation	LinearFluidInvariant.lean	98
+Radial.invariant	Radial.lean	15
+Radial.fourth	Radial.lean	21
+Radial.ratio	Radial.lean	26
+Radial.surface	Radial.lean	35
+Radial.reduction	Radial.lean	48
+Radial.point_eq	Radial.lean	56
+Radial.slope_eq	Radial.lean	62
+Radial.decay	Radial.lean	77
+Radial.strict	Radial.lean	94
+Radial.radiation	Radial.lean	105
+Radial.nonnegative	Radial.lean	108
+Radial.barrier	Radial.lean	125
+Radial.kretsch_form	Radial.lean	147
+Radial.radiation_invariants	Radial.lean	152
+Radial.radiation_profile	Radial.lean	158
+Radial.clock	Radial.lean	165
+Radial.branch	Radial.lean	176
+Radial.recover	Radial.lean	182
+Radial.contraction	Radial.lean	192
+Radial.twoRadii	Radial.lean	205
+RadiationInvariant.freezeRatio	RadiationInvariant.lean	25
+RadiationInvariant.affine	RadiationInvariant.lean	50
+RadiationInvariant.forced	RadiationInvariant.lean	61
+RadiationInvariant.dissipation	RadiationInvariant.lean	89
+StateShape.jets	StateShape.lean	40
+StateShape.measured	StateShape.lean	65
+StateShape.forecast	StateShape.lean	82
+StateShape.standard	StateShape.lean	92
+StateShape.dimensionless	StateShape.lean	102
+StateShape.reconstruction	StateShape.lean	120
+
+ClockSpacing 6 796406dee0757c8db2f0f8e1cacc2ba35047b1664d3df2098a1d7db26460f616
+LinearFluidInvariant 4 3018f0b335447e6869383dd55d159782384754695334c6f7c0318804e6b98229
+Radial 20 9294f6b7c54abb27dc9d4e97c48da2ef0d01f1a6d2b7f1c90240bb03075b8459
+RadiationInvariant 4 c147372fecd7da83853e05f6f8f0db84fd59e1a1b1819988c95d9d149072d523
+StateShape 6 f35e3f69e6a8b2981943faf35b31a5d75e5828597e38572f66869d351d55aa8c
+
+'ClockSpacing.visibility_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSpacing.zeros_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSpacing.next_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSpacing.measured_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSpacing.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSpacing.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearFluidInvariant.freezeRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearFluidInvariant.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearFluidInvariant.fixedShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinearFluidInvariant.identifyRadiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.point_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.slope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.kretsch_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.radiation_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.radiation_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Radial.twoRadii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationInvariant.freezeRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationInvariant.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationInvariant.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationInvariant.dissipation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateShape.jets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateShape.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateShape.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateShape.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateShape.dimensionless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateShape.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Bodies 40 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

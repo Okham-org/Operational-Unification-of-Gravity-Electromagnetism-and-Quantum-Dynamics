@@ -1,0 +1,374 @@
+[
+  {
+    "name": "magnetic deflection",
+    "coarse": {
+      "variables": [
+        "A",
+        "B",
+        "orientation",
+        "signed_bend"
+      ],
+      "equations": [
+        "total weight",
+        "coarse reading",
+        "resolved witness",
+        "instrument"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "signed_bend",
+      "dimension": 1,
+      "point": [
+        "1/2",
+        "1/2",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "1/2",
+        "-1/2",
+        "1",
+        "1"
+      ]
+    },
+    "resolved_plus": {
+      "variables": [
+        "A",
+        "B",
+        "orientation",
+        "signed_bend"
+      ],
+      "equations": [
+        "total weight",
+        "coarse reading",
+        "resolved witness",
+        "instrument",
+        "resolve"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "target": "signed_bend",
+      "dimension": 0,
+      "point": [
+        "1",
+        "0",
+        "1",
+        "1"
+      ],
+      "status": "fixed",
+      "value": "1"
+    },
+    "resolved_minus": {
+      "variables": [
+        "A",
+        "B",
+        "orientation",
+        "signed_bend"
+      ],
+      "equations": [
+        "total weight",
+        "coarse reading",
+        "resolved witness",
+        "instrument",
+        "resolve"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          -1
+        ]
+      ],
+      "target": "signed_bend",
+      "dimension": 0,
+      "point": [
+        "0",
+        "1",
+        "-1",
+        "-1"
+      ],
+      "status": "fixed",
+      "value": "-1"
+    }
+  },
+  {
+    "name": "two-level phase",
+    "coarse": {
+      "variables": [
+        "A",
+        "B",
+        "coherence",
+        "bright_probability"
+      ],
+      "equations": [
+        "total weight",
+        "coarse reading",
+        "resolved witness",
+        "instrument"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "bright_probability",
+      "dimension": 1,
+      "point": [
+        "0",
+        "1",
+        "-1",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "1",
+        "-1",
+        "2",
+        "1"
+      ]
+    },
+    "resolved_plus": {
+      "variables": [
+        "A",
+        "B",
+        "coherence",
+        "bright_probability"
+      ],
+      "equations": [
+        "total weight",
+        "coarse reading",
+        "resolved witness",
+        "instrument",
+        "resolve"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "target": "bright_probability",
+      "dimension": 0,
+      "point": [
+        "1",
+        "0",
+        "1",
+        "1"
+      ],
+      "status": "fixed",
+      "value": "1"
+    },
+    "resolved_minus": {
+      "variables": [
+        "A",
+        "B",
+        "coherence",
+        "bright_probability"
+      ],
+      "equations": [
+        "total weight",
+        "coarse reading",
+        "resolved witness",
+        "instrument",
+        "resolve"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          -1
+        ]
+      ],
+      "target": "bright_probability",
+      "dimension": 0,
+      "point": [
+        "0",
+        "1",
+        "-1",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "0"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+fixed ratio=0, fixed g1=0, fixed g2=0 dimension 2 invariant none
+fixed ratio=0, fixed g1=0, fixed g2=1 dimension 1 invariant g2,alpha2,beta2
+fixed ratio=0, fixed g1=1, fixed g2=0 dimension 1 invariant g1,alpha1,beta1
+fixed ratio=0, fixed g1=1, fixed g2=1 dimension 0 invariant g1,alpha1,beta1,g2,alpha2,beta2
+fixed ratio=1, fixed g1=0, fixed g2=0 dimension 1 invariant none
+fixed ratio=1, fixed g1=0, fixed g2=1 dimension 0 invariant g1,alpha1,beta1,g2,alpha2,beta2
+fixed ratio=1, fixed g1=1, fixed g2=0 dimension 0 invariant g1,alpha1,beta1,g2,alpha2,beta2
+fixed ratio=1, fixed g1=1, fixed g2=1 dimension 0 invariant g1,alpha1,beta1,g2,alpha2,beta2
+Checked systems: 48

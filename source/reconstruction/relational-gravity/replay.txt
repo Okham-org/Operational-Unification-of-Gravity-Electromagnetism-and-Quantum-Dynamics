@@ -1,0 +1,10 @@
+PASS relational-gravity input checksums and 107 indexed declarations
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+relational-gravity compiled 2 modules from lean
+relational-gravity compiled 5 modules from relational-clocks
+relational-gravity compiled 4 modules from ../dynamics/relational-action
+relational-gravity compiled 7 modules from relational-covariance
+relational-gravity compiled 4 modules from relational-sources
+relational-gravity compiled 6 modules from relational-gravity
+Lean default kernel accepts the solution
+PASS relational-gravity default Lean kernel replay of 107 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']

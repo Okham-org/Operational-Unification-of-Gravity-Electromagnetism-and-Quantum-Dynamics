@@ -1,0 +1,11 @@
+ratio 20 subsets. Minimal: R, UV
+normalized 16 subsets. Minimal: RU, RV, UV
+absolute 4 subsets. Minimal: RULE, RVLE, UVLE
+uncoupled unresolved scale dimensions 2
+reciprocal unresolved scale dimensions 1
+calibrated unresolved scale dimensions 0
+3 samples, unrestricted cubic ambiguity 1
+4 samples, unrestricted cubic ambiguity 0
+Predicted U 3
+Predicted V 2
+Checked systems: 167

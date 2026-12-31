@@ -1,0 +1,2045 @@
+[
+  {
+    "test": "two-ring slacks (0, 0)",
+    "answer": {
+      "variables": [
+        "alpha",
+        "beta",
+        "p",
+        "q"
+      ],
+      "equations": [
+        "11 dBm",
+        "13 dBm",
+        "p",
+        "q"
+      ],
+      "augmented": [
+        [
+          18,
+          120960,
+          1,
+          0,
+          4460
+        ],
+        [
+          19,
+          793880,
+          0,
+          -1,
+          8900
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "beta",
+      "dimension": 0,
+      "point": [
+        "6160402/29979",
+        "3773/599580",
+        "0",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "3773/599580"
+    }
+  },
+  {
+    "test": "two-ring slacks (1, 0)",
+    "answer": {
+      "variables": [
+        "alpha",
+        "beta",
+        "p",
+        "q"
+      ],
+      "equations": [
+        "11 dBm",
+        "13 dBm",
+        "p",
+        "q"
+      ],
+      "augmented": [
+        [
+          18,
+          120960,
+          1,
+          0,
+          4460
+        ],
+        [
+          19,
+          793880,
+          0,
+          -1,
+          8900
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "target": "beta",
+      "dimension": 0,
+      "point": [
+        "61584173/299790",
+        "75479/11991600",
+        "1",
+        "0"
+      ],
+      "status": "fixed",
+      "value": "75479/11991600"
+    }
+  },
+  {
+    "test": "two-ring slacks (0, 1)",
+    "answer": {
+      "variables": [
+        "alpha",
+        "beta",
+        "p",
+        "q"
+      ],
+      "equations": [
+        "11 dBm",
+        "13 dBm",
+        "p",
+        "q"
+      ],
+      "augmented": [
+        [
+          18,
+          120960,
+          1,
+          0,
+          4460
+        ],
+        [
+          19,
+          793880,
+          0,
+          -1,
+          8900
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "target": "beta",
+      "dimension": 0,
+      "point": [
+        "30800498/149895",
+        "37739/5995800",
+        "0",
+        "1"
+      ],
+      "status": "fixed",
+      "value": "37739/5995800"
+    }
+  },
+  {
+    "test": "unrestricted slack check",
+    "answer": {
+      "variables": [
+        "alpha",
+        "beta",
+        "p",
+        "q",
+        "base"
+      ],
+      "equations": [
+        "11 dBm",
+        "13 dBm",
+        "beta reconstruction"
+      ],
+      "augmented": [
+        [
+          18,
+          120960,
+          1,
+          0,
+          0,
+          4460
+        ],
+        [
+          19,
+          793880,
+          0,
+          -1,
+          0,
+          8900
+        ],
+        [
+          0,
+          11991600,
+          -19,
+          -18,
+          -11991600,
+          0
+        ]
+      ],
+      "target": "base",
+      "dimension": 2,
+      "point": [
+        "6160402/29979",
+        "3773/599580",
+        "0",
+        "0",
+        "3773/599580"
+      ],
+      "status": "fixed",
+      "value": "3773/599580"
+    }
+  },
+  {
+    "test": "12 free",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "second shift"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          105
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          125
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "105",
+        "125",
+        "125",
+        "20",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "12 equal steps",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          105
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          125
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 0,
+      "point": [
+        "105",
+        "125",
+        "145",
+        "20",
+        "20"
+      ],
+      "status": "fixed",
+      "value": "145"
+    }
+  },
+  {
+    "test": "12 remove 0",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D13",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          125
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "125",
+        "125",
+        "125",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "12 remove 1",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          105
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "105",
+        "105",
+        "105",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "1",
+        "2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "12 remove 2",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          105
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          125
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "105",
+        "125",
+        "125",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "12 remove 3",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          105
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          125
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "105",
+        "125",
+        "0",
+        "20",
+        "20"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "23 free",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "second shift"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          230
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          270
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "230",
+        "270",
+        "270",
+        "40",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "23 equal steps",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          230
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          270
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 0,
+      "point": [
+        "230",
+        "270",
+        "310",
+        "40",
+        "40"
+      ],
+      "status": "fixed",
+      "value": "310"
+    }
+  },
+  {
+    "test": "23 remove 0",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D13",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          270
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "270",
+        "270",
+        "270",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "23 remove 1",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          230
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "230",
+        "230",
+        "230",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "1",
+        "2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "23 remove 2",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          230
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          270
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "230",
+        "270",
+        "270",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "23 remove 3",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          230
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          270
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "230",
+        "270",
+        "0",
+        "40",
+        "40"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "31 free",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "second shift"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          150
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          190
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "150",
+        "190",
+        "190",
+        "40",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "31 equal steps",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          150
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          190
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 0,
+      "point": [
+        "150",
+        "190",
+        "230",
+        "40",
+        "40"
+      ],
+      "status": "fixed",
+      "value": "230"
+    }
+  },
+  {
+    "test": "31 remove 0",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D13",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          190
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "190",
+        "190",
+        "190",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "-1",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "31 remove 1",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "first shift",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          150
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "150",
+        "150",
+        "150",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "1",
+        "2",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "31 remove 2",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "second shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          150
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          190
+        ],
+        [
+          0,
+          -1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "150",
+        "190",
+        "190",
+        "0",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  },
+  {
+    "test": "31 remove 3",
+    "answer": {
+      "variables": [
+        "D11",
+        "D13",
+        "D15",
+        "first",
+        "second"
+      ],
+      "equations": [
+        "D11",
+        "D13",
+        "first shift",
+        "invariant step"
+      ],
+      "augmented": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          150
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          190
+        ],
+        [
+          -1,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D15",
+      "dimension": 1,
+      "point": [
+        "150",
+        "190",
+        "0",
+        "40",
+        "40"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "common weights at 15",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "D"
+      ],
+      "equations": [
+        "12",
+        "23",
+        "31"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          0,
+          173
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          330
+        ],
+        [
+          -1,
+          0,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "D",
+      "dimension": 1,
+      "point": [
+        "503",
+        "330",
+        "0",
+        "-503"
+      ],
+      "status": "fixed",
+      "value": "-503"
+    }
+  },
+  {
+    "test": "cycle change",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "h12",
+        "h23",
+        "h31",
+        "sum"
+      ],
+      "equations": [
+        "pair 12",
+        "pair 23",
+        "pair 31",
+        "total"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          100
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "sum",
+      "dimension": 3,
+      "point": [
+        "-80",
+        "100",
+        "0",
+        "248",
+        "0",
+        "0",
+        "248"
+      ],
+      "status": "fixed",
+      "value": "248"
+    }
+  },
+  {
+    "test": "stationary edges",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "h12",
+        "h23",
+        "h31",
+        "sum"
+      ],
+      "equations": [
+        "pair 12",
+        "pair 23",
+        "pair 31",
+        "total",
+        "h12",
+        "h23",
+        "h31"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          100
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "target": "sum",
+      "status": "inconsistent"
+    }
+  },
+  {
+    "test": "individual h12",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "h12",
+        "h23",
+        "h31",
+        "sum"
+      ],
+      "equations": [
+        "pair 12",
+        "pair 23",
+        "pair 31",
+        "total"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          100
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "h12",
+      "dimension": 3,
+      "point": [
+        "-80",
+        "100",
+        "0",
+        "248",
+        "0",
+        "0",
+        "248"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "individual h23",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "h12",
+        "h23",
+        "h31",
+        "sum"
+      ],
+      "equations": [
+        "pair 12",
+        "pair 23",
+        "pair 31",
+        "total"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          100
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "h23",
+      "dimension": 3,
+      "point": [
+        "-80",
+        "100",
+        "0",
+        "248",
+        "0",
+        "0",
+        "248"
+      ],
+      "status": "free",
+      "direction": [
+        "0",
+        "-1",
+        "0",
+        "-1",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "individual h31",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "h12",
+        "h23",
+        "h31",
+        "sum"
+      ],
+      "equations": [
+        "pair 12",
+        "pair 23",
+        "pair 31",
+        "total"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          100
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "target": "h31",
+      "dimension": 3,
+      "point": [
+        "-80",
+        "100",
+        "0",
+        "248",
+        "0",
+        "0",
+        "248"
+      ],
+      "status": "free",
+      "direction": [
+        "1",
+        "0",
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0"
+      ]
+    }
+  },
+  {
+    "test": "balanced minimax representative",
+    "answer": {
+      "variables": [
+        "a",
+        "b",
+        "c",
+        "h12",
+        "h23",
+        "h31",
+        "sum"
+      ],
+      "equations": [
+        "pair 12",
+        "pair 23",
+        "pair 31",
+        "total",
+        "equal corrections 1",
+        "equal corrections 2"
+      ],
+      "augmented": [
+        [
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          68
+        ],
+        [
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0,
+          100
+        ],
+        [
+          -1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          80
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "target": "h31",
+      "dimension": 1,
+      "point": [
+        "8/3",
+        "52/3",
+        "0",
+        "248/3",
+        "248/3",
+        "248/3",
+        "248"
+      ],
+      "status": "fixed",
+      "value": "248/3"
+    }
+  }
+]

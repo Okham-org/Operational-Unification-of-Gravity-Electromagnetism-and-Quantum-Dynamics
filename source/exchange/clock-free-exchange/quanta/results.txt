@@ -1,0 +1,23 @@
+Capture. Inverse transition wavelengths in 1/pm. Residual = observed - predicted.
+29Si y_pred=3.979864929961, y_obs=3.979860156470, residual=-4.7734914E-6
+  linearized u_obs=3.167857E-6, u_pred<=1.927795E-6, u_res<=5.095652E-6, diagonal u_res=3.428800E-6
+  in historical eV, pred=4934403.336, obs=4934397.418, residual=-5.918, u_res<=6.318
+  ignoring recoil on all lines gives residual +628.646 eV
+  published aggregate (gamma - trap)/gamma x 1e7 = -9.54 +/- 8.02
+  aggregate minus sum of displayed lines = -0.043 eV
+33S y_pred=4.372334032139, y_obs=4.372334772289, residual=7.4014998E-7
+  linearized u_obs=1.816145E-6, u_pred<=1.829316E-6, u_res<=3.645461E-6, diagonal u_res=2.090615E-6
+  in historical eV, pred=5421002.978, obs=5421003.895, residual=+0.918, u_res<=4.520
+  ignoring recoil on all lines gives residual +736.435 eV
+  published aggregate (gamma - trap)/gamma x 1e7 = 2.22 +/- 5.15
+  aggregate minus sum of displayed lines = +0.508 eV
+Ng coincidence peaks, keV. E0 fixed at 661.6 keV. Published sum errors.
+angle  pred   obs    obs-pred  err_sum  angle_only  span_at_+/-4_deg
+ 30   545.6  479.7   -65.9      3.9      563.8    [541.7, 585.0]
+ 45   481.7  465.3   -16.4      3.8      479.7    [457.8, 502.1]
+ 60   418.5  394.7   -23.8     16.0      401.6    [383.1, 421.2]
+ 90   308.8  295.5   -13.3      3.7      288.3    [277.4, 300.1]
+120   247.1  229.7   -17.4      3.6      224.9    [219.2, 231.1]
+135   229.8  211.6   -18.2      3.6      206.1    [202.2, 210.4]
+150   213.2  193.7   -19.5      3.6      193.7    [191.3, 196.4]
+Mean signed residual = -24.929 keV

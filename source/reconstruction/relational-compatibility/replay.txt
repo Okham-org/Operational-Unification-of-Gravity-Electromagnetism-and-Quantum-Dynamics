@@ -1,0 +1,12 @@
+PASS relational-compatibility input checksums and 164 indexed declarations
+PASS synthetic comparison for three preparations and six windows each
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+relational-compatibility compiled 2 modules from lean
+relational-compatibility compiled 6 modules from ../dynamics/relational-action
+relational-compatibility compiled 7 modules from ../dynamics/relational-field
+relational-compatibility compiled 3 modules from relational-covariance
+relational-compatibility compiled 17 modules from ../dynamics/relational-backreaction
+relational-compatibility compiled 4 modules from relational-selection
+relational-compatibility compiled 12 modules from relational-compatibility
+Lean default kernel accepts the solution
+PASS relational-compatibility default Lean kernel replay of 164 bodies. Axioms ['Classical.choice', 'Quot.sound', 'propext']

@@ -1,0 +1,124 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+'AgentLanguage.exactMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.stableMessage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgentLanguage.signatureClosed' depends on axioms: [Quot.sound]
+'AgentLanguage.signatureMinimal' depends on axioms: [Classical.choice, Quot.sound]
+'AgentLanguage.sameMomentInsufficient' does not depend on any axioms
+'RelationalComposition.realizable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalComposition.Realizes.run' does not depend on any axioms
+'RelationalComposition.Realizes.observe' does not depend on any axioms
+'RelationalComposition.Realizes.trans' does not depend on any axioms
+'RelationalComposition.Realizes.feedback' does not depend on any axioms
+'RelationalComposition.Realizes.link' does not depend on any axioms
+'RelationalComposition.Realizes.cascade' does not depend on any axioms
+'RelationalComposition.Realizes.link_observe' does not depend on any axioms
+'RelationalComposition.Hidden.locals' does not depend on any axioms
+'RelationalComposition.Hidden.no_next_reader' does not depend on any axioms
+'RelationalComposition.Hidden.no_realization' does not depend on any axioms
+'RelationalBridge.presentation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalBridge.Presents.laws_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalBridge.spring_energy_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalBridge.hidden_register_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalBridge.radius_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelationalBridge.radius_global_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+Universal 15 72391e079b07bab4b52047fe6d82e9f9d4b36039d6fb9add50be224ede5381bd
+BalanceJoin 13 230f8a80bf8334a6922201b107d3213102523e77cbbe28df36b52f800906591c
+ObservableJoin 11 4cd40b840931438bd90ef1334d5b2e19d9b2251a48d915091b98e7b080597b79
+TableInterpreter 13 f10e9cea685df73dddc0a81c97267a9e0406c3687cd0960c658fab7375802c07
+Reservoir 9 9df60a0721898d7e45ab5f9c162f9352ae3cbe7933de34066c5126019bb3be99
+BinaryExample 11 9f118e3f652a84d4e62466f01ec0b54875413d6b86677a5cf872b48c0a8747fe
+Synthesis 18 c0c0226985d7e964254d49d3b1e0256f180e39ac7e603f47c59056df67a21250
+'Universal.finalMap' does not depend on any axioms
+'Universal.final_unique' depends on axioms: [Quot.sound]
+'Universal.reader_self' depends on axioms: [Quot.sound]
+'Universal.faithful_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.lawful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.cover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.bit_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.any_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.universal_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.exposed_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.covers_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.covers_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal.graph_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.join_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.exists_reader_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.sync_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.store_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.meter_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.sum_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.invisible_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BalanceJoin.tree_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableJoin.transport' does not depend on any axioms
+'ObservableJoin.read_pair' does not depend on any axioms
+'ObservableJoin.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableJoin.controller_iff' depends on axioms: [Classical.choice]
+'ObservableJoin.separating_iff' does not depend on any axioms
+'ObservableJoin.visible' does not depend on any axioms
+'ObservableJoin.words_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableJoin.private_distinct' does not depend on any axioms
+'ObservableJoin.parity_stable' does not depend on any axioms
+'ObservableJoin.parity_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObservableJoin.first_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.lookup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.load_injective' depends on axioms: [propext, Quot.sound]
+'TableInterpreter.table_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.pack_injective' depends on axioms: [propext, Quot.sound]
+'TableInterpreter.universal_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.every_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.finite_universality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.vector_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.bounded_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.bounded_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.strict_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TableInterpreter.diagonal' does not depend on any axioms
+'TableInterpreter.no_total_evaluator' does not depend on any axioms
+'Reservoir.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.budget_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.future_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.flexible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.unbounded_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.separate_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reservoir.reset_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.third_step' does not depend on any axioms
+'BinaryExample.reduction' does not depend on any axioms
+'BinaryExample.all_words_iff' depends on axioms: [Quot.sound]
+'BinaryExample.short_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.two_fail' does not depend on any axioms
+'BinaryExample.exact_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.six_size' depends on axioms: [propext, Quot.sound]
+'BinaryExample.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.six_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExample.six_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.future_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.futures_inject' depends on axioms: [Classical.choice, Quot.sound]
+'Synthesis.exact_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.count_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.countdown_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.table_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.all_contexts' depends on axioms: [Quot.sound]
+'Synthesis.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.same_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.no_relabelling' depends on axioms: [propext]
+'Synthesis.no_unique_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Synthesis.transfer_two' depends on axioms: [propext]
+'Synthesis.transfer_three' depends on axioms: [propext]
+'Synthesis.signed_three' depends on axioms: [propext]
+'Synthesis.double_debit' depends on axioms: [propext]
+
+Bodies 90 Axioms ['Classical.choice', 'Quot.sound', 'propext']
+Lean default kernel accepts the solution
+PASS Lean default kernel replay

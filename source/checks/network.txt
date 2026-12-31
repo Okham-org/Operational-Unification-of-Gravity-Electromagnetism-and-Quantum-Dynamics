@@ -1,0 +1,11 @@
+p 1/4 d12 3/2 u 0 -1/4 -1
+p 1/2 d12 1 u 0 -1/2 -1
+p 3/4 d12 1/2 u 0 -3/4 -1
+Work in order 12 minus order 21 under the mixed prescription 3/32
+Weighted model. Minimum, u1, u2 -1.990213878646 -0.967717686916 -1.145353197951
+Site 1 marginal by central difference -0.620050787654
+Site 2 marginal by central difference -0.681888458399
+Weighted cross derivatives -0.021918791372 -0.021918791372
+Linear cross derivatives -0.031250000000 -0.015625000000
+Remainder ratio on halving small loads 3.99999990
+PASS. Internal model checks only.

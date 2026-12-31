@@ -1,0 +1,181 @@
+{
+  "grids": {
+    "gradient": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "jets": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "constraint": [
+      0,
+      -24,
+      -48,
+      12,
+      -12,
+      -36,
+      48,
+      24,
+      0,
+      108,
+      84,
+      60
+    ],
+    "levels": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ]
+  },
+  "cases": {
+    "value": {
+      "distinct_readings": 1,
+      "distinct_behaviours": 2,
+      "identifiable": false,
+      "additional_observations": [
+        "first",
+        "second"
+      ],
+      "transitions_permitted": null
+    },
+    "tied": {
+      "distinct_readings": 5,
+      "distinct_behaviours": 6,
+      "identifiable": false,
+      "additional_observations": [
+        "first"
+      ],
+      "transitions_permitted": null
+    },
+    "independent": {
+      "distinct_readings": 9,
+      "distinct_behaviours": 9,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "evolution": {
+      "distinct_readings": 1,
+      "distinct_behaviours": 2,
+      "identifiable": false,
+      "additional_observations": [
+        "scale_rate",
+        "bare_energy"
+      ],
+      "transitions_permitted": null
+    },
+    "lapse": {
+      "distinct_readings": 11,
+      "distinct_behaviours": 11,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "free_energy": {
+      "distinct_readings": 1,
+      "distinct_behaviours": 3,
+      "identifiable": false,
+      "additional_observations": [
+        "source"
+      ],
+      "transitions_permitted": null
+    },
+    "source": {
+      "distinct_readings": 3,
+      "distinct_behaviours": 3,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    }
+  }
+}

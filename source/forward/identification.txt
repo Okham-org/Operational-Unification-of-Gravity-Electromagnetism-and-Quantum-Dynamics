@@ -1,0 +1,10 @@
+Three balances with unobserved residuals: 6 free fractions, no fixed output.
+Fixed links none -> invariant outputs none
+Fixed links k -> invariant outputs 23,32
+Fixed links b -> invariant outputs 31,13
+Fixed links b,k -> invariant outputs 23,32,31,13
+Fixed links a -> invariant outputs 12,21
+Fixed links a,k -> invariant outputs 12,21,23,32
+Fixed links a,b -> invariant outputs 12,21,31,13
+Fixed links a,b,k -> invariant outputs 12,21,23,32,31,13
+All three recombined accounts normalized. Checked systems: 57

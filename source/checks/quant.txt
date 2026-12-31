@@ -1,0 +1,9 @@
+Quartet correlations (rows a, a-prime and columns b, b-prime)
+[[ 0.49661094 -0.58742258]
+ [ 0.68860645  0.53467562]]
+S from rates = 2.307315579, S from counts = 2.307315579
+Propagated counting uncertainty = 0.034794493
+Ideal S = 2.828427125, observed minus ideal = -0.521111546
+Maximum correlation change from using rates = 1.11e-16
+16 exposure divisions avoided versus direct N/T normalization.
+No arithmetic saving relative to the published count formula.

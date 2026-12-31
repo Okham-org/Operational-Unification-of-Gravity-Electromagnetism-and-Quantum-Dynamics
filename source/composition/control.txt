@@ -1,0 +1,2 @@
+Synthetic preparation, T12 T21 T23 T32 T31 T13: 1/4 1/10 3/5 11/26 3/13 189/1978
+Interval endpoints: 2/5 1/2 Threshold: 24/335 Rejected alternative: 7/100

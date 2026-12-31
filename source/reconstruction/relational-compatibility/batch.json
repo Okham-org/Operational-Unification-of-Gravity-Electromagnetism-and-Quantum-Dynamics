@@ -1,0 +1,113 @@
+{
+  "modules": [
+    "CommonCone",
+    "RadialAction",
+    "QuantumScale",
+    "GaussAnnulus",
+    "ElectricFreedom",
+    "UniversalGravity",
+    "CellAccount",
+    "JointDynamics",
+    "JointCalibration",
+    "WholeTrajectory",
+    "FieldReference",
+    "SectorClock"
+  ],
+  "roots": 164,
+  "imports": {
+    "lean": [
+      "Modelos",
+      "Principios.Records"
+    ],
+    "../dynamics/relational-action": [
+      "ActionCore",
+      "Localization",
+      "RelEinstein",
+      "Mechanics",
+      "RelSchrodinger",
+      "Relational"
+    ],
+    "../dynamics/relational-field": [
+      "MaxwellXYZ",
+      "Stress",
+      "Qubit",
+      "Radiation",
+      "Rotate",
+      "SourceODE",
+      "CurvedMaxwell"
+    ],
+    "relational-covariance": [
+      "Gravity",
+      "ClockReadout",
+      "CouplingScales"
+    ],
+    "../dynamics/relational-backreaction": [
+      "Sectors",
+      "HilbertMatter",
+      "Geometry",
+      "Stationary",
+      "SectorQuantum",
+      "GravityFlow",
+      "DynamicMaxwell",
+      "SectorStress",
+      "ActionInterval",
+      "Backreaction",
+      "HilbertEM",
+      "LocalFields",
+      "EinsteinFlow",
+      "FreeCoefficients",
+      "TotalStress",
+      "FreeBalance",
+      "FreeFields"
+    ],
+    "relational-selection": [
+      "LapseInverse",
+      "SectorSelection",
+      "FreeStationary",
+      "PhysicalPairs"
+    ]
+  },
+  "base_sha256": {
+    "dynamics/relational-action/ActionCore.lean": "d90ab75f63f85e21e53556e1be1c5b6d75d194e08e93fcc6703ade81bac3e575",
+    "dynamics/relational-action/Localization.lean": "6af6cb867641090adc427bbb95d490b12625a407eac5c6b0069c15ef0d78b7f3",
+    "dynamics/relational-action/Mechanics.lean": "ad986988fa3166186e24785c05d38acfe753ce50c7d234e3726578e9b798061b",
+    "dynamics/relational-action/RelEinstein.lean": "92c8b7e0233966197af7f9a78fd96991454608ffe653de39d69f947171899e12",
+    "dynamics/relational-action/RelSchrodinger.lean": "9348a62c68410e2a5637e13098e19b884114e49cad5149eea554025857cc8f86",
+    "dynamics/relational-action/Relational.lean": "371743a8a4c29922cee22b3e3508bb3bbc7cd2ff290d0336be20173a40ca0a37",
+    "dynamics/relational-backreaction/ActionInterval.lean": "c9b6068b61a385021882dd09b7700bb140f192a2924d9db4826b20b30a937849",
+    "dynamics/relational-backreaction/Backreaction.lean": "94963e32354415e089011b81f254714ead01c72a2edeeb32824233717c306f7e",
+    "dynamics/relational-backreaction/DynamicMaxwell.lean": "44078211961af171e539abd6537054cc2749213d2e211e2087dce75a1704aa27",
+    "dynamics/relational-backreaction/EinsteinFlow.lean": "6bdc971fb5c3652965fd0474250882b45ea77f80017e9dd1dcdbaf3e16c6c377",
+    "dynamics/relational-backreaction/FreeBalance.lean": "b11d3221746c71287b2859eea04d6009f3576fb6ac7fb8eebe96cdc8cd240c16",
+    "dynamics/relational-backreaction/FreeCoefficients.lean": "3d61941a911b6faa4f30a8065d4aeb1c27535f47c3095d071f249aa1e8352687",
+    "dynamics/relational-backreaction/FreeFields.lean": "174f8702aef2e2e35e4b8c395e59c4ff31a6e8e6d763f79f7b70638eac7b7ec1",
+    "dynamics/relational-backreaction/Geometry.lean": "1ffebb21d465192e61cc6019921db8e9a7c909143397e7608c85bf2da11964f4",
+    "dynamics/relational-backreaction/GravityFlow.lean": "d6af4f58f2ecf72646e75275b7e11e541be01d72c4062e4ef94c3c9e944cfe0b",
+    "dynamics/relational-backreaction/HilbertEM.lean": "63f2d92152d6217d7a90b85c3560be7495d55325c9ba8c198e42aa3f5075694e",
+    "dynamics/relational-backreaction/HilbertMatter.lean": "776344cfa1cc00e537cb80f33468c316a1501f867cbdd12eb83b82312640a17a",
+    "dynamics/relational-backreaction/LocalFields.lean": "523912386d3e40b412205f6918ebbf4e4c912e09d52253d08dc6392df6f94184",
+    "dynamics/relational-backreaction/SectorQuantum.lean": "71373a3079e2f07bc23459be07db8c462ff2398917e09787843d55787655e115",
+    "dynamics/relational-backreaction/SectorStress.lean": "4e725fa2f2abd939f0dce717e5414f3e2055107068abe789e64e4ceb879cbca6",
+    "dynamics/relational-backreaction/Sectors.lean": "345fb57669637bad75b4964d8532e9d2de2d610d2f9fb09f2aaf8ed788003a37",
+    "dynamics/relational-backreaction/Stationary.lean": "a98712295affb698ee1afcb15217885039e0b7e60d06a09aa598b02a656be386",
+    "dynamics/relational-backreaction/TotalStress.lean": "8b9b9b490cdea01281b77fda8b383aff781bd958da6bf8cacc6b1001fb098d65",
+    "dynamics/relational-field/CurvedMaxwell.lean": "beba10379a0c896ce5de7f00c41da53c68c546b5de6a3fddddee8c68a8325549",
+    "dynamics/relational-field/MaxwellXYZ.lean": "719992c30d71b0e98c65f0828950baf7e0d446feea01c91573610b31266fa15b",
+    "dynamics/relational-field/Qubit.lean": "53954624ab685f5a3d334bb3f26789654f8ab9bb024e086b82d3d9d30c9c5905",
+    "dynamics/relational-field/Radiation.lean": "e261b232946a324574373fc05b228242c41a44e68edb7a3539bfd380120e9a6a",
+    "dynamics/relational-field/Rotate.lean": "9a573f7c7c7814619c7856ea2c0e87692ccf596e7aef8235a735e93106dee125",
+    "dynamics/relational-field/SourceODE.lean": "a122ee3ea58bf0a45cd0a435d4c8cbcd4b0f01000a6ca836196966b9dec29213",
+    "dynamics/relational-field/Stress.lean": "1976f4e67c0a845cada10cdbad37dfa1e1ca09c8f7be5c246f0bb36760fdafa2",
+    "dynamics/verify.py": "7942dcff1e2e04039688d492b5f1d8226d1bf97bd3e7bf9ea80da7b278a2126e",
+    "lean/Modelos.lean": "ca687930debe4d182c68336cb7015f1400d8bea8097e86132da61a332d403ccf",
+    "lean/Principios/Records.lean": "3998672245ba7b2f8fc65099b6d4efe6422963273e5518cdb5e94f83a8e546b4",
+    "reconstruction/relational-covariance/ClockReadout.lean": "feacfe73d7586793e86d14e8e693151424bf79b6c0ca80547499bade4f6892b3",
+    "reconstruction/relational-covariance/CouplingScales.lean": "a37bf468785ee7ff4ec7fe3a73641da48d1ef0d0b215e1c47c9e9cc1edef63ca",
+    "reconstruction/relational-covariance/Gravity.lean": "db4f91622ffaf7e657592c682767a017be6afa50c9361f1a4968aea603ba927c",
+    "reconstruction/relational-selection/FreeStationary.lean": "b0605f2aedcee4d944b458bddaab1141c9e12e5551380b98384f3df0490bac21",
+    "reconstruction/relational-selection/LapseInverse.lean": "a4fbb438b5c50ed159d0d7327df9cfe53740a9e422c0f644f0b81d0d5c94fb03",
+    "reconstruction/relational-selection/PhysicalPairs.lean": "7ceb0f2191340b8e0bd82ae53e7e8a603ef3ff8d64e6d83e7f60d003d3c2ede7",
+    "reconstruction/relational-selection/SectorSelection.lean": "b583bf79218807c6bc81ecb6b096dd6ae8d17acb149d7237532e649ee006b806",
+    "reconstruction/verify.py": "f3b52b9dcac987a7f295d2d584e5e955ab5dba9154abda996e95ed63dd15fa2e"
+  }
+}

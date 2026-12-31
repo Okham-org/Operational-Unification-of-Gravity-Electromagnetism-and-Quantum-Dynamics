@@ -1,0 +1,4 @@
+Mixed setting. Determinants 0, i, 0, -1.
+Detector 1/10 and 61/250. Fourth roots give 9, 16 and 64 distinct readings.
+Path and clock. The coherent and dephased states give W = 2 and W = 1.
+PASS 8 independent synthetic comparisons

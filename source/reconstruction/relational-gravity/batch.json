@@ -1,0 +1,71 @@
+{
+  "modules": [
+    "RelationalLaw",
+    "ThreeRates",
+    "StaticObstruction",
+    "TensorLaw",
+    "ClockGravity",
+    "EchoGravity"
+  ],
+  "roots": 107,
+  "imports": {
+    "lean": [
+      "Modelos",
+      "Principios.Records"
+    ],
+    "relational-clocks": [
+      "EchoForm",
+      "TransportRates",
+      "Kinematics",
+      "Operational",
+      "ClockRelease"
+    ],
+    "../dynamics/relational-action": [
+      "ActionCore",
+      "Localization",
+      "Mechanics",
+      "Relational"
+    ],
+    "relational-covariance": [
+      "ClockError",
+      "Gravity",
+      "MaxwellStress",
+      "StaticTides",
+      "ClockReadout",
+      "TidalReadout",
+      "Unmarked"
+    ],
+    "relational-sources": [
+      "RateBalance",
+      "Radiation",
+      "EnergyHistory",
+      "JointSource"
+    ]
+  },
+  "base_sha256": {
+    "dynamics/relational-action/ActionCore.lean": "d90ab75f63f85e21e53556e1be1c5b6d75d194e08e93fcc6703ade81bac3e575",
+    "dynamics/relational-action/Localization.lean": "6af6cb867641090adc427bbb95d490b12625a407eac5c6b0069c15ef0d78b7f3",
+    "dynamics/relational-action/Mechanics.lean": "ad986988fa3166186e24785c05d38acfe753ce50c7d234e3726578e9b798061b",
+    "dynamics/relational-action/Relational.lean": "371743a8a4c29922cee22b3e3508bb3bbc7cd2ff290d0336be20173a40ca0a37",
+    "dynamics/verify.py": "7942dcff1e2e04039688d492b5f1d8226d1bf97bd3e7bf9ea80da7b278a2126e",
+    "lean/Modelos.lean": "ca687930debe4d182c68336cb7015f1400d8bea8097e86132da61a332d403ccf",
+    "lean/Principios/Records.lean": "3998672245ba7b2f8fc65099b6d4efe6422963273e5518cdb5e94f83a8e546b4",
+    "reconstruction/relational-clocks/ClockRelease.lean": "3b8e605e6bdf992705c51ab4ca76fed345acb61a94506711d75ce4259b798ecc",
+    "reconstruction/relational-clocks/EchoForm.lean": "ad5bb18556b2b786ade7bdf417bc14a3594f3e65a3543546223a7dbb0a350542",
+    "reconstruction/relational-clocks/Kinematics.lean": "5d7a61146e3add7ffca21b5c49fba9233259689b96707b652ba614f45b3cf523",
+    "reconstruction/relational-clocks/Operational.lean": "fef6b451b1c5e1c1c5aea8e90974397b4335542d47e578b55d97a8bf07e71a27",
+    "reconstruction/relational-clocks/TransportRates.lean": "c829d77b4fc5d7fb9a98604f2e1e792df717a642236f6c6e07df5e08410c65d2",
+    "reconstruction/relational-covariance/ClockError.lean": "c22708a884901bf14bdf1255dd2d61083ebc5831caf6222f948e3d7c5dd869c1",
+    "reconstruction/relational-covariance/ClockReadout.lean": "feacfe73d7586793e86d14e8e693151424bf79b6c0ca80547499bade4f6892b3",
+    "reconstruction/relational-covariance/Gravity.lean": "db4f91622ffaf7e657592c682767a017be6afa50c9361f1a4968aea603ba927c",
+    "reconstruction/relational-covariance/MaxwellStress.lean": "ca97bcdaec9d1f19b4eab8e878b557b975c0b9ce6f39a8f7e34995bfa2600d8d",
+    "reconstruction/relational-covariance/StaticTides.lean": "0bf1b421f00045535f2485643e11387c7b69febae40574f4663d14b435e84b2f",
+    "reconstruction/relational-covariance/TidalReadout.lean": "72e3dea64622b45e64bd08deda63b3e2995087a76beed2bb0d4e44b21e947a90",
+    "reconstruction/relational-covariance/Unmarked.lean": "5b8f2f61c70623b130b1c070e5c9c180e6509ee9ad0222592d319448b6a73cf7",
+    "reconstruction/relational-sources/EnergyHistory.lean": "7b924b1887baecfa3c5677501a9d96f03f5f148b69a6b9603678f0e05d603afc",
+    "reconstruction/relational-sources/JointSource.lean": "5cd62944270e16a692b1a5e9f5655da13c71e50a96d47b7691062c30d633fa03",
+    "reconstruction/relational-sources/Radiation.lean": "cad759b79d7a0775dd788101f8a369ef9f7a8b2f20f3332f8f679db186a78005",
+    "reconstruction/relational-sources/RateBalance.lean": "049e363ed2409b543c907c3a90f6f90603688034e37f243b6d4b2613710f2be5",
+    "reconstruction/verify.py": "f3b52b9dcac987a7f295d2d584e5e955ab5dba9154abda996e95ed63dd15fa2e"
+  }
+}

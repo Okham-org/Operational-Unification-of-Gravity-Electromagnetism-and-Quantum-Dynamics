@@ -1,0 +1,11 @@
+Chou shift
+  measured 4.10000E-17 +/- 1.60000E-17
+  weak field 3.59831028E-17
+  (measured - weak field) / quoted uncertainty = +0.3136
+  |exponential - weak field| on this contrast = 1.96179E-35
+Bothwell slope per mm
+  measured -9.80000E-20 +/- 2.30000E-20
+  weak field -1.09039705E-19
+  (measured - weak field) / quoted uncertainty = +0.4800
+  |exponential - weak field| on this contrast = 5.94483E-39
+PASS. Both model intervals match the reduced expression for both contrasts.

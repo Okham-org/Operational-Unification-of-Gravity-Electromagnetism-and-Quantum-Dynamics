@@ -1,0 +1,7 @@
+Hyperfine energy fraction = 3.49154966E-16
+Published Eotvos ratio = (1.0E-9 +/- 1.4E-9)
+Differential coefficient sensitivity, linearized = 4.00968E+6
+Common coefficients 0, 1 and 2 all give zero differential acceleration.
+Rb/Cs logarithmic response per U/c^2 = (1.09091E-7 +/- 1.03636E-6)
+Published differential clock result reproduced at quoted precision.
+The sensitivity conversion is conditional and is not a confidence limit.

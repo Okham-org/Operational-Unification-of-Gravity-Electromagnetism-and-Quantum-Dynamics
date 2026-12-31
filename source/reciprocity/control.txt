@@ -1,0 +1,8 @@
+Both models ('5/2', '1/2') -> ('2', '1')
+Both models ('3/4', '9/4') -> ('1', '2')
+Two-column estimate 4/5 actual ratios 1 and 4/5
+Reserved (1,1) rect on ('1', '1') off ('1', '1')
+Reserved (1,1) linear on ('20/21', '22/21') off ('1', '1')
+800 positive preparations. Null equivalences and tolerance bound verified.
+Balanced drift control: false null at (2,1), zero total-power change.
+Earlier synthetic example. Null X/Y=3/2, g1/g2=1/2, reserved population=1/5.

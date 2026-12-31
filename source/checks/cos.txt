@@ -1,0 +1,10 @@
+tracer          z    measured     sd  model  (model-measured)/sd
+LRG1         0.510     21.863  0.425  22.741 +2.0668
+LRG2         0.706     19.455  0.330  20.171 +2.1690
+LRG3+ELG1    0.934     17.641  0.193  17.571 -0.3653
+ELG2         1.321     14.176  0.221  14.066 -0.4955
+QSO          1.484     12.817  0.516  12.882 +0.1254
+Lyman-alpha  2.330      8.632  0.101   8.618 -0.1402
+Maximum absolute normalized residual = 2.1690
+Maximum absolute numerical discrepancy = 7.105e-15
+PASS. No DESI parameter fit. Marginal residuals only, no joint significance.

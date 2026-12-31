@@ -1,0 +1,5 @@
+Gap      Smallest singular value   Rank at 1e-10   Exact count result
+    1       4.7103e-05                 3                  3
+  0.1       4.4776e-08                 3                  3
+ 0.01       4.4890e-11                 2                  3
+0.001       4.4925e-14                 2                  3

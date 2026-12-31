@@ -1,0 +1,928 @@
+{
+  "denominators": {
+    "ket": 5,
+    "bloch": 25,
+    "energy": 25,
+    "first": 25,
+    "speed_square": 139,
+    "acceleration": 139
+  },
+  "curvature": "u'' = (A+B*sqrt(C/139))/25",
+  "rows": [
+    {
+      "ket": [
+        3,
+        0,
+        0,
+        -4
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        0,
+        4
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        -4,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        3,
+        0,
+        0,
+        -4
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        0,
+        4
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        -4,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        96,
+        98,
+        -336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        3,
+        0,
+        0,
+        4
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        3,
+        -4,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        0,
+        -4
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        4,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": -1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        3,
+        0,
+        0,
+        4
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        3,
+        -4,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        -3,
+        0,
+        0,
+        -4
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -3,
+        4,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        -7
+      ],
+      "branch": 1,
+      "speed_square": 444,
+      "acceleration": -28,
+      "energy": 111,
+      "first": [
+        -96,
+        98,
+        336
+      ],
+      "curvature": [
+        -490,
+        -96,
+        444
+      ]
+    },
+    {
+      "ket": [
+        4,
+        0,
+        0,
+        -3
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        4,
+        3,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        0,
+        3
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        -3,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        4,
+        0,
+        0,
+        -3
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        4,
+        3,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        0,
+        3
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        -3,
+        0
+      ],
+      "bloch": [
+        0,
+        -24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        96,
+        -98,
+        -336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        4,
+        0,
+        0,
+        3
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        4,
+        -3,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        0,
+        -3
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        3,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": -1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        682,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        4,
+        0,
+        0,
+        3
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        4,
+        -3,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        -4,
+        0,
+        0,
+        -3
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    },
+    {
+      "ket": [
+        0,
+        -4,
+        3,
+        0
+      ],
+      "bloch": [
+        0,
+        24,
+        7
+      ],
+      "branch": 1,
+      "speed_square": 556,
+      "acceleration": 28,
+      "energy": 139,
+      "first": [
+        -96,
+        -98,
+        336
+      ],
+      "curvature": [
+        298,
+        0,
+        0
+      ]
+    }
+  ],
+  "cases": {
+    "gravity": {
+      "distinct_readings": 2,
+      "distinct_behaviours": 4,
+      "identifiable": false,
+      "additional_observations": [
+        "imbalance"
+      ],
+      "transitions_permitted": null
+    },
+    "state": {
+      "distinct_readings": 4,
+      "distinct_behaviours": 4,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "slope": {
+      "distinct_readings": 4,
+      "distinct_behaviours": 4,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    },
+    "branch": {
+      "distinct_readings": 4,
+      "distinct_behaviours": 8,
+      "identifiable": false,
+      "additional_observations": [
+        "branch"
+      ],
+      "transitions_permitted": null
+    },
+    "both": {
+      "distinct_readings": 2,
+      "distinct_behaviours": 8,
+      "identifiable": false,
+      "additional_observations": [
+        "imbalance",
+        "branch"
+      ],
+      "transitions_permitted": null
+    },
+    "complete": {
+      "distinct_readings": 8,
+      "distinct_behaviours": 8,
+      "identifiable": true,
+      "additional_observations": null,
+      "transitions_permitted": null
+    }
+  }
+}

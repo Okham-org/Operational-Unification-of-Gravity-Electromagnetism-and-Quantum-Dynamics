@@ -1,0 +1,210 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Built Symmetry
+Built InternalClock
+Built Exchange
+Built Localization
+Built ActionCore
+Built RelSchrodinger
+Built Qubit
+Built SourceODE
+Built RelEinstein
+Built HilbertMatter
+Built GravityFlow
+Built Backreaction
+Built FreeCoefficients
+Built MaxwellXYZ
+Built Stress
+Built Radiation
+Built Geometry
+Built EinsteinFlow
+Built Sectors
+Built Rotate
+Built SectorQuantum
+Built CurvedMaxwell
+Built DynamicMaxwell
+Built LocalFields
+Built HilbertEM
+Built SectorStress
+Built Stationary
+Built TotalStress
+Built FreeBalance
+Built Principios.Records
+Built Modelos
+Built AnchorCore
+Built CoupledAnchor
+Built PhaseResponse
+Built FreePhase
+Built ScaleBalance
+Built ScaleData
+Built LocalScale
+Built Exterior
+Built NewtonClock
+Built NewtonBridge
+Built ActionDensity
+Built FieldCalibration
+Built CurvatureScale
+Built JointScale
+Built ScaleOrbit
+Built ScaleDegree
+Compatible imports 47
+Built PrimitiveCount
+Built ModeCell
+Built OccupationOrbit
+Built PhysicalSlope
+Built JointInverse
+Built CalibratedAction
+Built SpinPhase
+Built Latitude
+Built ProjectiveWeight
+Built Horizontal
+Built Transverse
+Built PhaseCalibration
+Built PhaseSampling
+Compatible imports 60
+'PrimitiveCount.repeat_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.multiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.primitive_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.five_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.from_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.read_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimitiveCount.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.axial_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.magnetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.absolute_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.magnetic_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.same_length_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.recount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.supercell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.wave_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.read_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeCell.gap_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.match_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.replicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.source_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.physical_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.fixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.strength_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.initial_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.maxwell_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.work_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.unit_step' depends on axioms: [propext]
+'OccupationOrbit.fixed_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OccupationOrbit.step_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalSlope.matter_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalSlope.remove_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalSlope.readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalSlope.exchange_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalSlope.friedmann_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalSlope.field_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointInverse.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointInverse.unique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointInverse.scale_from_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointInverse.counted_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointInverse.count_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointInverse.relative_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CalibratedAction.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CalibratedAction.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CalibratedAction.counted_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CalibratedAction.both_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.kinetic_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.invariant_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.density_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.phase_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.lift_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.fixed_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.lag_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.closed_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpinPhase.one_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.population' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.kinetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.different_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.on_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.on_background' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.driven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Latitude.driven_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.return_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.any_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.quantization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectiveWeight.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.apply_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.driven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Horizontal.shared_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.phase_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.trace_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.apply_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.traceless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.driven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transverse.protocol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseCalibration.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseCalibration.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseCalibration.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseCalibration.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseCalibration.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSampling.collective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSampling.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSampling.unwrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSampling.finite_scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 137 theorem declarations in 13 new modules.
+Synthetic k^2, I, step per count, 8*pi*G and counts 4 2 2 9/40 (4, 5)
+Dimensionless slopes 1/15 1/30 and dimensional slopes 4/15 2/15
+Passed signed and dilation controls. Rejected six inconsistent inputs.
+Capacity eight yields [(5, 7)] and capacity ten yields [(5, 7), (10, 14)]
+All checks use synthetic data and conditional physical assumptions.
+168 bounded-error scans passed. Counts 4 and 24 agree on the grid.
+Maximum complex overlap error (RK4, 256 steps): 6.06e-10
+Single-preparation example from collective phase: N=4, I=2, 8*pi*G=9/40.
+The collective fourth power is simulated, not a physical observation.

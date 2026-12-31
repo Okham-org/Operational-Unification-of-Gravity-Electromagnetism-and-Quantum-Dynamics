@@ -1,0 +1,5035 @@
+{
+  "systems_solved": 166,
+  "cases": [
+    {
+      "id": "G300",
+      "group": "Galileo",
+      "unit": "punti",
+      "decode": "sqrt",
+      "estimate": 842.4454200209565,
+      "base": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            300
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 3,
+        "point": [
+          "300",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent",
+          "no loss",
+          "solid rolling",
+          "horizontal exit and vertical fall"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            300
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -2,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            -3312,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 0,
+        "point": [
+          "1500/7",
+          "600/7",
+          "0",
+          "4968000/7"
+        ],
+        "status": "fixed",
+        "value": "4968000/7"
+      },
+      "omit": {
+        "no loss": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "solid rolling",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              300
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "0",
+            "300",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "1/8280",
+            "-7/16560",
+            "1"
+          ]
+        },
+        "solid rolling": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              300
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "300",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "-1/3312",
+            "0",
+            "1"
+          ]
+        },
+        "horizontal exit and vertical fall": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "solid rolling"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              300
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "1500/7",
+            "600/7",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "G600",
+      "group": "Galileo",
+      "unit": "punti",
+      "decode": "sqrt",
+      "estimate": 1191.397738552735,
+      "base": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            600
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 3,
+        "point": [
+          "600",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent",
+          "no loss",
+          "solid rolling",
+          "horizontal exit and vertical fall"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            600
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -2,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            -3312,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 0,
+        "point": [
+          "3000/7",
+          "1200/7",
+          "0",
+          "9936000/7"
+        ],
+        "status": "fixed",
+        "value": "9936000/7"
+      },
+      "omit": {
+        "no loss": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "solid rolling",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              600
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "0",
+            "600",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "1/8280",
+            "-7/16560",
+            "1"
+          ]
+        },
+        "solid rolling": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              600
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "600",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "-1/3312",
+            "0",
+            "1"
+          ]
+        },
+        "horizontal exit and vertical fall": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "solid rolling"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              600
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "3000/7",
+            "1200/7",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "G800",
+      "group": "Galileo",
+      "unit": "punti",
+      "decode": "sqrt",
+      "estimate": 1375.7076101306661,
+      "base": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            800
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 3,
+        "point": [
+          "800",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent",
+          "no loss",
+          "solid rolling",
+          "horizontal exit and vertical fall"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            800
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -2,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            -3312,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 0,
+        "point": [
+          "4000/7",
+          "1600/7",
+          "0",
+          "13248000/7"
+        ],
+        "status": "fixed",
+        "value": "13248000/7"
+      },
+      "omit": {
+        "no loss": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "solid rolling",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              800
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "0",
+            "800",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "1/8280",
+            "-7/16560",
+            "1"
+          ]
+        },
+        "solid rolling": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              800
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "800",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "-1/3312",
+            "0",
+            "1"
+          ]
+        },
+        "horizontal exit and vertical fall": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "solid rolling"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              800
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "4000/7",
+            "1600/7",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "G1000",
+      "group": "Galileo",
+      "unit": "punti",
+      "decode": "sqrt",
+      "estimate": 1538.087866707974,
+      "base": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            1000
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 3,
+        "point": [
+          "1000",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "advance",
+          "spin",
+          "loss",
+          "range_sq"
+        ],
+        "equations": [
+          "descent",
+          "no loss",
+          "solid rolling",
+          "horizontal exit and vertical fall"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            1000
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -2,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            -3312,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "target": "range_sq",
+        "dimension": 0,
+        "point": [
+          "5000/7",
+          "2000/7",
+          "0",
+          "16560000/7"
+        ],
+        "status": "fixed",
+        "value": "16560000/7"
+      },
+      "omit": {
+        "no loss": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "solid rolling",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1000
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "0",
+            "1000",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "1/8280",
+            "-7/16560",
+            "1"
+          ]
+        },
+        "solid rolling": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "horizontal exit and vertical fall"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1000
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -3312,
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "0",
+            "1000",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/3312",
+            "-1/3312",
+            "0",
+            "1"
+          ]
+        },
+        "horizontal exit and vertical fall": {
+          "variables": [
+            "advance",
+            "spin",
+            "loss",
+            "range_sq"
+          ],
+          "equations": [
+            "descent",
+            "no loss",
+            "solid rolling"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1000
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              -2,
+              5,
+              0,
+              0,
+              0
+            ]
+          ],
+          "target": "range_sq",
+          "dimension": 1,
+          "point": [
+            "5000/7",
+            "2000/7",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "J",
+      "group": "Joule",
+      "unit": "degF",
+      "decode": "identity",
+      "estimate": 0.5588094676703517,
+      "base": {
+        "variables": [
+          "water",
+          "pulley",
+          "other",
+          "rise"
+        ],
+        "equations": [
+          "fall"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            1274967180
+          ]
+        ],
+        "target": "rise",
+        "dimension": 3,
+        "point": [
+          "1274967180",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "water",
+          "pulley",
+          "other",
+          "rise"
+        ],
+        "equations": [
+          "fall",
+          "resistance",
+          "no further loss",
+          "effective heat capacity"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            1,
+            0,
+            1274967180
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            8905735
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            -2265640649,
+            0
+          ]
+        ],
+        "target": "rise",
+        "dimension": 0,
+        "point": [
+          "1266061445",
+          "8905735",
+          "0",
+          "1266061445/2265640649"
+        ],
+        "status": "fixed",
+        "value": "1266061445/2265640649"
+      },
+      "omit": {
+        "resistance": {
+          "variables": [
+            "water",
+            "pulley",
+            "other",
+            "rise"
+          ],
+          "equations": [
+            "fall",
+            "no further loss",
+            "effective heat capacity"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1274967180
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              -2265640649,
+              0
+            ]
+          ],
+          "target": "rise",
+          "dimension": 1,
+          "point": [
+            "0",
+            "1274967180",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "2265640649",
+            "-2265640649",
+            "0",
+            "1"
+          ]
+        },
+        "no further loss": {
+          "variables": [
+            "water",
+            "pulley",
+            "other",
+            "rise"
+          ],
+          "equations": [
+            "fall",
+            "resistance",
+            "effective heat capacity"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1274967180
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              8905735
+            ],
+            [
+              1,
+              0,
+              0,
+              -2265640649,
+              0
+            ]
+          ],
+          "target": "rise",
+          "dimension": 1,
+          "point": [
+            "0",
+            "8905735",
+            "1266061445",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "2265640649",
+            "0",
+            "-2265640649",
+            "1"
+          ]
+        },
+        "effective heat capacity": {
+          "variables": [
+            "water",
+            "pulley",
+            "other",
+            "rise"
+          ],
+          "equations": [
+            "fall",
+            "resistance",
+            "no further loss"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              1,
+              0,
+              1274967180
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              8905735
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "target": "rise",
+          "dimension": 1,
+          "point": [
+            "1266061445",
+            "8905735",
+            "0",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "T",
+      "group": "Tokyo",
+      "unit": "1e-18",
+      "decode": "identity",
+      "estimate": 49337.07474032316,
+      "base": {
+        "variables": [
+          "ratio",
+          "shift",
+          "other"
+        ],
+        "equations": [
+          "equivalent work"
+        ],
+        "augmented": [
+          [
+            0,
+            1123443973421,
+            1123443973421,
+            55427439283237500
+          ]
+        ],
+        "target": "ratio",
+        "dimension": 2,
+        "point": [
+          "0",
+          "55427439283237500/1123443973421",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      "full": {
+        "variables": [
+          "ratio",
+          "shift",
+          "other"
+        ],
+        "equations": [
+          "equivalent work",
+          "ideal transfer",
+          "clock reads fractional energy"
+        ],
+        "augmented": [
+          [
+            0,
+            1123443973421,
+            1123443973421,
+            55427439283237500
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "target": "ratio",
+        "dimension": 0,
+        "point": [
+          "55427439283237500/1123443973421",
+          "55427439283237500/1123443973421",
+          "0"
+        ],
+        "status": "fixed",
+        "value": "55427439283237500/1123443973421"
+      },
+      "omit": {
+        "ideal transfer": {
+          "variables": [
+            "ratio",
+            "shift",
+            "other"
+          ],
+          "equations": [
+            "equivalent work",
+            "clock reads fractional energy"
+          ],
+          "augmented": [
+            [
+              0,
+              1123443973421,
+              1123443973421,
+              55427439283237500
+            ],
+            [
+              -1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "target": "ratio",
+          "dimension": 1,
+          "point": [
+            "55427439283237500/1123443973421",
+            "55427439283237500/1123443973421",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "-1",
+            "1"
+          ]
+        },
+        "clock reads fractional energy": {
+          "variables": [
+            "ratio",
+            "shift",
+            "other"
+          ],
+          "equations": [
+            "equivalent work",
+            "ideal transfer"
+          ],
+          "augmented": [
+            [
+              0,
+              1123443973421,
+              1123443973421,
+              55427439283237500
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "target": "ratio",
+          "dimension": 1,
+          "point": [
+            "0",
+            "55427439283237500/1123443973421",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1",
+            "0",
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P365",
+      "group": "Photocell",
+      "unit": "V",
+      "decode": "nano",
+      "estimate": 1.524006959,
+      "base": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            3396827354
+          ]
+        ],
+        "target": "excess",
+        "dimension": 1,
+        "point": [
+          "3396827354",
+          "-1214006959",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light",
+          "568 nm calibration and electric work"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            3396827354
+          ],
+          [
+            0,
+            1,
+            0,
+            310000000
+          ]
+        ],
+        "target": "excess",
+        "dimension": 0,
+        "point": [
+          "1872820395",
+          "310000000",
+          "1524006959"
+        ],
+        "status": "fixed",
+        "value": "1524006959"
+      },
+      "omit": {
+        "568 nm calibration and electric work": {
+          "variables": [
+            "offset",
+            "base",
+            "excess"
+          ],
+          "equations": [
+            "reference light",
+            "incident light"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              0,
+              2182820395
+            ],
+            [
+              1,
+              0,
+              1,
+              3396827354
+            ]
+          ],
+          "target": "excess",
+          "dimension": 1,
+          "point": [
+            "3396827354",
+            "-1214006959",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P405",
+      "group": "Photocell",
+      "unit": "V",
+      "decode": "nano",
+      "estimate": 1.188517838,
+      "base": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            3061338233
+          ]
+        ],
+        "target": "excess",
+        "dimension": 1,
+        "point": [
+          "3061338233",
+          "-878517838",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light",
+          "568 nm calibration and electric work"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            3061338233
+          ],
+          [
+            0,
+            1,
+            0,
+            310000000
+          ]
+        ],
+        "target": "excess",
+        "dimension": 0,
+        "point": [
+          "1872820395",
+          "310000000",
+          "1188517838"
+        ],
+        "status": "fixed",
+        "value": "1188517838"
+      },
+      "omit": {
+        "568 nm calibration and electric work": {
+          "variables": [
+            "offset",
+            "base",
+            "excess"
+          ],
+          "equations": [
+            "reference light",
+            "incident light"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              0,
+              2182820395
+            ],
+            [
+              1,
+              0,
+              1,
+              3061338233
+            ]
+          ],
+          "target": "excess",
+          "dimension": 1,
+          "point": [
+            "3061338233",
+            "-878517838",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P436",
+      "group": "Photocell",
+      "unit": "V",
+      "decode": "nano",
+      "estimate": 0.970853881,
+      "base": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            2843674276
+          ]
+        ],
+        "target": "excess",
+        "dimension": 1,
+        "point": [
+          "2843674276",
+          "-660853881",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light",
+          "568 nm calibration and electric work"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            2843674276
+          ],
+          [
+            0,
+            1,
+            0,
+            310000000
+          ]
+        ],
+        "target": "excess",
+        "dimension": 0,
+        "point": [
+          "1872820395",
+          "310000000",
+          "970853881"
+        ],
+        "status": "fixed",
+        "value": "970853881"
+      },
+      "omit": {
+        "568 nm calibration and electric work": {
+          "variables": [
+            "offset",
+            "base",
+            "excess"
+          ],
+          "equations": [
+            "reference light",
+            "incident light"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              0,
+              2182820395
+            ],
+            [
+              1,
+              0,
+              1,
+              2843674276
+            ]
+          ],
+          "target": "excess",
+          "dimension": 1,
+          "point": [
+            "2843674276",
+            "-660853881",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "P546",
+      "group": "Photocell",
+      "unit": "V",
+      "decode": "nano",
+      "estimate": 0.39795247,
+      "base": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            2270772865
+          ]
+        ],
+        "target": "excess",
+        "dimension": 1,
+        "point": [
+          "2270772865",
+          "-87952470",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "offset",
+          "base",
+          "excess"
+        ],
+        "equations": [
+          "reference light",
+          "incident light",
+          "568 nm calibration and electric work"
+        ],
+        "augmented": [
+          [
+            1,
+            1,
+            0,
+            2182820395
+          ],
+          [
+            1,
+            0,
+            1,
+            2270772865
+          ],
+          [
+            0,
+            1,
+            0,
+            310000000
+          ]
+        ],
+        "target": "excess",
+        "dimension": 0,
+        "point": [
+          "1872820395",
+          "310000000",
+          "397952470"
+        ],
+        "status": "fixed",
+        "value": "397952470"
+      },
+      "omit": {
+        "568 nm calibration and electric work": {
+          "variables": [
+            "offset",
+            "base",
+            "excess"
+          ],
+          "equations": [
+            "reference light",
+            "incident light"
+          ],
+          "augmented": [
+            [
+              1,
+              1,
+              0,
+              2182820395
+            ],
+            [
+              1,
+              0,
+              1,
+              2270772865
+            ]
+          ],
+          "target": "excess",
+          "dimension": 1,
+          "point": [
+            "2270772865",
+            "-87952470",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron30",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 545.6,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            1,
+            0,
+            116
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "116",
+          "2728/5"
+        ],
+        "status": "fixed",
+        "value": "2728/5"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle30",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 563.8032085123649,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            100000000,
+            -17345909,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "57380266972/586729545",
+          "66160000000/117345909"
+        ],
+        "status": "fixed",
+        "value": "66160000000/117345909"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron45",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 481.7,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            10,
+            0,
+            1799
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "1799/10",
+          "4817/10"
+        ],
+        "status": "fixed",
+        "value": "4817/10"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle45",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 479.6936422342874,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            100000000,
+            -37921361,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "125443862188/689606805",
+          "66160000000/137921361"
+        ],
+        "status": "fixed",
+        "value": "66160000000/137921361"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron60",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 418.5,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            10,
+            0,
+            2431
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "2431/10",
+          "837/2"
+        ],
+        "status": "fixed",
+        "value": "837/2"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle60",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 401.61273494071827,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            25000000,
+            -16183953,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "53536516524/205919765",
+          "16540000000/41183953"
+        ],
+        "status": "fixed",
+        "value": "16540000000/41183953"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron90",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 308.8,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            5,
+            0,
+            1764
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "1764/5",
+          "1544/5"
+        ],
+        "status": "fixed",
+        "value": "1544/5"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle90",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 288.3145150879309,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            12500000,
+            -16183953,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "53536516524/143419765",
+          "8270000000/28683953"
+        ],
+        "status": "fixed",
+        "value": "8270000000/28683953"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron120",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 247.1,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            2,
+            0,
+            829
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "829/2",
+          "2471/10"
+        ],
+        "status": "fixed",
+        "value": "2471/10"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle120",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 224.87534951359964,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            25000000,
+            -48551859,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "160609549572/367759295",
+          "16540000000/73551859"
+        ],
+        "status": "fixed",
+        "value": "16540000000/73551859"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron135",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 229.8,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            5,
+            0,
+            2159
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "2159/5",
+          "1149/5"
+        ],
+        "status": "fixed",
+        "value": "1149/5"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle135",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 206.09186623436716,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            1562500,
+            -3453467,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "11424068836/25079835",
+          "1033750000/5015967"
+        ],
+        "status": "fixed",
+        "value": "1033750000/5015967"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "electron150",
+      "group": "Compton electron",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 213.2,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "measured recoil"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            5,
+            0,
+            2242
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "2242/5",
+          "1066/5"
+        ],
+        "status": "fixed",
+        "value": "1066/5"
+      },
+      "omit": {
+        "measured recoil": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "angle150",
+      "group": "Compton angle",
+      "unit": "keV",
+      "decode": "identity",
+      "estimate": 193.6783231391673,
+      "base": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ]
+        ],
+        "target": "photon",
+        "dimension": 1,
+        "point": [
+          "3308/5",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "-1",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "electron",
+          "photon"
+        ],
+        "equations": [
+          "incident",
+          "relativistic kinematics"
+        ],
+        "augmented": [
+          [
+            5,
+            5,
+            3308
+          ],
+          [
+            5000000,
+            -12079867,
+            0
+          ]
+        ],
+        "target": "photon",
+        "dimension": 0,
+        "point": [
+          "39960200036/85399335",
+          "3308000000/17079867"
+        ],
+        "status": "fixed",
+        "value": "3308000000/17079867"
+      },
+      "omit": {
+        "relativistic kinematics": {
+          "variables": [
+            "electron",
+            "photon"
+          ],
+          "equations": [
+            "incident"
+          ],
+          "augmented": [
+            [
+              5,
+              5,
+              3308
+            ]
+          ],
+          "target": "photon",
+          "dimension": 1,
+          "point": [
+            "3308/5",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "29Si",
+      "group": "Capture",
+      "unit": "1/pm",
+      "decode": "pico",
+      "estimate": 3.97986492996,
+      "base": {
+        "variables": [
+          "star",
+          "mass",
+          "ref",
+          "line0"
+        ],
+        "equations": [
+          "cascade"
+        ],
+        "augmented": [
+          [
+            1,
+            -1,
+            -1,
+            1,
+            0
+          ]
+        ],
+        "target": "star",
+        "dimension": 3,
+        "point": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "1",
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      "full": {
+        "variables": [
+          "star",
+          "mass",
+          "ref",
+          "line0"
+        ],
+        "equations": [
+          "cascade",
+          "mass equivalent",
+          "deuterium",
+          "line0"
+        ],
+        "augmented": [
+          [
+            1,
+            -1,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            5040187400662
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1794233669226
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            2854556139928
+          ]
+        ],
+        "target": "star",
+        "dimension": 0,
+        "point": [
+          "3979864929960",
+          "5040187400662",
+          "1794233669226",
+          "2854556139928"
+        ],
+        "status": "fixed",
+        "value": "3979864929960"
+      },
+      "omit": {
+        "mass equivalent": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0"
+          ],
+          "equations": [
+            "cascade",
+            "deuterium",
+            "line0"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1794233669226
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              2854556139928
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "-1060322470702",
+            "0",
+            "1794233669226",
+            "2854556139928"
+          ],
+          "status": "free",
+          "direction": [
+            "1",
+            "1",
+            "0",
+            "0"
+          ]
+        },
+        "deuterium": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0"
+          ],
+          "equations": [
+            "cascade",
+            "mass equivalent",
+            "line0"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              5040187400662
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              2854556139928
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "2185631260734",
+            "5040187400662",
+            "0",
+            "2854556139928"
+          ],
+          "status": "free",
+          "direction": [
+            "1",
+            "0",
+            "1",
+            "0"
+          ]
+        },
+        "line0": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0"
+          ],
+          "equations": [
+            "cascade",
+            "mass equivalent",
+            "deuterium"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              5040187400662
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1794233669226
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "6834421069888",
+            "5040187400662",
+            "1794233669226",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "33S",
+      "group": "Capture",
+      "unit": "1/pm",
+      "decode": "pico",
+      "estimate": 4.372334032138,
+      "base": {
+        "variables": [
+          "star",
+          "mass",
+          "ref",
+          "line0",
+          "line1"
+        ],
+        "equations": [
+          "cascade"
+        ],
+        "augmented": [
+          [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "target": "star",
+        "dimension": 4,
+        "point": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "1",
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      "full": {
+        "variables": [
+          "star",
+          "mass",
+          "ref",
+          "line0",
+          "line1"
+        ],
+        "equations": [
+          "cascade",
+          "mass equivalent",
+          "deuterium",
+          "line0",
+          "line1"
+        ],
+        "augmented": [
+          [
+            1,
+            -1,
+            -1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            5175718163151
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1794233669226
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            678300671777
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1919317128462
+          ]
+        ],
+        "target": "star",
+        "dimension": 0,
+        "point": [
+          "4372334032138",
+          "5175718163151",
+          "1794233669226",
+          "678300671777",
+          "1919317128462"
+        ],
+        "status": "fixed",
+        "value": "4372334032138"
+      },
+      "omit": {
+        "mass equivalent": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0",
+            "line1"
+          ],
+          "equations": [
+            "cascade",
+            "deuterium",
+            "line0",
+            "line1"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1794233669226
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              678300671777
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1919317128462
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "-803384131013",
+            "0",
+            "1794233669226",
+            "678300671777",
+            "1919317128462"
+          ],
+          "status": "free",
+          "direction": [
+            "1",
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "deuterium": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0",
+            "line1"
+          ],
+          "equations": [
+            "cascade",
+            "mass equivalent",
+            "line0",
+            "line1"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              5175718163151
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              678300671777
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1919317128462
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "2578100362912",
+            "5175718163151",
+            "0",
+            "678300671777",
+            "1919317128462"
+          ],
+          "status": "free",
+          "direction": [
+            "1",
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        },
+        "line0": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0",
+            "line1"
+          ],
+          "equations": [
+            "cascade",
+            "mass equivalent",
+            "deuterium",
+            "line1"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              5175718163151
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1794233669226
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1919317128462
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "5050634703915",
+            "5175718163151",
+            "1794233669226",
+            "0",
+            "1919317128462"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        },
+        "line1": {
+          "variables": [
+            "star",
+            "mass",
+            "ref",
+            "line0",
+            "line1"
+          ],
+          "equations": [
+            "cascade",
+            "mass equivalent",
+            "deuterium",
+            "line0"
+          ],
+          "augmented": [
+            [
+              1,
+              -1,
+              -1,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              5175718163151
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1794233669226
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              678300671777
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "6291651160600",
+            "5175718163151",
+            "1794233669226",
+            "678300671777",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "-1",
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cross29Si",
+      "group": "Cross capture",
+      "unit": "1/pm",
+      "decode": "nano",
+      "estimate": 3.979865650137244,
+      "base": {
+        "variables": [
+          "scale",
+          "star"
+        ],
+        "equations": [
+          "29Si"
+        ],
+        "augmented": [
+          [
+            670861569,
+            -1,
+            1060322471
+          ]
+        ],
+        "target": "star",
+        "dimension": 1,
+        "point": [
+          "1060322471/670861569",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "1/670861569",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "scale",
+          "star"
+        ],
+        "equations": [
+          "29Si",
+          "33S"
+        ],
+        "augmented": [
+          [
+            670861569,
+            -1,
+            1060322471
+          ],
+          [
+            688901053,
+            0,
+            5175718903
+          ]
+        ],
+        "target": "star",
+        "dimension": 0,
+        "point": [
+          "5175718903/688901053",
+          "2741733637178076844/688901053"
+        ],
+        "status": "fixed",
+        "value": "2741733637178076844/688901053"
+      },
+      "omit": {
+        "33S": {
+          "variables": [
+            "scale",
+            "star"
+          ],
+          "equations": [
+            "29Si"
+          ],
+          "augmented": [
+            [
+              670861569,
+              -1,
+              1060322471
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "1060322471/670861569",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/670861569",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge29Si_365",
+      "group": "Photo via 29Si",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 1.5240081106321586,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            1036600,
+            -1015,
+            321346
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "203/207320",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            1036600,
+            -1015,
+            321346
+          ],
+          [
+            0,
+            26527277,
+            32889662944
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "41005325091/26906238100",
+          "32889662944/26527277"
+        ],
+        "status": "fixed",
+        "value": "41005325091/26906238100"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              1036600,
+              -1015,
+              321346
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "203/207320",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge29Si_405",
+      "group": "Photo via 29Si",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 1.1885186710704894,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            1150200,
+            -815,
+            356562
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "163/230040",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            1150200,
+            -815,
+            356562
+          ],
+          [
+            0,
+            26527277,
+            32889662944
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "18131847120517/15255837002700",
+          "32889662944/26527277"
+        ],
+        "status": "fixed",
+        "value": "18131847120517/15255837002700"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              1150200,
+              -815,
+              356562
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "163/230040",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge29Si_436",
+      "group": "Photo via 29Si",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 0.9708545077310232,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            1547800,
+            -825,
+            479818
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "33/61912",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            1547800,
+            -825,
+            479818
+          ],
+          [
+            0,
+            26527277,
+            32889662944
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "19931118462193/20529459670300",
+          "32889662944/26527277"
+        ],
+        "status": "fixed",
+        "value": "19931118462193/20529459670300"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              1547800,
+              -825,
+              479818
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "33/61912",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge29Si_546",
+      "group": "Photo via 29Si",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 0.3979525535319677,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            3876600,
+            -275,
+            1201746
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "11/155064",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            3876600,
+            -275,
+            1201746
+          ],
+          [
+            0,
+            26527277,
+            32889662944
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "20461853167621/51417821009100",
+          "32889662944/26527277"
+        ],
+        "status": "fixed",
+        "value": "20461853167621/51417821009100"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              3876600,
+              -275,
+              1201746
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "11/155064",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cross33S",
+      "group": "Cross capture",
+      "unit": "1/pm",
+      "decode": "nano",
+      "estimate": 4.372329130125271,
+      "base": {
+        "variables": [
+          "scale",
+          "star"
+        ],
+        "equations": [
+          "33S"
+        ],
+        "augmented": [
+          [
+            688901053,
+            -1,
+            803384131
+          ]
+        ],
+        "target": "star",
+        "dimension": 1,
+        "point": [
+          "803384131/688901053",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "1/688901053",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "scale",
+          "star"
+        ],
+        "equations": [
+          "33S",
+          "29Si"
+        ],
+        "augmented": [
+          [
+            688901053,
+            -1,
+            803384131
+          ],
+          [
+            670861569,
+            0,
+            5040182627
+          ]
+        ],
+        "target": "star",
+        "dimension": 0,
+        "point": [
+          "5040182627/670861569",
+          "2933227580420244692/670861569"
+        ],
+        "status": "fixed",
+        "value": "2933227580420244692/670861569"
+      },
+      "omit": {
+        "29Si": {
+          "variables": [
+            "scale",
+            "star"
+          ],
+          "equations": [
+            "33S"
+          ],
+          "augmented": [
+            [
+              688901053,
+              -1,
+              803384131
+            ]
+          ],
+          "target": "star",
+          "dimension": 1,
+          "point": [
+            "803384131/688901053",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "1/688901053",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge33S_365",
+      "group": "Photo via 33S",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 1.5240067887092816,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            1036600,
+            -1015,
+            321346
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "203/207320",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            1036600,
+            -1015,
+            321346
+          ],
+          [
+            0,
+            258785945,
+            320853634458
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "10220656681421/6706437764675",
+          "320853634458/258785945"
+        ],
+        "status": "fixed",
+        "value": "10220656681421/6706437764675"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              1036600,
+              -1015,
+              321346
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "203/207320",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge33S_405",
+      "group": "Photo via 33S",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 1.1885177144591463,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            1150200,
+            -815,
+            356562
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "163/230040",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            1150200,
+            -815,
+            356562
+          ],
+          [
+            0,
+            258785945,
+            320853634458
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "2948074551703/2480463282825",
+          "320853634458/258785945"
+        ],
+        "status": "fixed",
+        "value": "2948074551703/2480463282825"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              1150200,
+              -815,
+              356562
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "163/230040",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge33S_436",
+      "group": "Photo via 33S",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 0.9708537881322953,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            1547800,
+            -825,
+            479818
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "33/61912",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            1547800,
+            -825,
+            479818
+          ],
+          [
+            0,
+            258785945,
+            320853634458
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "1767610922663/1820676753050",
+          "320853634458/258785945"
+        ],
+        "status": "fixed",
+        "value": "1767610922663/1820676753050"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              1547800,
+              -825,
+              479818
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "33/61912",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bridge33S_546",
+      "group": "Photo via 33S",
+      "unit": "V",
+      "decode": "identity",
+      "estimate": 0.3979524577611968,
+      "base": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work"
+        ],
+        "augmented": [
+          [
+            3876600,
+            -275,
+            1201746
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 1,
+        "point": [
+          "31/100",
+          "0"
+        ],
+        "status": "free",
+        "direction": [
+          "11/155064",
+          "1"
+        ]
+      },
+      "full": {
+        "variables": [
+          "voltage",
+          "H"
+        ],
+        "equations": [
+          "electric work",
+          "nuclear transfer"
+        ],
+        "augmented": [
+          [
+            3876600,
+            -275,
+            1201746
+          ],
+          [
+            0,
+            258785945,
+            320853634458
+          ]
+        ],
+        "target": "voltage",
+        "dimension": 0,
+        "point": [
+          "43206680058/108572466925",
+          "320853634458/258785945"
+        ],
+        "status": "fixed",
+        "value": "43206680058/108572466925"
+      },
+      "omit": {
+        "nuclear transfer": {
+          "variables": [
+            "voltage",
+            "H"
+          ],
+          "equations": [
+            "electric work"
+          ],
+          "augmented": [
+            [
+              3876600,
+              -275,
+              1201746
+            ]
+          ],
+          "target": "voltage",
+          "dimension": 1,
+          "point": [
+            "31/100",
+            "0"
+          ],
+          "status": "free",
+          "direction": [
+            "11/155064",
+            "1"
+          ]
+        }
+      }
+    }
+  ],
+  "omissions": 52,
+  "controls": {
+    "common": {
+      "variables": [
+        "left",
+        "right",
+        "read"
+      ],
+      "equations": [
+        "energy",
+        "readout"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          10
+        ],
+        [
+          -3,
+          -3,
+          1,
+          0
+        ]
+      ],
+      "target": "read",
+      "dimension": 1,
+      "point": [
+        "10",
+        "0",
+        "30"
+      ],
+      "status": "fixed",
+      "value": "30"
+    },
+    "distinct": {
+      "variables": [
+        "left",
+        "right",
+        "read"
+      ],
+      "equations": [
+        "energy",
+        "readout"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          0,
+          10
+        ],
+        [
+          -3,
+          -2,
+          1,
+          0
+        ]
+      ],
+      "target": "read",
+      "dimension": 1,
+      "point": [
+        "-20",
+        "30",
+        "0"
+      ],
+      "status": "free",
+      "direction": [
+        "1",
+        "-1",
+        "1"
+      ]
+    },
+    "infeasible": {
+      "variables": [
+        "left",
+        "right"
+      ],
+      "equations": [
+        "energy",
+        "bad"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          10
+        ],
+        [
+          1,
+          1,
+          11
+        ]
+      ],
+      "target": "left",
+      "status": "inconsistent"
+    },
+    "chain_total": {
+      "variables": [
+        "a",
+        "b",
+        "loss",
+        "read"
+      ],
+      "equations": [
+        "source",
+        "calibrated loss",
+        "joint response"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "read",
+      "dimension": 1,
+      "point": [
+        "5",
+        "0",
+        "2",
+        "5"
+      ],
+      "status": "fixed",
+      "value": "5"
+    },
+    "chain_port": {
+      "variables": [
+        "a",
+        "b",
+        "loss",
+        "read"
+      ],
+      "equations": [
+        "source",
+        "calibrated loss",
+        "joint response"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "target": "a",
+      "dimension": 1,
+      "point": [
+        "5",
+        "0",
+        "2",
+        "5"
+      ],
+      "status": "free",
+      "direction": [
+        "-1",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    "chain_full": {
+      "variables": [
+        "a",
+        "b",
+        "loss",
+        "read"
+      ],
+      "equations": [
+        "source",
+        "calibrated loss",
+        "joint response",
+        "contrast"
+      ],
+      "augmented": [
+        [
+          1,
+          1,
+          1,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "target": "a",
+      "dimension": 0,
+      "point": [
+        "3",
+        "2",
+        "2",
+        "5"
+      ],
+      "status": "fixed",
+      "value": "3"
+    }
+  }
+}

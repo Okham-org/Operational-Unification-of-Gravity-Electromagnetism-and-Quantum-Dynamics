@@ -1,0 +1,11 @@
+slope sqrt(mu/L) 0.00016581222513781013
+mu in historical units 1.3746847002575918e-07
+Pt rows: measured H, predicted H, residual
+[[5.         5.19555663 0.19555663]
+ [3.6        4.18282047 0.58282047]]
+Pt field RMSE 0.4346965009175919
+Pt mean absolute percentage error 10.05029503191605
+Fixed-fit agreement within 1e-12 in historical field units.
+Per-observation scalar operations with constants precomputed
+explicit: two multiplications, three divisions, one square root
+reduced:  two multiplications, zero divisions, one square root

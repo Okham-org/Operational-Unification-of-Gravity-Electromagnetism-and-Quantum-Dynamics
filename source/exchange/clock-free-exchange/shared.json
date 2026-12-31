@@ -1,0 +1,541 @@
+[
+  {
+    "group": "range squared",
+    "full": {
+      "variables": [
+        "gain"
+      ],
+      "equations": [
+        "300",
+        "600",
+        "800",
+        "1000"
+      ],
+      "augmented": [
+        [
+          3,
+          6400
+        ],
+        [
+          75,
+          171698
+        ],
+        [
+          25,
+          55112
+        ],
+        [
+          1,
+          2250
+        ]
+      ],
+      "target": "gain",
+      "status": "inconsistent"
+    },
+    "predictions": [
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "300",
+          "600"
+        ],
+        "augmented": [
+          [
+            3,
+            0,
+            6400
+          ],
+          [
+            600,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "6400/3",
+          "1280000"
+        ],
+        "status": "fixed",
+        "value": "1280000"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "300",
+          "800"
+        ],
+        "augmented": [
+          [
+            3,
+            0,
+            6400
+          ],
+          [
+            800,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "6400/3",
+          "5120000/3"
+        ],
+        "status": "fixed",
+        "value": "5120000/3"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "300",
+          "1000"
+        ],
+        "augmented": [
+          [
+            3,
+            0,
+            6400
+          ],
+          [
+            1000,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "6400/3",
+          "6400000/3"
+        ],
+        "status": "fixed",
+        "value": "6400000/3"
+      }
+    ]
+  },
+  {
+    "group": "photocell",
+    "full": {
+      "variables": [
+        "gain"
+      ],
+      "equations": [
+        "365",
+        "405",
+        "436",
+        "546"
+      ],
+      "augmented": [
+        [
+          203,
+          228052
+        ],
+        [
+          815,
+          989172
+        ],
+        [
+          15,
+          15478
+        ],
+        [
+          275,
+          465192
+        ]
+      ],
+      "target": "gain",
+      "status": "inconsistent"
+    },
+    "predictions": [
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "365",
+          "405"
+        ],
+        "augmented": [
+          [
+            203,
+            0,
+            228052
+          ],
+          [
+            163,
+            -230040,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "228052/203",
+          "130889/164430"
+        ],
+        "status": "fixed",
+        "value": "130889/164430"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "365",
+          "436"
+        ],
+        "augmented": [
+          [
+            203,
+            0,
+            228052
+          ],
+          [
+            33,
+            -61912,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "228052/203",
+          "26499/44254"
+        ],
+        "status": "fixed",
+        "value": "26499/44254"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "365",
+          "546"
+        ],
+        "augmented": [
+          [
+            203,
+            0,
+            228052
+          ],
+          [
+            11,
+            -155064,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "228052/203",
+          "8833/110838"
+        ],
+        "status": "fixed",
+        "value": "8833/110838"
+      }
+    ]
+  },
+  {
+    "group": "peak energy",
+    "full": {
+      "variables": [
+        "gain"
+      ],
+      "equations": [
+        "30",
+        "45",
+        "60",
+        "90",
+        "120",
+        "135",
+        "150"
+      ],
+      "augmented": [
+        [
+          10,
+          5957
+        ],
+        [
+          5,
+          3226
+        ],
+        [
+          5,
+          3189
+        ],
+        [
+          10,
+          6483
+        ],
+        [
+          5,
+          3221
+        ],
+        [
+          5,
+          3217
+        ],
+        [
+          10,
+          6421
+        ]
+      ],
+      "target": "gain",
+      "status": "inconsistent"
+    },
+    "predictions": [
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "30",
+          "45"
+        ],
+        "augmented": [
+          [
+            10,
+            0,
+            5957
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5957/10",
+          "5957/10"
+        ],
+        "status": "fixed",
+        "value": "5957/10"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "30",
+          "60"
+        ],
+        "augmented": [
+          [
+            10,
+            0,
+            5957
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5957/10",
+          "5957/10"
+        ],
+        "status": "fixed",
+        "value": "5957/10"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "30",
+          "90"
+        ],
+        "augmented": [
+          [
+            10,
+            0,
+            5957
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5957/10",
+          "5957/10"
+        ],
+        "status": "fixed",
+        "value": "5957/10"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "30",
+          "120"
+        ],
+        "augmented": [
+          [
+            10,
+            0,
+            5957
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5957/10",
+          "5957/10"
+        ],
+        "status": "fixed",
+        "value": "5957/10"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "30",
+          "135"
+        ],
+        "augmented": [
+          [
+            10,
+            0,
+            5957
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5957/10",
+          "5957/10"
+        ],
+        "status": "fixed",
+        "value": "5957/10"
+      },
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "30",
+          "150"
+        ],
+        "augmented": [
+          [
+            10,
+            0,
+            5957
+          ],
+          [
+            1,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5957/10",
+          "5957/10"
+        ],
+        "status": "fixed",
+        "value": "5957/10"
+      }
+    ]
+  },
+  {
+    "group": "nuclear",
+    "full": {
+      "variables": [
+        "gain"
+      ],
+      "equations": [
+        "29Si",
+        "33S"
+      ],
+      "augmented": [
+        [
+          670861569,
+          5040182627
+        ],
+        [
+          688901053,
+          5175718903
+        ]
+      ],
+      "target": "gain",
+      "status": "inconsistent"
+    },
+    "predictions": [
+      {
+        "variables": [
+          "gain",
+          "reserve"
+        ],
+        "equations": [
+          "29Si",
+          "33S"
+        ],
+        "augmented": [
+          [
+            670861569,
+            0,
+            5040182627
+          ],
+          [
+            688901053,
+            -1,
+            0
+          ]
+        ],
+        "target": "reserve",
+        "dimension": 0,
+        "point": [
+          "5040182627/670861569",
+          "3472187119052606231/670861569"
+        ],
+        "status": "fixed",
+        "value": "3472187119052606231/670861569"
+      }
+    ]
+  }
+]

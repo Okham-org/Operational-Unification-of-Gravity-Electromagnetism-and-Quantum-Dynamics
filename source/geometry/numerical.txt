@@ -1,0 +1,41 @@
+GL1 pairs 2401 character error 3.611e-15, trace error 4.353e-15
+one and two coherent traversals, visibility 1.755e-16 1.000000000000
+orthogonal half turns: D=1; each has the same half trace as its negative
+m g kappa sign clock     predicted       last ratio    extrapolated   Ricci slope (numeric)
+beta steps 2^(-10,-12,-14,-16,-18): 3493.775518 3408.681857 3387.889073 3382.720316 3381.429957
+  selected, state-only, expected: 784.000000116 784.000000502 784.000000000
+2 7 0.2 1 beta    3381.000000     3381.429957     3381.000000       67.200000
+2 7 0.2 1 conformal    3381.000000     3380.888223     3381.000000       67.200000
+  selected, state-only, expected: 784.000000058 784.000000458 784.000000000
+2 7 0.2 -1 beta    3381.000000     3381.376114     3381.000000       67.200000
+2 7 0.2 -1 conformal    3381.000000     3380.834389     3381.000000       67.200000
+  selected, state-only, expected: 0.000000002 0.000000267 0.000000000
+2 7 0.0 1 beta    2597.000000     2597.277411     2597.000000        0.000000
+2 7 0.0 1 conformal    2597.000000     2596.861306     2597.000000        0.000000
+  selected, state-only, expected: 0.000000000 0.000000277 0.000000000
+0 7 0.2 1 beta    2401.000000     2401.256474     2401.000000        0.000000
+0 7 0.2 1 conformal    2401.000000     2400.871773     2401.000000        0.000000
+  selected, state-only, expected: 0.000000000 0.000000000 0.000000000
+2 0 0.2 1 beta       0.000000        0.000000        0.000000        0.000000
+2 0 0.2 1 conformal       0.000000        0.000000        0.000000        0.000000
+  selected, state-only, expected: 1.400000000 1.400000001 1.400000000
+-1.25 0.8 0.07 -1 beta       2.809600        2.809562        2.809600       -1.680000
+-1.25 0.8 0.07 -1 conformal       2.809600        2.809510        2.809600       -1.680000
+PASS: 60 synthetic pairs of propagators. Quadratic extrapolation in the step size.
+control kappa=0 p0=2 ell=0  predicted=784  port=784.0000002 state=784.0000015
+  signed state estimate with electric reference: ell=-5.55424595e-10 kappa=1.10177315e-20
+control kappa=0.142857 p0=2 ell=2  predicted=0  port=4.11517737e-09 state=5.005566488e-07
+  signed state estimate with electric reference: ell=2 kappa=0.142857143
+control kappa=0.0454545 p0=1 ell=-1  predicted=784  port=784.0000004 state=784.0000012
+  signed state estimate with electric reference: ell=-1 kappa=0.0454545455
+control kappa=0.409091 p0=1 ell=3  predicted=784  port=783.9999999 state=783.9999998
+  signed state estimate with electric reference: ell=3 kappa=0.409090909
+control kappa=0.2 p0=0 ell=2  predicted=784  port=784.0000001 state=784.0000005
+  signed state estimate with electric reference: ell=2 kappa=0.2
+control kappa=0.2 p0=0 ell=-2  predicted=784  port=784.0000001 state=784.0000005
+  signed state estimate with electric reference: ell=-2 kappa=0.2
+control kappa=0.07 p0=-0.35 ell=1.19044  predicted=465.1  port=465.099918 state=465.0999181
+  signed state estimate with electric reference: ell=1.19044109 kappa=0.07
+control kappa=0.07 p0=0.35 ell=-1.19044  predicted=465.1  port=465.0999182 state=465.0999186
+  signed state estimate with electric reference: ell=-1.19044109 kappa=0.07
+PASS: 24 additional propagator pairs for field controls and signed recovery.

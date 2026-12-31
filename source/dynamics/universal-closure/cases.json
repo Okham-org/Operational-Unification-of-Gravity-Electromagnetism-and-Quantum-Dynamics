@@ -1,0 +1,104 @@
+{
+  "one": {
+    "distinct_readings": 2,
+    "distinct_behaviours": 6,
+    "identifiable": false,
+    "additional_observations": [
+      "second",
+      "third"
+    ],
+    "transitions_permitted": null
+  },
+  "two": {
+    "distinct_readings": 4,
+    "distinct_behaviours": 6,
+    "identifiable": false,
+    "additional_observations": [
+      "third"
+    ],
+    "transitions_permitted": null
+  },
+  "three": {
+    "distinct_readings": 6,
+    "distinct_behaviours": 6,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": null
+  },
+  "self32": {
+    "distinct_readings": 32,
+    "distinct_behaviours": 32,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": null
+  },
+  "quotient6": {
+    "distinct_readings": 6,
+    "distinct_behaviours": 6,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": null
+  },
+  "lift": {
+    "distinct_readings": 6,
+    "distinct_behaviours": 6,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": true
+  },
+  "read_bit": {
+    "distinct_readings": 6,
+    "distinct_behaviours": 12,
+    "identifiable": false,
+    "additional_observations": [
+      "parity"
+    ],
+    "transitions_permitted": true
+  },
+  "frozen": {
+    "distinct_readings": 6,
+    "distinct_behaviours": 6,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": false
+  },
+  "xor": {
+    "distinct_readings": 2,
+    "distinct_behaviours": 2,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": null
+  },
+  "first": {
+    "distinct_readings": 2,
+    "distinct_behaviours": 4,
+    "identifiable": false,
+    "additional_observations": [
+      "private"
+    ],
+    "transitions_permitted": null
+  },
+  "isolated": {
+    "distinct_readings": 4,
+    "distinct_behaviours": 4,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": false
+  },
+  "exchange": {
+    "distinct_readings": 4,
+    "distinct_behaviours": 4,
+    "identifiable": true,
+    "additional_observations": null,
+    "transitions_permitted": true
+  },
+  "same_graph": {
+    "distinct_readings": 2,
+    "distinct_behaviours": 4,
+    "identifiable": false,
+    "additional_observations": [
+      "program"
+    ],
+    "transitions_permitted": null
+  }
+}

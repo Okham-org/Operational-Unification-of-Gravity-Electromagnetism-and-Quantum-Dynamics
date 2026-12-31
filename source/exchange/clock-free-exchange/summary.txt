@@ -1,0 +1,19 @@
+Systems solved 166 cases 36 single omissions 52
+Group, N, MAE, RMSE, conventional RMSE, max |numerical difference|, mean signed error
+Galileo             4 36.9096589 38.4206572 38.4206572 2.27373675e-13 36.9096589
+Joule               1 0.00439953233 0.00439953233 0.00439953226 6.72422118e-11 -0.00439953233
+Tokyo               1 0.725259677 0.725259677 0.725259678 9.60426405e-10 -0.725259677
+Photocell           4 0.068856552 0.0816335166 0.0816335167 3.83544974e-10 0.052832787
+Compton electron    7 24.9285714 30.1646671 30.1646671 5.68434189e-14 24.9285714
+Compton angle       7 17.5642188 32.5873792 32.58738 2.0062696e-06 12.5528057
+Capture             2 2.75682066e-06 3.41570142e-06 3.41570212e-06 1.17816867e-12 2.01666955e-06
+Cross capture       2 5.56791564e-06 5.56841067e-06 5.56862026e-06 5.92438099e-10 -7.42481951e-08
+Photo via 29Si      4 0.068857184 0.0816341705 0.0816341709 6.81138479e-10 0.0528334607
+Photo via 33S       4 0.0688564584 0.0816334198 0.0816334194 7.74380116e-10 0.0528326873
+Compared at fixed inputs. Different protocols on the same recorded events are not independent.
+H(eV nm) Photo via 29Si 1239.843160080094
+H(eV nm) Photo via 33S 1239.8418100256565
+29Si cross calibration dE (historical eV) 6.811279143915322
+33S cross calibration dE (historical eV) -6.995391192087214
+Joule % vs raw -2.8579804136720344 corrected -0.7811544790030545
+Tokyo central discrepancy, in quadrature units assuming no covariance -0.16037876909792526

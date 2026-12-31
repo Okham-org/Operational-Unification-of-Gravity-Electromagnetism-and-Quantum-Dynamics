@@ -1,0 +1,26 @@
+Predicted Cs from Rb and AME2020 = 3.0023694651014E-9 +/- 5.097312E-19 m^2/s
+Measured Cs = 3.0023694721000E-9 +/- 1.200000E-18 m^2/s
+Cs minus prediction = 6.9986494648414E-18 +/- 1.303774E-18 m^2/s
+Residual / combined u = 5.367994, with 2.5x input errors = 2.147198
+Relative closure = 2.3310420473535E+0 +/- 4.342483E-1 ppb
+  linearized u at most 0.63497 ppb at fixed marginal errors
+Rb K pm 0.00133102504769 mass kg 1.443160897757E-25 inverse alpha 137.03599920519
+held inverse wavelengths, 1/pm 3.979864940991 4.372334043466
+Cs K pm 0.00133102505079 mass kg 2.206946950258E-25 inverse alpha 137.03599904547
+held inverse wavelengths, 1/pm 3.979864929242 4.372334031401
+29Si Rb minus Cs prediction 1.17488888E-8 Rb minus observed 4.78452150E-6
+33S Rb minus Cs prediction 1.20648167E-8 Rb minus observed -7.28823269E-7
+Chou linear g 11.166352220669552 4.357600866602752
+Bothwell linear g 8.807800751620814 2.0671369110946802
+Tokyo inverse g, diagonal uncertainty 9.797391770470854 0.0008990615680976361
+Rb splitting fraction, 2020 recoil 3.4915496488513126e-16
+G center, lower, upper, comparison; deviation (%) 6.78988585e-11 5.63486042e-11 7.99989969e-11 6.67430000e-11 1.731805
+Planck length center, lower, upper, comparison; deviation (%) 1.63019014e-35 1.48507575e-35 1.76949482e-35 1.61625502e-35 0.862186
+Planck time center, lower, upper, comparison; deviation (%) 5.43772900e-44 4.95367950e-44 5.90239940e-44 5.39124645e-44 0.862186
+Planck mass center, lower, upper, comparison; deviation (%) 2.15782984e-08 1.98795322e-08 2.36868250e-08 2.17643434e-08 -0.854816
+log-sensitivity norm 1.224744871391589
+log-sensitivity norm 1.7320508075688772
+1% independent log errors, log ratio uncertainty % 2.1213203435596424
+one extra count starting at 1 relative change % -29.28932188134524
+one extra count starting at 10 relative change % -4.653741075440765
+one extra count starting at 100 relative change % -0.4962809790010847
