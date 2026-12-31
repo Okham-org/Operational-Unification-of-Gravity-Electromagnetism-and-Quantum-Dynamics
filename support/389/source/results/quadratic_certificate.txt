@@ -1,0 +1,2 @@
+Twist by -14: 1.05392 < L(1) < 1.05395 and 0.999 < L(1)/period < 1.001
+Split reductions over H: 15 and 124

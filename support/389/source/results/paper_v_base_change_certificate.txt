@@ -1,0 +1,3 @@
+Degree-97 winding coefficients: [0, 0, 0, -5065, -238055]
+Cyclotomic norm / 97^3: 187022866628199982766488387^2
+Reduction orders at the two split primes: [2317, 3925]

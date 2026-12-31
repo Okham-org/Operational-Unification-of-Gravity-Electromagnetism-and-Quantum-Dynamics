@@ -1,0 +1,91 @@
+\section{Which height comparisons would suffice?}\label{sec:trace}
+
+Averages give a concrete test for proposed arithmetic descriptions
+of \(\mathcal A/\Omega_E\). We use the absolute height pairing on
+\(E\) and its determinant pairing on the second exterior power.
+
+\begin{proposition}\label{prop:trace}
+Put \(N=HF(i)\). Then
+\[
+ [HF:\mathbb Q]=388,\quad [N:\mathbb Q]=776,\qquad
+ T_{HF}=L,\quad T_N=\tfrac12L.
+\]
+For \(K=K_1,HF,N\), respectively, the possible pairings of two
+elements of \(\bigwedge^2T_K\), divided by \(\operatorname{Reg}(E)\),
+form the groups \(\tfrac14\mathbb Z,\mathbb Z,\tfrac1{16}\mathbb Z\).
+\end{proposition}
+\begin{proof}
+If \(K\) contains fields \(D_j\) with \(E(D_j)=L\), the trace
+factors through each \(D_j\). Hence for
+\(m=\operatorname{lcm}_j[D_j:\mathbb Q]\) and \(d=[K:\mathbb Q]\),
+\[
+ L\subseteq T_K\subseteq (m/d)L .
+\]
+Indeed each trace before division belongs to every
+\([D_j:\mathbb Q]L\). Take \(D_j=H,F\), so \(m=388\) by
+Proposition~\ref{prop:quadratic} and Theorem~\ref{thm:mult}.
+The degrees follow from coprimality of \(97\) and \(8\).
+The inclusion \(T_{H(i)}\subseteq T_N\) gives equality for \(N\).
+In the basis \(P,Q\), the exterior generators are \(P\wedge Q\)
+times \(1/2,1,1/4\), respectively. The determinant pairing
+multiplies two such coordinates by \(\operatorname{Reg}(E)\).
+\end{proof}
+
+For the optimal quotient \(\pi:J_0(389)\to E\) write
+\(j=\pi^\vee\) using principal polarizations. Pushforward after
+pullback gives \(\pi j=[40]\) by the modular degree \cite{lmfdb}.
+Consider the projector \(j\pi/40\) and identify its image through
+\(j\) in the rational vector space. Projecting individually
+averaged points of the Jacobian gives a lattice
+\[
+ V_K=\frac{\pi\operatorname{Tr}_{K/\mathbb Q}J_0(389)(K)}{40d},
+ \qquad L\subseteq V_K\subseteq \tfrac1{40}T_K .
+\]
+The first inclusion follows by taking \(j(L)\). We need no
+surjectivity on \(K\)-points. In fact for the degree-\(97\) field
+\(\pi J_0(389)(F)=\pi J_0(389)(\mathbb Q)\). Every image point
+is rational, and both its multiples by \(97\) (by trace) and by
+\(40\) (by \(j\)) lift rationally. These integers are coprime.
+
+For \(n=d/m\) as in the trace argument, an integral combination
+of pairings of two wedges from \(V_K\), divided by
+\(\operatorname{Reg}(E)\), belongs to \((40n)^{-4}\mathbb Z\).
+Each wedge contributes two factors of the coordinate denominator.
+Over \(N\) this gives denominator dividing \(80^4\), over \(HF\)
+one dividing \(40^4\). Over \(K_1\) the precise shape of \(T_{K_1}\)
+gives the bound \(4\cdot40^4\). These estimates concern wedges
+of averaged points. Averaging the wedge itself is a different
+operation. Also, the principal polarization on the Jacobian pulls
+back via \(j\) to \(40\) times the polarization on \(E\), giving
+a factor of \(40^2\) on the exterior pairing if left unscaled.
+
+Thus for \(n\le10^{16}\), so that \(4\cdot10^{-72}(40n)^4<1\), an identity realizing
+\(\mathcal A/\Omega_E\) as such an integral combination would
+force \(D=1\) by Proposition~\ref{prop:precise}. Conversely if
+\(D=1\), the self-pairing of \(P\wedge Q\) already realizes the
+area divided by the period. An existence assertion alone is
+therefore equivalent to the target in this range. We have computed
+the possible denominators of the proposed pairings without
+identifying the area with one of them.
+
+\subsection{The trivial character in field relations}
+
+There is also a formal reason that the field comparisons above
+cannot fix the scale by themselves. For a finite Galois group
+\(G'\) and subgroups \(U\), any relation of permutation characters
+\(\sum_U n_U\mathbb Q[G'/U]=0\) satisfies \(\sum_U n_U=0\):
+the fixed subspace of each transitive permutation module has
+dimension one. For the corresponding fixed fields \(K_U\),
+Artin formalism \cite{dd}, whenever the relevant meromorphic
+germs exist, gives
+\[
+ \prod_U C_{K_U}^{n_U}=\prod_U (B_{K_U}^0)^{-n_U}.
+\]
+Replacing every \(C_{K_U}\) by \(tC_{K_U}\) for the same positive
+\(t\) preserves the relation. This is a symmetry of the equations,
+not a family of alternative \(L\)-functions. Substituting known
+multiples of \(D\) cancels \(D\) itself. The remaining task is
+to obtain independent arithmetic information on the trivial
+component, for example the integrality in Theorem~\ref{thm:mult}.
+Even an exact evaluation of \(D\) alone would leave the separate
+question about \(\Sha(E/\mathbb Q)\) in Section~9.

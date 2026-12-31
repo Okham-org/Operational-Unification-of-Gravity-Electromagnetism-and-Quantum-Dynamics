@@ -9,7 +9,7 @@
 \definecolor{ice}{RGB}{238,246,246}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
-\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.23}
+\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.25}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad /\quad Relational Foundations of Physical Reality}
 \fancyfoot[R]{\sffamily\small\color{sea}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -47,22 +47,25 @@ Independent researcher\quad $\cdot$ \quad 31 December 2026
 
 {\color{sea}\rule{\linewidth}{0.7pt}}
 \sub{Abstract}
-How does a redistribution of energy affect a clock, the interference of a charged quantum probe and the geometry that governs its motion? Operational unification connects independent calibrations in a testable prediction.
+Can field and spin measurements predict how clocks in another system respond to an energy transfer? We test operational unification by comparing independently calibrated preparations.
 
-Three axioms concern the stability of a reference, energy conservation and the recording of change. They leave the energy split open. We classify responses based on initial energy and additive weight that commute with every admissible grouping. A phase test with a spherical energy constraint gives a protocol-dependent multiple of the Planck length. In a three-port device with probe and pump feeds $0<b\le m\le1/2$ the stationary model gives the sharp bound $T_{13}\ge(243/64)T_{31}^3$. Six optical curves leave two thermal scales free. A zero-transfer test can fix their ratio even for a rectifying contact. A radiative calibration then permits a population prediction.
+Three axioms specify a stable reference, energy balance and the recording of change. They permit both fixed and evolving interactions. When marginal loading cost equals the relative clock rate, independence of a pair interaction from a third load is equivalent to an affine law for the squared rate in distant energy. A conservative nonlinear source violates this independence even at fixed boundary.
 
-In static spherical Einstein gravity, density, pressure and boundary data determine relative clock rates. Under stated perfect-fluid assumptions a curvature ratio of six on an interval selects radiation pressure. The clock delay, magnetic flux and level splitting together determine a fringe signal. In a separate $3+1$ dimensional model a quantum state supplies a current and contributes to the stress of a classical geometry that acts back on the state. The field can provide an internal clock. Joint rotation gives a conserved charge. Under stated conditions, reversing two operations coherently gives a sixth-order probability.
+In static Einstein gravity, density, pressure, geometry and boundary data constrain clock rates. Proper time, magnetic flux and quantum level splitting determine an interference signal. In an expanding model, a quantum state supplies current and stress to a classical geometry that acts back on it. We connect these calculations through a common coupling.
 
-\claim{Two routes to Newton's constant.}{For a flat expanding preparation with twelve equivalent sectors and zero cosmological constant, the Einstein identification gives
+\claim{A joint test without an input value of Newton's constant.}{For a flat expanding source with twelve equivalent sectors and two stationary Schwarzschild exteriors, all with zero cosmological constant, a common coupling requires
 \[
- \boxed{\quad G=\frac{c^2\chi}{8\pi}\sqrt{\frac{c^3a_*}{2\hbar u_B}}
-             =\frac{c^4 C_R}{192\pi U W_y}\quad .}
+ \scalebox{1.13}{$\displaystyle \boxed{\quad\underbrace{\frac{\alpha_{\rm em}\chi\,\eta_\perp^2}{\pi}
+ \frac{\|\mathbf n_1-\mathbf n_0\|^2}{\|\mathbf n_0\|^4}}_{\text{field and spin}}
+ \ \stackrel{?}{=}\ 
+ \underbrace{\frac{\eta_A}{d_\infty}(\zeta_2-\zeta_1)}_{\text{clocks and energy transfer}}\quad .}$}
 \]
-The first uses an expansion reading $\chi$, magnetic energy density $u_B$ and an action calibration $a_*$. The second compares the Ricci slope $C_R$ with a spin response $U$ and matter work $W_y$. Both remove the local clock rate. Both require source measurements.}
+The left side uses signed flux pairs $\mathbf n_j$ in units of the flux quantum, the spin and field response $\chi$ and the fine-structure constant. The lengths $\eta_\perp,\eta_A$ and net transfer $d_\infty$ use a shared reference frequency. Changing it preserves the test. The field data, first clock scan and measured transfer predict the second compactness $\zeta_2$.}
 
-We exhibit identical reduced evolution at different values of $G$. Two specified Einstein histories restrict a competing metric $f(R)$ law to be locally linear up to normalization. The axioms leave the action and constants open. Across six families of measurements, energy balances and conventional controls agree at matched inputs. The joint gravity experiments remain proposals.
+We also derive conditional optical, thermal and resolution bounds. The axioms leave the action and constants open. Published observations test individual inputs. The joint prediction awaits an experiment. Appendices~B and F test which conclusions follow from arithmetic comparisons, clock measurements and a joint quantum phase.
 
-{\small Selected proofs checked in Lean. \hyperlink{part21.3.1}{Results for review, Section~21.3}. This preprint has not been peer reviewed.\par}
+{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part21.3.8.1}{Effect of a third load, Section~21.3.8}\quad $\cdot$\quad Selected proofs checked in Lean.\\
+This preprint has not been peer reviewed.\par}
 \vfill
 \noindent\hyperlink{map.1}{\sffamily\color{sea}\textbf{Principal equations and tests}\hfill p.\,2\quad$\longrightarrow$}\par
 \endgroup
@@ -150,13 +153,48 @@ In four-dimensional Einstein gravity with the same $G$ and constant $\Lambda$, p
 This common reference comes from Einstein's equation. Our sector model supplies a specific way to read the change in the source through spin and work.
 \claim{How to make the comparison informative.}{Reserve the geometric slope for the second route. Measure work independently of magnetic energy. Agreement is automatic if one computes the curvature from the Einstein equation and then uses that curvature to recover its coefficient.}
 \vfill
-\noindent\hyperlink{contents.1}{\sffamily\color{sea}\textbf{Reading guide and chapter map}\hfill p.\,4\quad$\longrightarrow$}\par
+\noindent\hyperlink{jointoverview.1}{\sffamily\color{sea}\textbf{From field measurements to a clock prediction}\hfill p.\,4\quad$\longrightarrow$}\par
 \clearpage
 
+\pdfbookmark[1]{A joint prediction without an input value of G}{jointoverview}
+{\sffamily\bfseries\color{ink}\fontsize{21}{26}\selectfont
+Can two different sources share one coupling?\par}
+The two estimates on page~3 describe one expanding source. We can test a stronger claim by asking that the same coupling also account for an energy transfer in a static clock experiment. The two geometries remain distinct. The proposed link is a prediction for a reading we have left out.
+
+\sub{Measure a field amplitude from its spatial variation}
+Resolve one helical mode of the twelve-sector preparation at unit scale factor. Two adjacent strips supply the signed flux pairs $\vec\Phi_0$ and $\vec\Phi_1$. Each pair uses orthogonal rectangles with transverse edge $\ell_\perp$. A rotation relates the pairs. For a nonzero signal, the magnitude of the first pair and the difference between pairs fix the potential amplitude. The history of the first pair and two synchronized spin histories supply $\chi$.
+
+\sub{Measure a change of compactness with a clock}
+In each stationary exterior hold a balanced two-level probe at the same two areal radii $r_A<r_B$. The spacing of consecutive zeros in its visibility gives the ratio of clock rates. Invert that ratio for the compactness $\zeta_i$ at $r_A$. Measure the signed net transfer of energy at infinity $\Delta E_\infty$ by an independent method. The proposed comparison is
+\[
+ \scalebox{1.13}{$\displaystyle \boxed{
+ \underbrace{\frac{c^2\chi\,\ell_\perp^2}{8\pi\epsilon_0}
+ \frac{\|\vec\Phi_1-\vec\Phi_0\|^2}{\|\vec\Phi_0\|^4}}_{\displaystyle G_\Phi}
+ \quad\stackrel{?}{=}\quad
+ \underbrace{\frac{c^4r_A}{\Delta E_\infty}(\zeta_2-\zeta_1)}_
+ {\displaystyle G_{\rm clock}} .}$}
+\]
+The simultaneous flux pairs above and the static loop flux $\Phi_B$ on page~2 have different roles. The latter shifts the phase of a fringe without changing the ideal visibility.
+
+\sub{Withhold the entire second scan}
+Multiply both estimates by $h_{\rm P} f_*^2/c^5$, with $h_{\rm P}=2\pi\hbar$. Section~17.36.2 expresses each side in measured ratios. Write $\mathcal K_\Phi$ for the dimensionless field result. Use the first scan and the energy transfer to predict
+\[
+ \boxed{\zeta_2^{\rm pred}=\zeta_1+
+     \frac{\Delta E_\infty}{h_{\rm P}f_*}
+     \frac{c}{r_A f_*}\,\mathcal K_\Phi .}
+\]
+The predicted compactness fixes the next spacing. A shorter protocol requires an additional phase control.
+\route{17.36}{How adjacent flux measurements replace the wavelength}
+\route{17.36.2}{The dimensionless equation and the withheld reading}
+\route{19.3.2}{An example, an incompatible record and a hidden bias}
+\route{21.3.7}{What would count as independent evidence?}
+\vfill
+\noindent\hyperlink{contents.1}{\sffamily\color{sea}\textbf{Reading guide and chapter map}\hfill p.\,5\quad$\longrightarrow$}\par
+\clearpage
 \pdfbookmark[1]{Reading guide and chapter map}{contents}
-\begingroup\setlength{\parskip}{1.5pt}
+\begingroup\setlength{\parskip}{0.8pt}
 {\sffamily\bfseries\color{ink}\fontsize{21}{26}\selectfont Reading guide and chapter map\par}
-For the main claims, assumptions and proposed tests see \hyperlink{part21.3.1}{Section~21.3, p.\,\pageref*{sec21.3}}. For the \hyperlink{part21.3.3.1}{optical coefficient} and \hyperlink{part21.3.5.1}{thermal tests} see pp.\,\pageref*{sec21.3.3}--\pageref*{sec21.3.5}.
+Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1}{mathematical comparisons} and the \hyperlink{partF.1.1}{physical tests}.
 
 \sub{I\quad What must a measurement preserve?}
 \route{1}{The physical questions and the status of the predictions}
@@ -171,7 +209,7 @@ For the main claims, assumptions and proposed tests see \hyperlink{part21.3.1}{S
 \route{13}{Symmetries, identifiability and clock comparisons}
 
 \sub{III\quad From a source to a relative clock rate}
-\route{16}{Work, redshift and the response to a load}
+\route{16.10.3}{How work, a third load and a squared clock rate connect}
 \route{16.13}{Which features of space can clocks distinguish?}
 \route{16.19}{Common generators, tidal measurements and exterior mass}
 \route{16.23}{Stress, boundary data, radiation and inverse curvature}
@@ -188,6 +226,7 @@ For the main claims, assumptions and proposed tests see \hyperlink{part21.3.1}{S
 \route{17.30}{The remaining freedom in a connected clock network}
 \route{17.32.1}{Curvature, work and the gravitational coupling}
 \route{17.33.1}{Action weights, interferometry and the matter scale}
+\route{17.36.2}{A common coupling without an input value of G}
 
 \sub{VI\quad Which predictions can we test?}
 \route{18}{Motion, heat, clocks, photon counts and torsion}
@@ -196,13 +235,13 @@ For the main claims, assumptions and proposed tests see \hyperlink{part21.3.1}{S
 \route{18.13}{Six optical paths, thermal scales and reciprocity}
 \route{18.14}{Precision at matched inputs and limits of a common fit}
 \route{19}{Reserved measurements of phase, energy and curvature}
-\route{19.4.2}{What two histories force on a metric law}
+\route{19.3.4}{A third estimate and tests of the radial law}
 \route{20}{Competing hypotheses and bounds from charged states}
-\route{21}{Conclusions, force and phase, and three tests still needed}
+\route{21}{Conclusions and fourteen results for independent review}
 
 \sub{Technical material}
-\route{A.1}{Records, mathematical examples, diagnostics and cost}
-\route{E}{Evidence, references and guides to the formal proofs}
+\route{A.1}{Records, mathematical comparisons and computation}
+\route{E}{Evidence, physical tests, references and proof guides}
 \endgroup
 \clearpage
 
@@ -230,7 +269,7 @@ An observer belongs to the physical system. The central issue is how transformat
 
 \claim{Criterion for a physical explanation.}{Specify the allowed transformations independently of the quantity to be predicted. Derive a relation that survives a stated change of conditions. Identify an observation that could violate that relation and the assumptions that would then be at issue.}
 
-Sections~1.1--1.3 introduce the physical predictions. Sections~2--6 examine what the three axioms and composition rules can supply. Sections~7--15 develop the clocks and measurements used to test the physical laws in Sections~16 and~17. The inverse problem leads to the two estimates on page~3 and the comparison of gravitational laws in Section~19.4.
+Sections~1.1--1.3 introduce the physical predictions. Sections~2--6 examine what the three axioms and composition rules can supply. Sections~7--15 develop the clocks and measurements used to test the physical laws in Sections~16 and~17. Pages~3--4 connect two estimates in one source to a prediction for another. Section~19.4 compares gravitational laws.
 
 \clearpage
 \def\bookmarkDepth{2}
@@ -300,11 +339,11 @@ The operational postulates allow an observer to compare two preparations. They l
 One can then ask a more precise question about the constants. Which combinations are necessary to sustain a given motion? \hyperlink{part17.21.1}{Section~17.21} recovers two coefficients from a circular wave under a specified normalization. The general balance equations continue to hold when that particular wave is no longer a solution.
 
 \sub{Which part of gravity is measured?}
-The same source can be read in two ways. Its energy enters the expansion constraint, while its pressure helps determine spacetime curvature. Sections~17.31--17.35 compare a measurement of absolute magnetic energy with a measurement of energy transfer. Sections~19.4--19.4.3 ask when a second law could reproduce the same histories. Equality of one ratio and equality of a whole local evolution impose different requirements.
+Expansion and curvature supply two readings of one source (Sections~17.31--17.35). Section~17.36 links this source to a separate clock experiment. Section~19.4 asks which other gravitational laws can preserve the same histories.
 \clearpage
 \def\bookmarkDepth{2}
 \hd{1.4}{What we assumed and what followed}
-A common description can hide the origin of a prediction. For each result, identify the measurements taken as given, the additional physical rule, the conclusion it forces and an alternative that survives when we remove the rule. \hyperlink{part21.3.1}{Section~21.3} collects twelve results for independent review.
+A common description can hide the origin of a prediction. For each result, identify the measurements taken as given, the additional physical rule, the conclusion it forces and an alternative that survives when we remove the rule. \hyperlink{part21.3.1}{Section~21.3} collects thirteen results for independent review.
 
 \sub{Probability and dimension}
 \route{10.1}{When a detector can forget how a mixture was made}
@@ -327,7 +366,7 @@ In the stated gravitational family, independent transfer and scalar-curvature gr
 \route{17.21}{What changes if we change the wave?}
 A unit circular wave with a co-rotating state gives $\omega=2m$ and $g=\omega^2-k^2$ in the flat subsystem. We chose $k=3$ and $\omega=4$. These choices account for the values $2$ and $7$.
 \route{17.35}{Can the clocks determine Newton's constant?}
-The constraint fixes $GI$. Field energy and a calibrated action interval separate the factors. A second route uses work and a Ricci slope. Either inference needs a physical source law.
+The constraint fixes $GI$. Field energy and action separate the factors. Section~17.36 uses spatial fluxes to predict an exterior clock reading. Both require source laws.
 
 \claim{A stronger check.}{Fit one set of readings and predict another without readjusting the parameters. Sections~17.6.7--8 and 17.22.13--15 show how the joint comparison can distinguish hypotheses that pass separate tests.}
 \clearpage
@@ -1643,6 +1682,263 @@ The endpoint formula replaces quadrature over intermediate equilibria by two min
 At a fixed background, one factorization of $H$ can serve multiple perturbations. Each additional direction requires a linear solve and diagonal scalings. This comparison concerns the number of equilibrium problems. Numerical cost also depends on conditioning and solver tolerances.
 
 The symmetry of the rate derivative predicts equal responses when the perturbed site and the observed clock are exchanged at an interior load. At zero load $D=I$ and $H=L$, so the negative rate derivative reduces to $K$. The linear field with exponential readout violates that symmetry whenever $K_{ij}\ne0$ and $N_i\ne N_j$.
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.3}{Does a third load alter a pair?}
+The source laws of Sections~16.9 and 16.10.2 both allow reversible work. A different experiment distinguishes them. Insert two packets into a system, prepare it again with a third packet already present and repeat. Can a change of background alter the extra cost of inserting the second packet in the presence of the first?
+
+\sub{Four preparations define one interaction}
+Fix the material, boundary, loading protocol and reference. On $0\le q\le H$, $H>0$, let $q$ measure the sum of local inputs in energy units. Write $U(q)$ for the energy of the prepared source referred to the distant standard. Include binding energy and account for work by the apparatus. The initial local load is $q$ and the new packets are $a,b\ge0$, with $q+a+b\le H$. Set
+\[
+  C_q(a,b)=\underbrace{U(q+a+b)-U(q+a)}_{\text{cost of }b\text{ after }a}
+       -\underbrace{[U(q+b)-U(q)]}_{\text{cost of }b\text{ alone}},\qquad J(a,b)=C_0(a,b).
+\]
+No clock reading or gravitational field equation enters the contrast. The order of the additions can affect intermediate readings even if all preparations at the same final load agree.
+
+\sub{Two meanings of composition}
+Any state function $U$ gives the same total whichever pair we combine first. Expanding the differences gives
+\[
+ J(q,a)+J(q+a,b)=J(a,b)+J(q,a+b).
+\]
+Comparing two separately prepared blocks acting on a common probe asks for more. A second expansion gives
+\[
+ \boxed{C_q(a,b)-C_0(a,b)=J(q+a,b)-J(q,b)-J(a,b).}
+\]
+Thus independence from the third load is equivalent to additivity of the signed interaction on a probe. Section~6.7 used a grouping condition for allocations. Applying it here to the interaction cost is an extra physical requirement.
+
+\sub{A counterexample within the three operational conditions}
+In normalized units choose $0\le q\le1$ and
+\[
+ U(q)=q-\frac{q^2}{4}+\frac{q^3}{24},\qquad
+ N(q)=U'(q)=1-\frac q2+\frac{q^2}{8}.
+\]
+The shares $U(q),1-U(q)$ are nonnegative and sum to one. The detector stores the strictly decreasing positive reading $N$. Count every strict loading step as a tick. The five clauses of Section~2 hold. Any ordering and grouping of admissible positive packets gives the same final state. Direct substitution yields
+\[
+ C_q(a,b)-C_0(a,b)=qab/4 .
+\]
+\claim{A registered difference.}{Three additions of $1/3$ give three detections and a contrast of $1/108$. The conserved quantity is the total of both shares. The cost charged to one share for an equal local packet can change from step to step.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.4}{Which divisions can reveal a third effect?}
+Fix the available total $H$ and reserve a probe $b$. For a division into blocks $x_i$ with sum $H-b$, compare the interaction of the combined source with the sum of interactions measured in separate preparations. Each preparation uses the same probe value and zero of load. Define
+\[
+ R_b(x_1,\ldots,x_n)=\sum_i J(x_i,b)-J(H-b,b).
+\]
+The probe is reused across preparations. Counting it repeatedly in a single isolated ledger would change the experiment.
+
+\sub{A test at one fixed total}
+For any admissible $q,a,b$, set $d=H-b-q-a$. The cancellation used in Section~6.8 now gives
+\[
+ R_b(q+a,d)-R_b(q,a,d)=C_q(a,b)-C_0(a,b).
+\]
+If all three-block residuals vanish, including divisions with an empty block, the two-block residuals vanish as well. The displayed equality proves independence on the entire window. Conversely, additivity of $J$ makes every residual vanish. Bounds $\delta$ and $\varepsilon$ on the two residuals give a bound $\delta+\varepsilon$ on this particular background effect.
+
+\sub{Everything the two-block test misses}
+For bounded $U$ subtract the line through its endpoints,
+\[
+ e(t)=U(t)-U(0)-t\,\frac{U(H)-U(0)}{H}.
+\]
+\claim{Classification.}{All two-block comparisons at fixed $H$, including every probe size, pass exactly when $e(t)=e(H-t)$ throughout the window.}
+Indeed let $A(t)=U(t)-U(H-t)+U(H)-U(0)$. For $x+y+b=H$, the residual is $A(x+y)-A(x)-A(y)$. Bounded additivity on an interval gives $A(t)=2t[U(H)-U(0)]/H$. Rearrangement gives the reflection condition. The converse follows by reversing the calculation. The proof in \texttt{BinaryWindow} also bounds the reflection error by a uniform bound on the binary residuals.
+
+\sub{A source invisible to every binary division}
+At $H=1$ the symmetric perturbation in
+\[
+ U(t)=t-\frac{t^2}{4}+\frac{t^2(1-t)^2}{16}
+\]
+preserves all binary tests and the marginal cost is positive. Yet the interaction changes by
+\[
+ C_q(a,b)-C_0(a,b)=\tfrac34 qab(q+a+b-1).
+\]
+For $q=a=b=1/4$ this is $-3/1024$. All three loads and the unused block are strictly positive. Varying the total over the whole interval would also expose this failure.
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.5}{What selects the squared clock rate?}
+A clock at the source gives a positive rate $N(q)$ relative to the same distant standard used for $U(q)$. The local input $q$ is measured independently. The following calibration requires that the marginal cost of preparing the source agrees with its clock rate,
+\[
+                         U'(q)=N(q)>0.
+\]
+We assume differentiability of $U$ on $[0,H]$ with a differentiable extension at each endpoint. The redshift of a test photon alone supplies no law for the work of changing the source.
+
+\claim{Selection theorem.}{Under this calibration, the following statements are equivalent on any window of positive width.
+\[
+ \begin{aligned}
+ & C_q(a,b)=C_0(a,b) &&\text{for all admissible }q,a,b,\\
+ & N(q)=N(0)+kq &&\text{for a constant } k,\\
+ & N(q)^2-N(0)^2=2k[U(q)-U(0)] &&\text{for the same } k .
+ \end{aligned}
+\]
+The coefficient is unique. Its sign and value remain free.}
+
+\sub{From packets to a clock}
+For $x>0$, $y\ge0$, $x+y\le H$, use $C_{x-t}(y,t)=C_0(y,t)$ for $0\le t\le x$. Differentiate from the right at zero. This yields
+\[
+ N(x+y)-N(x)=N(y)-N(0).
+\]
+Thus $N-N(0)$ is additive. The complementary load gives $N(x)+N(H-x)=N(0)+N(H)$, so positivity bounds the additive function. It must be linear on the interval. Integrating gives
+\[
+ U(q)-U(0)=N(0)q+\tfrac12 kq^2,\qquad C_q(a,b)=kab .
+\]
+Squaring the rate yields the third statement. Conversely, positivity permits taking the differentiable positive square root in the interior. Differentiating gives $2NN'=2kU'=2kN$, hence $N'=k$. Continuity gives the endpoint values. The quadratic energy then recovers the first statement.
+
+\sub{What selects the exponent?}
+With nonconstant $N$ and real $p\ne0$, one has $dN^p/dU=pkN^{p-2}$. The derivative is constant exactly for $p=2$. The rate itself is affine in the local input. Its square is affine in the energy referred to the distant standard. These are different independent variables.
+
+\claim{Calibration from one pair.}{For $a,b>0$, $C_q(a,b)/(ab)$ supplies $k$ at any admissible background. The independent test is to reserve another transfer and predict its squared clock change using this measured coefficient.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.6}{When a field protects the pair interaction}
+What physical assumptions supply the grouping rule of Section~16.10.3? Start with the actual network of Section~16.9. Its grounded reservoir is $r$, its background distribution $E$, and $u_y(E)$ denotes the potential at site $y$.
+
+\sub{Insertions at different sites}
+Insert $a$ at site $x$ and compare the cost of inserting $b$ at $y$ before and after the first insertion. The self term $-b^2 d(y,r)/2$ cancels between preparations. By superposition the difference is
+\[
+  \boxed{C_E(a\delta_x,b\delta_y)
+  =b[u_y(E+a\delta_x)-u_y(E)]=ab\,u_y(\delta_x).}
+\]
+Thus any background distribution gives the same answer. The proof uses the insertion and field identities of Section~16.9. At one site restore a direct cost $q$ and write $U(q)=q+U_{\rm int}(E+q\delta_x)$. Then
+\[
+ U'(q)=1+u_x(E)-q\,d(x,r),\qquad \Delta (U')^2=-2d(x,r)\,\Delta U.
+\]
+Reading this derivative as a clock requires the marginal calibration. Network resistance is a normalized response coefficient. A physical distance law would require independent justification.
+
+\sub{Deriving the quadratic energy from work}
+Allow arbitrary real vector spaces for sources, fields and equation data. Assume $Lf(E)=d_0+SE$ has a unique solution at each source, with $L,S$ linear and $d_0$ fixed. The difference $T(E)=f(E)-f(0)$ is linear by uniqueness. For an insertion $x$ prescribe the marginal work and induced response
+\[
+ M(E,x)=m(x)+\langle x,f(E)\rangle,\qquad
+ B(x,y)=\langle x,T(y)\rangle ,
+\]
+where $m$ is linear and the pairing bilinear. On the segment $E+tx$ the marginal is $M(E,x)+tB(x,x)$. If a work potential exists, integration gives
+\[
+ U(E+x)-U(E)=M(E,x)+\tfrac12 B(x,x),\qquad
+ C_E(x,y)=B(y,x).
+\]
+Exchanging $x,y$ forces reciprocity. Conversely, for symmetric $B$, the potential $U(0)+M(0,x)+B(x,x)/2$ has the required derivative and is unique for fixed $U(0)$.
+
+\claim{Where the factor enters.}{The half comes from integration. The fixed linear field response and the work pairing were supplied. A controller changing the boundary with the load can invalidate the result even with the same operator and a unique solution at each load.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.7}{How a system changes its own response}
+Return to the conservative model of Section~16.10.2. Keep the boundary fixed and take one site of unit stiffness. The load $q$ is nonnegative. Minimizing $u^2/2+q(e^u-1)$ gives $u+qe^u=0$. Restoring the direct cost $q$ gives the total $U$. In these normalized units
+\[
+ \log N(q)=-qN(q),\qquad
+ \boxed{U(q)=qN(q)+\tfrac12[qN(q)]^2=\int_0^qN(x)\,dx .}
+\]
+The strictly increasing function $\log n+qn$ crosses zero between $e^{-q}$ and $1$. Thus the positive solution is unique. Setting $t=-u$ gives $q=te^t$, $N=e^{-t}$. The integrated work becomes $\int_0^t(1+s)\,ds$, equal to the stationary energy. The marginal calibration therefore holds exactly in this model.
+
+\sub{Every positive third packet weakens the interaction}
+For fixed positive $a,b$ the interaction is negative because $N$ decreases. Its derivative in the initial load is
+\[
+ \frac{d}{dq}C_q(a,b)=N(q+a+b)-N(q+a)-N(q+b)+N(q).
+\]
+To see its sign, put $u_1=N(x)$, $u_2=N(y)$ at distinct nonnegative loads. The bound $\log(u_2/u_1)\le u_2/u_1-1$, together with strict decrease, yields
+\[
+ (1+xu_1)(u_2-u_1)+u_1^2(y-x)>0.
+\]
+This is a strict supporting line at $x$. Apply it at each interior point $q+a,q+b$ with endpoints $q,q+a+b$. Adding the two strict chord bounds makes the derivative positive. For any further load $z>0$,
+\[
+                \boxed{C_q(a,b)<C_{q+z}(a,b)<0.}
+\]
+The estimated coefficient $-R C_q(a,b)/(ab)$ at any fixed $R>0$ therefore decreases. This model has no gravitational identification attached to that coefficient.
+
+\sub{A minimal mechanism for feedback}
+A common internal variable can carry the effect. At fixed $v$, $F(q,v)=q+(1+q)v^2/2-qv$ is affine in $q$, so the pair cost is zero. Completing the square gives
+\[
+ F(q,v)=q-\frac{q^2}{2(1+q)}
+       +\frac{1+q}{2}\left(v-\frac q{1+q}\right)^2.
+\]
+At equilibrium the final term vanishes. The minimized energy gives $C_1(1,1)-C_0(1,1)=1/8$. The comparison in Section~3 must specify which degrees of freedom are held fixed and which can readjust. These equilibrium calculations leave the relaxation dynamics open.
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.8}{Are the two conditions necessary?}
+Let $q\in[0,1]$ be the local load. Write $P$ for independence of the two-packet interaction from the initial load and $S$ for the existence of a constant $k$ such that
+\[
+  N(q)^2-N(0)^2=2k\bigl(U(q)-U(0)\bigr).
+\]
+Under the marginal calibration $U'=N>0$, $P$ and $S$ are equivalent. Does observing $S$ also establish the calibration or $P$? Consider two stored energies
+\[
+ B(q)=q-\frac{q^2}{8},\qquad C(q)=q-\frac{q^2}{4}+\frac{q^3}{24}.
+\]
+The four examples have positive rates and share $U(0)=0$, $U'(0)=N(0)=1$ and $N'(0)=-1/2$. The last column names the corresponding theorem in \texttt{NecessityAudit}.
+
+\begingroup\centering\small\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}llcccl@{}}
+$U$ & $N$ & $U'=N$ & $P$ & $S$ & Lean theorem\\ \hline
+$B$ & $\sqrt{1-B}$ & no & yes & yes & \texttt{square\_without\_calibration}\\
+$C$ & $\sqrt{1-C}$ & no & no & yes & \texttt{square\_without\_pairs}\\
+$B$ & $1-q/2$ & no & yes & no & \texttt{pairs\_without\_square}\\
+$C$ & $C'$ & yes & no & no & \texttt{calibrated\_without\_pairs}\\
+\end{tabular}\par\endgroup
+
+The first two rows impose $S$ by choosing the clock, with $k=-1/2$. The calibration fails at $q=1$ in both. The cubic term in $C$ changes the interaction of packets $x,y$ by $qxy/4$ relative to the empty state. The last two rows show why either hypothesis alone leaves the prediction open. Even positivity has a separate role. For $U=q-q^2/2$ and $N=1-q$, both $P$ and $S$ hold with $U'=N$, yet the clock stops at the endpoint (\texttt{stopped\_endpoint}).
+
+\sub{Independence of the three operational conditions}
+The five clauses of Section~2 group exactly into identification, energy balance and the requirement that a tick implies a detection (\texttt{faithful}). To vary them separately, take states $0,1,2$ with all increasing steps, observer share $i$ at state $i$, total 3 and the remainder in the source. Memory reads $i$. Initially only $0\to1$ gives a detection and a tick. Apply any one of these changes.
+
+\textbf{Identification.} Report a detection on $1\to2$ while leaving the memory at 1 there.
+
+\textbf{Balance.} Raise the total to 4 at state 2 by increasing the source share. The registered step still conserves energy, while the unregistered step $1\to2$ violates conservation.
+
+\textbf{Recording.} Count a tick on $0\to2$ without detecting that step.
+
+Each change breaks exactly its named condition. The three switches in \texttt{independent} realize every truth assignment while retaining the first registered transfer. This tests logical independence of the operational clauses. Their physical validity and the interpretation of time require separate evidence.
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.9}{What can equal packets establish?}
+There is a way to test independence without manufacturing unequal packets. For each starting load $q$ and each $h>0$ with $q+3h\le H$, compare four energy readings,
+\[
+ D(q,h)=U(q+3h)-3U(q+2h)+3U(q+h)-U(q).
+\]
+\claim{Equal steps suffice.}{Independence of the pair interaction throughout the window is equivalent to $D(q,h)=0$ at every admissible start and step. If instead $|D|\le\varepsilon$ throughout, every admissible mixed contrast satisfies
+\[
+ |C_{q+z}(a,b)-C_q(a,b)|\le 11\varepsilon .
+\]
+This bound holds for arbitrary energy functions. We do not claim the numerical factor is optimal.}
+
+\sub{From sixteen equal-step comparisons to one mixed comparison}
+Write $X(q,a,b,z)=C_{q+z}(a,b)-C_q(a,b)$. For endpoints $s,t$ set $L(s,t)=D(s,(t-s)/3)$ with the same algebraic definition for reversed orientation. Reversing the endpoints changes its sign. Define
+\[
+ \begin{aligned}
+ E={}&L(q+a+b,q+a+b+z)-L(q+a,q+a+z)\\
+     &-L(q+b,q+b+z)+L(q,q+z),\\
+ P={}&L(q,q+a+b+z)-L(q+a,q+b+z)\\
+     &-L(q+b,q+a+z)-L(q+z,q+a+b).
+ \end{aligned}
+\]
+Let $E_0=E(q,a,b,z)$ and apply the replacement $(q,a,b,z)\mapsto(q+z/3,z/3,a,b)$ twice more to obtain $E_1,E_2$. Expanding and cancelling all interior terms gives
+\[
+                     8X=9P-E_0-3E_1-9E_2 .
+\]
+All endpoints remain in the original interval. Each sum uses four equal-step comparisons, giving the factor $4(9+1+3+9)/8=11$. Taking $q=0$ gives the comparison with the empty state. The reverse implication uses $D(q,h)=X(q,h,h,h)$. See \texttt{PolarizationTest.identity} and \texttt{stability}.
+
+\sub{One observation and its uncertainty}
+One successful comparison constrains its own four states. Uniform validity requires a law or evidence across the window. If the local steps are exact and each energy error is bounded by $e$, the error of $D$ is at most $8e$. A measured magnitude above $8e$ rejects exact independence for these preparations, subject to the stated controls. The sign by itself does not identify a unique source mechanism.
+\clearpage
+\def\bookmarkDepth{3}
+\hd{16.10.10}{When transfers share a coefficient}
+The last test concerns a local loading coordinate. A separate question is whether a second observable $B$ has a common response to a change in a measured energy $E$. Fix $|B|\le M$ on $[0,H]$, $H>0$. At each $x$ compare two copies at $x,x$ with copies at $a,y$, choosing $a=0$ or $H$ and $y=2x-a$ in the interval. Energy conservation ensures the two totals match. The new requirement is
+\[
+ |2B(x)-B(a)-B(y)|\le\varepsilon .
+\]
+
+\sub{From a bounded window to an affine response}
+Set $k_B=[B(H)-B(0)]/H$ and $e(x)=B(x)-B(0)-k_Bx$. Since $e(a)=0$, one comparison gives $2|e(x)|\le\varepsilon+|e(y)|$. The line through the endpoints stays within the same bound as the readings. After $n$ successive comparisons starting at $x$,
+\[
+ |e(x)|\le \varepsilon+2M\,2^{-n}.
+\]
+Thus a uniform test gives $|e(x)|\le\varepsilon$. At zero tolerance the test is equivalent to an affine response and requires no differentiability. Section~16.10.4 uses precisely this argument for the part of the reading that changes sign under reflection.
+
+\sub{Joining two systems}
+Suppose two windows have exact affine laws. Use the same nonzero energy increment in each and require the changes of $B$ to agree in independent common units. The two slopes agree. A connected network of such comparisons has a unique common slope once one system is calibrated. Two disconnected components can have slopes 1 and 2 even when every available comparison succeeds. The test would be circular if the units were chosen to achieve the match.
+
+\sub{Three possible readings of a clock}
+A source rate, the conversion of a test quantum and the power received from a stream are distinct measurements. For a monochromatic stream suppose $E_{\rm emit}N_{\rm emit}=E_{\rm rec}N_{\rm rec}$ and match the proper-time windows by $\tau_{\rm emit}N_{\rm rec}=\tau_{\rm rec}N_{\rm emit}$. Energy per quantum and cadence each contribute a rate ratio. For a collected fraction $\eta$,
+\[
+                 \frac{P_{\rm rec}}{P_{\rm emit}}=\eta\left(\frac{N_{\rm emit}}{N_{\rm rec}}\right)^2 .
+\]
+This square survives in models with different source laws. It cannot determine which function of the rate is affine in the energy of the source.
+
+\claim{Physical application.}{Section~19.3.4 uses a mass length for $B$. The identification of the clock with the marginal cost and the exterior field equation require additional evidence. The two-copy comparison tests a response law independently of its proposed gravitational interpretation.}
 \clearpage
 \def\bookmarkDepth{2}
 \hd{16.11}{What determines motion at release?}
@@ -5092,6 +5388,121 @@ The second uses only the field law and the Einstein identification. Two matched 
 \textbf{A different bookkeeping volume.} Repeating the same configuration in a larger box sends $(\ell,j,N)$ to $(d\ell,dj,d^3N)$ at fixed $k,G$. The quantity $(2\pi j)^2\alpha_\ell=G\hbar k^2/c^3$ is invariant. A physical intervention must be distinguished from relabelling copies of the same volume.
 \clearpage
 
+\def\bookmarkDepth{2}
+\hd{17.36}{Recovering the field from adjacent fluxes}
+Section~17.32 used the energy density of one sector and its wave number. Can a spatial comparison replace both readings? Use the same flat, zero-$\Lambda$ preparation with twelve independent sectors at $r=1$. Resolve one transverse mode and choose a comoving orthonormal frame. In the gauge of Section~17.32 its initial transverse potential is $\mathbf A(s)=R(-ks)\mathbf a$, where $s$ is axial distance and $\|\mathbf a\|=A_*$.
+
+\sub{Four signed readings on one spatial slice}
+Use adjacent axial intervals of the same width $d_\parallel$. For each interval form two rectangular loops, one along each transverse direction, with common transverse edge $\ell_\perp$. Orient each loop along the axis first, then across. The signed magnetic fluxes form a pair
+\[
+  \vec\Phi_j=\ell_\perp\int_{jd_\parallel}^{(j+1)d_\parallel}
+       \partial_s\mathbf A(s)\,ds
+       =\ell_\perp(\mathbf A_{j+1}-\mathbf A_j).
+\]
+Here $\mathbf A_j=\mathbf A(jd_\parallel)$. Register the two transverse directions consistently across strips. These are simultaneous spatial integrals. A phase accumulated around a moving loop in a varying field would require its own electromagnetic calculation.
+
+\sub{Eliminating the pitch}
+Write $D_\Phi=\|\vec\Phi_0\|^2$, $J_\Phi=\|\vec\Phi_1-\vec\Phi_0\|^2$ and $H=4\sin^2(kd_\parallel/2)$. The same rotation maps each potential to the next and each flux pair to the next. Hence
+\[
+ D_\Phi=\ell_\perp^2 A_*^2 H,\qquad J_\Phi= D_\Phi H,
+ \qquad D_\Phi^2=\ell_\perp^2 A_*^2 J_\Phi .
+\]
+When $D_\Phi>0$, the Maxwell energy identification $I=\epsilon_0 A_*^2$ and then the Friedmann normalization of Section~17.31 give
+\[
+ \boxed{\quad I=\frac{\epsilon_0 D_\Phi^2}{\ell_\perp^2 J_\Phi},
+ \qquad G_\Phi=\frac{c^2\chi\,\ell_\perp^2 J_\Phi}
+                         {8\pi\epsilon_0 D_\Phi^2} .\quad}
+\]
+The strip geometry and the helical profile fix $A_*^2$. The energy law converts it to $I$. Only the last step uses gravity. The four flux readings alone do not supply $\chi$.
+
+\claim{Reserve a third strip.}{Identify each oriented pair with a complex number $f_j$. The prediction is $f_2=f_1^2/f_0$, including orientation. Equal magnitudes alone cannot check the next rotation. If the width spans an integer number of turns, both pairs vanish. Near those widths the inverse is sensitive to noise. The transverse edge is independent of the axial period in Section~17.35.1.}
+\clearpage
+
+\def\bookmarkDepth{3}
+\hd{17.36.1}{From spin and flux to a second clock scan}
+\sub{Recover the dimensionless response}
+Track the first comoving strip using the same two transverse directions. With a fixed spatial profile and a common regular instrument parameter, write $f_0(t)$ for its complex flux. Multiplication by the initial strip factor gives $f_0(t)/f_0(0)=x(t)+iy(t)$ in the mode convention of Section~17.32. At preparation use the spin components $u,z$ of Section~17.27 and form
+\[
+ \chi=\frac{(\ddot u/\dot u-\ddot z/\dot z)^2}
+                {2(\dot y^2-\ddot x)} .
+\]
+The common clock acceleration cancels in the subtraction. Its speed cancels after division. This requires nonzero $\dot u,\dot z,\dot y$ and a positive denominator. The estimator $G_\Phi$ now needs neither a counted action nor a measured Ricci slope. Either can supply a further check if measured independently.
+
+\sub{Read the clock signal in a different preparation}
+Use two stationary Schwarzschild exteriors with $\Lambda=0$, positive mass lengths $\mu_i$ and the same areal radii $2\mu_i<r_A<r_B$. A balanced probe has the level splitting $\hbar\omega>0$. At each dwell setting the detector of Section~17.5 gives
+\[
+ \mathcal V^2=[2P_+(0)-1]^2+[2P_+(\pi/2)-1]^2 .
+\]
+The second bracket is $-\operatorname{Im}F$. Squaring removes the sign. A minimum at one analyser phase alone need not mark a visibility zero. At fixed offset, the visibility as a function of inner proper dwell time $T_A$ is $|\cos[(\omega(R_i-1)T_A+\delta_i)/2]|$, where $R_i=N_i(r_B)/N_i(r_A)>1$. Let $s_i$ be the gap between consecutive zeros. Set $b=r_B/r_A$ and use the inverse from Section~16.22.1.
+\[
+ \Pi_i=\frac{\omega s_i}{2\pi},\quad R_i=1+\frac{1}{\Pi_i},\quad
+ \zeta_i=\frac{b(R_i^2-1)}{2(b R_i^2-1)}=\frac{\mu_i}{r_A}.
+\]
+\sub{Which energy enters the comparison?}
+The signed change $\Delta E_\infty$ in total energy at infinity must include losses, binding effects and redshift corrections. For nonzero transfer the exterior mass balance gives
+\[
+ \boxed{G_{\rm clock}=\frac{c^4 r_A}{\Delta E_\infty}(\zeta_2-\zeta_1).}
+\]
+One scan gives compactness and, at known $r_A$, the mass length. It cannot separate $G$ from the mass. Computing the transfer from the inferred change of mass length with an assumed $G$ would make the comparison circular.
+\clearpage
+
+\def\bookmarkDepth{3}
+\hd{17.36.2}{A dimensionless test of gravity}
+Eliminate the common coefficient between the expanding field preparation and the two static states. The directly testable equality in physical units is
+\[
+ \scalebox{1.13}{$\displaystyle \boxed{8\pi\epsilon_0 c^2 r_A(\zeta_2-\zeta_1)D_\Phi^2
+       =\Delta E_\infty\,\chi\,\ell_\perp^2 J_\Phi .}$}
+\]
+Using the same $G$ in the expanding and static solutions is a hypothesis. Neither preparation supplies the geometry or the state of the other.
+
+\sub{Which scales can be removed?}
+Choose a common ordinary frequency $f_*>0$. Put $h_{\rm P}=2\pi\hbar$ and let $e$ be the elementary charge. Use the flux unit $\Phi_{\rm q}=h_{\rm P}/(2e)$ and the independently supplied fine-structure constant $\alpha_{\rm em}=e^2/(2\epsilon_0 h_{\rm P}c)$ \hyperlink{ref77}{[77]}. Define
+\[
+ \mathbf n_j=\frac{\vec\Phi_j}{\Phi_{\rm q}},\quad
+ \eta_A=\frac{r_A f_*}{c},\quad \eta_\perp=\frac{\ell_\perp f_*}{c},
+ \quad d_\infty=\frac{\Delta E_\infty}{h_{\rm P} f_*}.
+\]
+The flux readings may be fractional. Their signs and absolute gains relative to the flux unit matter. Multiply each estimate by $h_{\rm P}f_*^2/c^5$ to obtain
+\[
+ \scalebox{1.13}{$\displaystyle \boxed{\underbrace{\frac{\alpha_{\rm em}\chi\,\eta_\perp^2}{\pi}
+ \frac{\|\mathbf n_1-\mathbf n_0\|^2}{\|\mathbf n_0\|^4}}_{\displaystyle\mathcal K_\Phi}
+ \quad\stackrel{?}{=}\quad
+ \underbrace{\frac{\eta_A}{d_\infty}(\zeta_2-\zeta_1)}_
+ {\displaystyle\mathcal K_{\rm clock}} .}$}
+\]
+For $f_*\mapsto t f_*$ both sides scale by $t^2$. Their equality requires a shared reference but no frequency value in hertz. The factor $\pi$ follows from the chosen flux unit and the Einstein normalization. This change of units does not determine $\alpha_{\rm em}$.
+
+\sub{Predict the second reading before looking at it}
+From the field record, the first scan and the independent transfer form
+\[
+ Z_{\rm pred}=\zeta_1+\frac{d_\infty}{\eta_A}\mathcal K_\Phi,\qquad
+ \Pi_{2,\rm pred}=\left(\sqrt{\frac{1-2 Z_{\rm pred}/b}{1-2 Z_{\rm pred}}}-1\right)^{-1}.
+\]
+\claim{Exact domain.}{A positive exterior at the given radii exists for the forecast exactly when $0<Z_{\rm pred}<1/2$. In that case the spacing is unique. The common-coupling test is $\Pi_2=\Pi_{2,\rm pred}$. In this parametrization a calibrated $f_*$ converts the strength to SI units via $G=c^5\mathcal K_\Phi/(h_{\rm P}f_*^2)$.}
+\clearpage
+
+\def\bookmarkDepth{3}
+\hd{17.36.3}{What agreement would establish}
+\sub{A conditional equivalence}
+Assume the expanding preparation of Sections~17.26--17.32, its reduced equations and stress law, the resolved mode and the energy identifications of Section~17.36. Assume the exterior geometry, coherent clock response and nondegenerate records of Section~17.36.1. Leave the physical gravitational coupling free. Let $\rho_{\rm tot}$ be the physical initial density of all twelve sectors and $L$ the initial expansion rate at unit scale factor.
+
+\claim{Common-coupling criterion.}{For these model records, the dimensionless test of Section~17.36.2 passes exactly when one positive $G$ satisfies both
+\[
+ 3c^2L^2=8\pi G\rho_{\rm tot},\qquad
+ c^4(\mu_2-\mu_1)=G\Delta E_\infty .
+\]
+The value is unique for fixed calibrated inputs. The criterion checks the two physical identifications on the supplied solutions. It does not construct solutions from arbitrary records.}
+
+\sub{Why both implications hold}
+The flux reconstruction fixes $I$ independently of the gravitational constraint. Section~17.31 reduces the first equation to $8\pi GI=c^2\chi$, so its only possible value is $G_\Phi>0$ for the expanding solution. The two measured spacings fix the two ratios $\mu_i/r_A$. Since $\Delta E_\infty\ne0$, the only possible value in the second equation is $G_{\rm clock}$. The common positive factor $h_{\rm P}f_*^2/c^5$ preserves equality in both directions. Inverting the second rate ratio on its exterior domain gives the equivalent forecast of Section~17.36.2. \done
+
+\sub{What can be checked separately?}
+With the counted action, the geometric slope and the work record of page~3, the same preparation requires $G_F=G_R=G_\Phi$. These are extra hypotheses in the full formal model. For an independent check keep the signed slope $C_R$ and the work $W_y$ outside the field reconstruction. When $UW_y\ne0$ the condition $G_R=G_\Phi$ is
+\[
+ c^2\epsilon_0 D_\Phi^2 C_R=24\chi\,\ell_\perp^2 J_\Phi\,U W_y .
+\]
+This test uses the expanding preparation alone. A failure here would already put its source model or calibration in question. Agreement would still leave the second clock scan open. Sections~19.3.2--19.3.3 examine how the test can fail and how the instrument might resolve it.
+\clearpage
 \pdfbookmark[0]{VI. Which predictions can we test?}{groupVI}
 \def\bookmarkDepth{1}
 \hd{18}{Confronting the model with observations}
@@ -6942,7 +7353,7 @@ Finally the two nuclear estimates of $K$ differ at their printed centres. Varyin
 \clearpage
 \def\bookmarkDepth{1}
 \hd{19}{Which predictions are still untested?}
-The comparisons in Section~18 concern parts of the proposed description. The next three experiments test how the parts fit together. Each requires data that the corresponding calibration has not already used. Sections~19.2 and 19.3 show how to reserve these measurements. Section~19.4 changes the gravitational law.
+Section~18 tests individual predictions. The three experiments below combine them. Sections~19.2--19.3 show which data to reserve. Sections~19.3.2--19.3.3 connect the field and the clock across preparations. Section~19.4 changes the gravitational law.
 
 \sub{Interference with independent controls}
 Prepare two dwell-time differences and two magnetic fluxes. Reconstruct the complex coefficient at each setting using two analyser phases. When the proper-time contribution depends only on the row and the flux contribution only on the column, three readings predict the fourth,
@@ -7128,6 +7539,129 @@ For illustration assign independent standard uncertainties of 0.01 to all six lo
 If the measured difference $b_2-b_1$ of Section~17.35 is divided by a count $n$ to estimate $a_*$, replacing $n$ by $n+1$ multiplies $G_F$ by $\sqrt{n/(n+1)}$. At $n=1,10,100$ the shifts are $-29.29\%$, $-4.65\%$ and $-0.50\%$. A narrow error bar on the phase cannot exclude a different winding on its own.
 
 \claim{Before quoting a value of $G$.}{Check the sign, the action count, the covariance of shared readings and the gravitational identification. The last condition is logically independent of instrument precision. Section~19.4 asks what changes when it is relaxed.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.2}{A clock reading held out of the calculation}
+\sub{A constructed test of the two preparations}
+Use the dimensionless quantities of Section~17.36.2. This example tests the measurement equations. It is separate from the two field records of Section~19.2.2. Choose the illustrative inputs
+\[
+ \begin{gathered}
+ b=2.5,\quad \eta_A=8,\quad \eta_\perp=2\sqrt\pi,\quad
+ d_\infty=13.7,\quad \chi=1/2,\\
+ \alpha_{\rm em}=1/137 ,
+ \qquad \mathbf n_0=(1,0),\quad\mathbf n_1=(0,1).
+ \end{gathered}
+\]
+Here $1/137$ is a convenient test value. The flux and spin data give $\mathcal K_\Phi=4/137$. Generate the first scan at $\zeta_1=0.10$ by computing the two balanced output probabilities at each setting. Inverting the spacing between its visibility zeros gives the starting compactness. The field record predicts a change of $0.05$ without using the second scan.
+
+\vspace{4pt}
+\begingroup\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}rr@{}}
+\hline
+Reading & Compactness & Spacing in clock periods\\ \hline
+First simulated scan & $0.10$ & $13.8158701965$\\
+Forecast for the second state & $0.15$ & $8.2492037490$\\
+Second simulated scan & $0.15$ & $8.2492037490$\\ \hline
+\end{tabular*}\par\endgroup\vspace{4pt}
+The second signal was generated at the compatible compactness, with a different phase offset. Agreement checks the inversion and the detector calculation. Generating it instead at $0.16$ gives $\mathcal K_{\rm clock}/\mathcal K_\Phi=1.20$. The 20\% discrepancy refers to the strength, not the spacing.
+
+\sub{Two errors that can hide one another}
+Let $\mathcal Q=\mathcal K_{\rm clock}/\mathcal K_\Phi$. Multiply all signed flux readings by $s>0$ and the transfer reading by $t>0$. Keep every other channel fixed. The normalized spin and field histories are unchanged. Direct substitution gives
+\[
+ \mathcal K_\Phi'=\mathcal K_\Phi/s^2,\quad
+ \mathcal K_{\rm clock}'=\mathcal K_{\rm clock}/t,\quad
+ \mathcal Q'=(s^2/t)\mathcal Q .
+\]
+When $s=1.10$ and $t=1.21$, agreement survives although both inferred values are about $17.4\%$ low. A third strip tests the spatial law but cannot detect this common flux gain.
+
+\claim{Two-run rejection test.}{In the exact model a single pair of positive gain corrections can reconcile the two estimates within each run exactly when $\mathcal Q_1=\mathcal Q_2>0$. Necessity follows from $s^2/t$. For sufficiency take $s=1$ and $t=\mathcal Q_1$. This alone does not require the same fitted $G$ across runs. With noisy data, propagate the shared calibration errors before comparing the ratios.}
+\clearpage
+
+\def\bookmarkDepth{3}
+\hd{19.3.3}{A short scan for a small rate difference}
+\sub{How long would a complete scan take?}
+Use the teaching-balance estimate from Section~18.9 for planning only. Consider ideal isolated sources of $1000$ and $1001$ kg, areal radii of $1$ and $2$ m and an internal splitting $\omega/(2\pi)=10^{15}$ Hz. Section~17.36.1 gives about $84$ years between successive visibility zeros in either state. The rate ratio changes by about $3.8\times10^{-28}$. The change in accumulated relative phase over one second is about $2.4\times10^{-12}$ rad. These scales concern this example and differ from the energy transfer and radii of Section~16.22.1.
+
+\sub{Two dwell times and one additional control}
+For each source state let $a=\omega(R-1)$, where $R=N_B/N_A$. At inner dwell time $T$ write $\theta(T)=aT+\delta$, with a stable unknown offset. Repeat the setting with a calibrated extra internal delay $\pi/(2\omega)$. This changes the relative phase of the levels. Changing only the output analyser cannot do this. From the two visibilities recover
+\[
+ C(T)=2\mathcal V(T)^2-1=\cos\theta(T),\qquad
+ S(T)=1-2\mathcal V_{\rm shifted}(T)^2=\sin\theta(T).
+\]
+This sign corresponds to adding $\pi/2$ to the delay phase. Each visibility uses the two analyser settings of Section~17.36.1. Two dwell times and two internal settings therefore require eight probability estimates per source state, each obtained from repeated events.
+
+\sub{Eliminate the initial phase}
+For a positive dwell increment $L_T$, take the oriented difference
+\[
+ D_T=S(T+L_T)C(T)-C(T+L_T)S(T)=\sin(aL_T).
+\]
+With an independent bound $0<aL_T\le\pi/2$ the same rate that determines the long scan follows from
+\[
+ \boxed{R-1=\frac{\arcsin D_T}{\omega L_T}.}
+\]
+Insert the two recovered rates in Section~17.36.1. An incorrect phase bound can hide a whole turn. Errors also grow near the endpoint because the derivative of the inverse sine diverges there.
+
+\claim{What the shorter protocol costs.}{The 108 ideal numerical controls test phase cancellation and inversion. A real instrument must resolve a small phase, maintain coherence, and characterize the extra delay and drift. No sensitivity at the level of the example above has been demonstrated.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.4}{A third estimate from source preparation}
+The comparison in Section~17.36 uses one expanding preparation and two stationary exteriors. A further measurement in the stationary experiment can test how the change in compactness arises. Keep the loading radius $R$ fixed. The scan radii $r_A,r_B$ need not equal $R$. At the source measure $q$, $U$ and $N$ independently as in Section~16.10.5.
+
+\sub{From reversible work to exterior mass}
+Assume the marginal calibration and independence of the pair interaction. At a positive packet pair $a,b$ define a length per energy
+\[
+  K_{\rm pair}=-R\,\frac{C_0(a,b)}{ab},\qquad
+  \Delta N^2=-\frac{2K_{\rm pair}}{R}\Delta U .
+\]
+In each connected static spherical vacuum exterior take zero cosmological constant, positive lapse, proper radial distance $h$ and the usual normalization at an unbounded end. The vacuum Einstein components give $d r/d h=N$ and a conserved $\mu=r^2 dN/dh$. Integrating gives $N^2=1-2\mu/r$ (see \texttt{ClockFlux}). Require both one-sided exterior limits at the material surface to match the measured radius and lapse. Subtraction at fixed $R$ now gives
+\[
+  \Delta\mu=K_{\rm pair}\Delta U,\qquad
+  \boxed{-R\,\frac{C_0(a,b)}{ab}\ \stackrel{?}{=}\ 
+  \frac{G_\Phi}{c^4}\ \stackrel{?}{=}\ 
+  \frac{r_A(\zeta_2-\zeta_1)}{\Delta E_\infty}.}
+\]
+Here $\zeta_i=\mu_i/r_A$ and $\Delta U=\Delta E_\infty\ne0$. Given the first equality for $\Delta\mu$, the two comparisons in the box are algebraically equivalent. Their evidential value depends on how the input records were obtained.
+
+\sub{A source for which the assumptions work}
+For the ordinary static shell of Section~16.22.1 and \hyperlink{ref74}{[74]}, put $q=M_0c^2$, $U=Mc^2$, $K=G/c^4$. At fixed radius with $KH<R$,
+\[
+ U=q-\frac{Kq^2}{2R},\qquad N=1-\frac{Kq}{R},\qquad C_q(a,b)=-Kab/R .
+\]
+The shell uses a flat interior, a specified junction condition and supporting stresses. It recovers its input $K$. A measurement of $C_0$ inferred from this shell formula would put the answer into the test.
+
+\claim{Preserve independence.}{Measure local loading without integrating $dU/N$. Determine distant energy without the clock fit. Vary the starting load before using a common coefficient. Section~16.10.7 shows how an apparent change in this estimate can result from the source law.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.5}{Separate the radial law from the source law}
+The same two readings can fit distinct radial laws. A third radius can test a spatial assumption before any transfer takes place. For each equilibrium, place stationary clocks at independently determined areal radii $A,2A,3A$ in the same exterior. Take $0<2\mu<A$ and write $Q_r=[N(r)/N(A)]^2$. The reference clock here is the inner one.
+
+\sub{One source and three radii}
+The normalized spherical vacuum profile gives a mass-independent equality,
+\[
+ Q_r=\frac{1-2\mu/r}{1-2\mu/A},\qquad
+ \boxed{Q_{2A}-1=3(Q_{3A}-Q_{2A})}.
+\]
+It needs neither a clock at infinity nor a value of $G$. At exact radii and absolute errors $e,d$ on the two squared ratios, the measured residual has magnitude at most $4e+3d$. Radius uncertainties require additional propagation.
+
+A positive displacement $\delta$ in the alternative $N(r)^2=1-2\mu/(r+\delta)$ preserves a linear response to mass at fixed $r$. Yet the quotient of the two differences becomes $(3A+\delta)/(A+\delta)<3$. For example, with $A=1$ the following exact synthetic readings use different fitted mass lengths.
+\begin{center}
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{@{}lccc@{}}
+\textbf{Profile}&$\mu$&$Q_{2A}$ fitted&$Q_{3A}$ reserved\\\hline
+Vacuum & $1/10$ & $9/8$ & $7/6$\\
+Displaced by $\delta=1$ & $3/11$ & $9/8$ & $19/16$
+\end{tabular}
+\end{center}
+This distinguishes the two specified shapes. Many other profiles can interpolate all three clock readings.
+
+\sub{Three sources at the same radii}
+For the vacuum profile, $\zeta=(Q_{2A}-1)/(2Q_{2A}-1)$. Two equal changes of independently measured distant energy require $\zeta_2-2\zeta_1+\zeta_0=0$ under a common affine response. Unequal nonzero increments require
+\[
+ (\zeta_2-\zeta_1)(E_1-E_0)=(\zeta_1-\zeta_0)(E_2-E_1).
+\]
+Here $E_i$ denotes distant energy in state $i$. Replacing the chamber contents at fixed total energy need not change the exterior mass.
+
+\claim{Three separate checks.}{First test the radial shape. Then test the transfer dependence. Finally reserve the absolute change for the independently calibrated field prediction. Appendix~F adds two different clock transitions and an explicit sensitivity estimate.}
 \clearpage
 \def\bookmarkDepth{2}
 \hd{19.4}{Which part survives a change of gravity?}
@@ -7436,7 +7970,7 @@ These are arithmetic predicates which separate logical implications. A physical 
 \clearpage
 \def\bookmarkDepth{1}
 \hd{21}{What has been unified?}
-A common record has to preserve the predictions for which it is used. A common energy record can miss the register of a tick. A shared time coordinate can accommodate different generators. A finite list of pairwise fits can miss a joint contradiction. These distinctions determine what counts as evidence for one physical law.
+The same energy ledger can describe sources that respond differently to a third load. With a calibrated marginal cost, independence of that load is exactly what makes the squared clock rate affine in distant energy. Sections~16.10.3--10 separate this rule from the operational axioms.
 
 \sub{From the source to the interference pattern}
 For a static spherical source, density, pressure and boundary mass determine relative clock rates under the field equations. The proper-time difference then enters the same interference pattern as magnetic flux and the level splitting. For the specified fluid, $\mathcal K/\mathcal J=6$ on an interval selects radiation pressure and predicts $P_4/P_9=2$. A survey of rates can still leave spatial curvature undetermined. The torus describes distinguishable phase readings. Its metric depends on the response and preparation. The character tests determine which cycle readings a calibration forces.
@@ -7453,12 +7987,12 @@ A connected family with calibrated derivatives and link ratios leaves one dilati
  \underbrace{\frac{c^4 C_R}{192\pi U W_y}}
                        _{\text{curvature, state and work}} .}
 \]
-The two sides share a matter model and preparation. Their value as a test comes from reserving independent measurements of curvature and work. An integer action weight alone leaves infinitely many strengths possible. With absolute field energy and an independently determined action interval, the wavelength itself becomes an output.
+The two sides share a matter model. The flux and spin histories, the first exterior scan and a measured transfer jointly predict the second scan (Section~17.36.2). The prediction survives a change of reference frequency. A matched pair of calibration errors can still bias both estimates.
 
 \sub{How far does the identification extend?}
 For the two flat Einstein histories of Section~19.4.2, curvature crosses zero with the same nonzero derivative at distinct squared expansion rates. Preserving each stress history forces a metric $f(R)$ law to be linear locally, up to normalization. A single history leaves nonlinear alternatives. Extra fields can remain hidden on the same backgrounds. The three axioms alone select neither a gravitational law nor its numerical coupling.
 
-\claim{Open question.}{Can one physical sector exhibit the counted phase, the absolute field energy and the independently measured work that predict its curvature? Can that same model identify the charge measured by a loop with the charge inferred from work?}
+\claim{Open question.}{Can one preparation supply the field energy, phase and independent work that predict its curvature? Can it also predict a second clock scan after a measured transfer?}
 \clearpage
 
 \def\bookmarkDepth{2}
@@ -7500,13 +8034,13 @@ Prepare equal masses and radii with independently characterized internal profile
 The forward model links all six transmissions and predicts a preferred direction for each pair. The published dimensions leave the absolute fractions free. At fixed wavelengths determine the pump and probe feeds independently, then reserve the six fractions at a new power. Compare all paths using Section~18.13.9. The \hyperlink{part21.3.3.1}{independent review protocol} then tests the two reverse-power bounds without fitting their coefficients.
 
 \route{19.3.1}{Test a source law before extracting a constant}
-Determine the count convention, the action interval and the absolute field energy. Predict the signed Ricci response before measuring it. Compare a work determination with its own calibration and propagate the covariance of shared inputs. Repeating the test with another source profile would probe the gravitational identification itself.
+Reserve the Ricci response and measure work independently. Then reserve a second exterior clock scan after a measured transfer (Section~21.3.7). Propagate the covariance of shared inputs.
 
 \claim{The remaining unification problem.}{We can express the physical preparations and their logical tests in one language of records and transformations. A common origin for the physical interactions would require a principle that selects their allowed links, their action and the measured couplings. The analysis identifies which additional measurements currently perform those tasks.}
 \clearpage
 \def\bookmarkDepth{2}
 \hd{21.3}{Principal results for independent review}
-Which numbers in this paper could have come out differently? Start with three tests of what an observer keeps in a record. The following pages connect them to the proposed experiments. Each entry identifies the extra assumption a reviewer can change and the consequence to check.
+Which numbers could have come out differently? The fourteen entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
 
 \sub{1\quad When can we combine separate tests?}
 \route{6.4}{A shared record and the questions it can settle}
@@ -7527,7 +8061,7 @@ An operation that changes at least one allocation and stabilizes upon repetition
 \route{17.9.1}{A velocity term invisible to the energy}
 For the stated smooth family the energy function over all velocities including rest fixes the velocity Hessian, leaving a term $\beta_x(v)$ linear in velocity. A nonzero exterior derivative can change the motion. Compare paths with equal measured energy and different orientations.
 
-\claim{Review guide.}{Section~21.3.1 follows gravity and the proposed measurements of $G$. Section~21.3.2 follows phase and quantum order. Sections~21.3.3--6 cover optics, heat and resolution. Section~1.4 also traces the dimension, detector response and wave parameters to their assumptions.}
+\claim{Review guide.}{Section~21.3.1 follows gravity and the proposed measurements of $G$. Section~21.3.2 follows phase and quantum order. Sections~21.3.3--6 cover optics, heat and resolution. Sections~21.3.7--8 join the field forecast to the source response. Section~1.4 traces the assumptions behind individual parameters.}
 \clearpage
 \def\bookmarkDepth{3}
 \hd{21.3.1}{Gravity, clocks and the scale of the source}
@@ -7670,6 +8204,59 @@ A universal cutoff would require a uniform lower bound on the second factor acro
 \route{18.9.7}{How false clicks change the decision}
 \claim{Review priorities.}{Compare a bound on energy present in the region with one on total exposure. Track where the probe energy goes between trials. Measure the false-click rate on the reference alone. Vary the optical path while keeping the localization region fixed where possible. Such tests could check parts of the measurement model at accessible energies. A universal limit on spatial resolution and a minimum separation of physical states both remain open.}
 \clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.7}{Can a field record predict a clock reading?}
+\sub{13\quad Compare two independently calibrated sources}
+\route{17.36}{Four spatial fluxes and a third strip held in reserve}
+\route{17.36.1}{Spin histories, balanced probabilities and energy transfer}
+\route{17.36.2}{The predicted second reading}
+The expanding model relates a measured spatial mode to a dimensionless gravitational response. The static model relates a change of the exterior clock ratio to a transfer of energy. If the same coupling governs both, their independently determined strengths must agree. Neither the absolute frequency of the reference nor a tabulated value of $G$ is needed for this comparison.
+
+\sub{Before revealing the second scan}
+\textbf{Field preparation.} Isolate one helical sector. Measure two oriented flux pairs, record the first pair and the spin components on the same instrument, and reserve the third pair. Check the rotation and exclude nearly vanishing signals. Calibrate the loop areas, gains and relative orientations.
+
+\textbf{Clock preparation.} Fix the two areal radii. Measure the first rate ratio, and determine the signed energy added to the source from a separate account of incoming and outgoing energy at infinity. Freeze the calibration and predict $Z_{\rm pred}$ and its uncertainty. A redistribution with zero net transfer supplies no such calibration.
+
+\textbf{Comparison.} Release the second scan. Invert it for $\zeta_2$ and report
+\[
+ \boxed{\mathcal E=\frac{\eta_A(\zeta_2-\zeta_1)}
+ {d_\infty\mathcal K_\Phi}-1 .}
+\]
+The joint prediction is $\mathcal E=0$. Repeat with a different transfer. Report uncertainties and correlations, including the shared first scan if it is reused. A significant discrepancy challenges at least one of the source laws, the shared coupling or the instrument assumptions.
+
+\route{19.3.2}{How two wrong gains can produce agreement}
+\route{19.3.3}{A shorter scan with an extra internal phase control}
+\claim{Status of the evidence.}{Published clock measurements test local redshift. The torsion balance tests a separate Newtonian calibration. Neither supplies the complete joint record. The formal result is an equivalence for specified models. For the illustrative transfer in \hyperlink{partF.2.1}{Appendix~F.2}, the predicted rate signal lies more than sixteen orders below the cited statistical uncertainty.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.8}{When does a third load matter?}
+\sub{14\quad Reserve a change of background}
+\route{16.10.3}{Composition and a counterexample to independence}
+\route{16.10.5}{Which input makes the squared clock rate affine?}
+\route{16.10.8}{Necessity of the additional assumptions}
+\route{19.3.4}{A preparation test of the field and clock comparison}
+
+The operational conditions preserve a total and distinguish recorded changes. They permit both a fixed response and a response modified by the stored energy. A third loading can distinguish these cases before a value of $G$ is inferred. Record the injected local load, the distant work and the rate of the source clock on separate channels. Keep the radius, medium and boundary controls fixed.
+
+\sub{Two predictions after the same first reading}
+Suppose the clock measures the marginal work and the first readings are $N(0)=1$, $N(h)=3/4$. The input $h>0$ is local. For a fixed linear response these readings fix the slope. For the exponential site in its own normalized units they set $h=\tfrac43\log(4/3)$. This comparison allows the two models to match the first increment. Reserve the next equal increment without readjusting either scale.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.36}
+\begin{tabular}{@{}lcc@{}}
+\textbf{Quantity held out} & \textbf{Fixed linear field} & \textbf{Exponential site}\\\hline
+$N(2h)$ & $1/2$ & $>9/16$\\
+$N(2h)-2N(h)+N(0)$ & $0$ & $>1/16$\\
+$U(3h)-3U(2h)+3U(h)-U(0)$ & $0$ & $>0$\\
+\end{tabular}
+\end{center}
+The last comparison needs an additional preparation at $3h$. Both rates must stay positive over the tested window. These values are synthetic. Solving the implicit equation numerically gives $N(2h)\simeq0.621010$ for the exponential site. For the exponential site, $N(2h)<N(h)$ and $\log N(2h)=-2hN(2h)>2\log N(h)$, proving the strict lower bound. The energy sign follows from Section~16.10.7.
+
+\sub{What would a discrepancy mean?}
+If the energy contrast is nonzero beyond error, the fixed pair coefficient fails for the tested preparations. If it vanishes while the clock prediction fails, check the marginal calibration and the shared reference. A zero at one step cannot certify all steps. An apparent coefficient that varies with the background need not be a change of a fundamental constant.
+
+\claim{Further comparisons.}{Appendices~B.1.1--B.1.3 ask how much a mixed reading, a ratio or a symmetry can certify in recent mathematical work. Appendix~F tests independent clock transitions and a coherent interaction phase. Each supplement states what additional evidence would decide the underlying claim.}
+\clearpage
 \fancyhead[L]{\sffamily\small\color{ink}TECHNICAL APPENDICES}
 \pdfbookmark[0]{Technical appendices}{appendices}
 \def\bookmarkDepth{1}
@@ -7810,6 +8397,85 @@ The character reconstruction in Section~15.2 is motivated by the ratio functions
 
 The geometric constructions of \hyperlink{ref18}{[18]} and \hyperlink{ref19}{[19]} transport mathematical structure in their respective settings. A quotient preserving specified readings need not preserve all morphisms or determine a physical distance.
 
+\clearpage
+\def\bookmarkDepth{2}
+\hd{B.1.1}{What survives a comparison of regulators?}
+A mixed difference measures the interaction of two increments. Its independence of the starting state gives a test for a quadratic energy. In arithmetic one can ask a converse question. Given a quadratic height, which comparisons retain its absolute scale? We use the conventions of the OpenAI preprints on Birch and Swinnerton-Dyer (BSD), at the \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md}{December 2026 snapshot \texttt{0364b3e06d}}.
+
+\sub{From the same four readings to a determinant}
+Let $P,Q$ be an integral basis modulo torsion for a rank-two elliptic curve over $\mathbb Q$. Write $H(x,y)$ for the canonical height of $xP+yQ$ for the divisor $2[0]$. The arithmetic input is a symmetric bilinear pairing with this height on the diagonal. Thus $H(x,y)=a x^2+2bxy+c y^2$ for integer coordinates. The mixed reading is
+\[
+ D=H(x+1,y+1)-H(x+1,y)-H(x,y+1)+H(x,y)=2b .
+\]
+The two individual heights recover $a,c$. The mixed reading supplies the missing term in the real regulator,
+\[
+ \boxed{\quad \operatorname{Reg}=H(1,0)H(0,1)-D^2/4 .\quad}
+\]
+For example, the positive forms $x^2+y^2$ and $x^2+xy+y^2$ agree on both unit vectors and have determinants $1$ and $3/4$. These are algebraic test forms. We make no claim that either is a canonical height matrix of a specified curve.
+
+\sub{Two changes with different effects}
+In rank $r$, let $G$ denote the Gram matrix of the pairing. For a change of columns $M$ and a positive scale $t$,
+\[
+ \det(M^{\mathsf T}GM)=(\det M)^2\det G,\qquad
+ \det(tG)=t^r\det G .
+\]
+An integral basis change has determinant $\pm1$. Using independent points spanning a sublattice of index $d$ instead multiplies the determinant by $d^2$. Multiplying all heights by $t$ preserves their quadratic composition and changes the normalization in every positive rank. In rank zero the empty determinant stays one.
+
+\sub{A numerical check at conductor 389}
+The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf}{strong BSD preprint} (Proposition~22.1, pp.~167--168) uses $P=(0,0)$ and $Q=(1,0)$ on $y^2+y=x^3+x^2-2x$. Its three height intervals for $a=H(P)$, $c=H(Q)$ and $d=H(P-Q)$ are $(0.324,0.36)$, $(0.468,0.52)$ and $(0.677,0.74)$. Taking these as inputs gives
+\[
+  0.14832575 < ac-\tfrac14(a+c-d)^2 < 0.1823 .
+\]
+Each height is smaller than the sum of the other two throughout the box. The determinant therefore increases in each coordinate. The proof in Lean evaluates the two opposite corners of this box using exact rational endpoints (\texttt{MathComparison.enclosure}).
+
+\claim{Scope of the calculation.}{\texttt{MathComparison.polarization}, \texttt{coordinate} and \texttt{scale} check the real algebra. The height convention and an integral basis must come from arithmetic. The same mixed difference can recover a coupling or a Gram entry because each calculation specifies its own quadratic form. The arithmetic example supplies no gravitational calibration.}
+
+\clearpage
+\def\bookmarkDepth{2}
+\hd{B.1.2}{What fixes the leading coefficient?}
+The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{19 December rank preprint} (Theorem~1.1, p.~1) identifies the order $r$ at $s=1$. The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf}{25 December strong BSD preprint} (Theorem~1.1, p.~1) also claims $L^*(E)=\mathcal B(E)$. Here $L^*=L^{(r)}(E,1)/r!$ and $\mathcal B$ is the product of the real period, regulator, Tate--Shafarevich order and Tamagawa numbers divided by the squared rational torsion order.
+
+\sub{A comparison with two independent calibrations}
+Take the conductor-389 curve $E$ and its twists $F_0,F_1$ by $-2,-1$, of respective ranks $2,0,1$. For the products $E\times F_0$ and $F_1^2$ the orders cancel. The second equality below requires the separate comparison of the geometrically isomorphic products,
+\[
+ \lim_{s\to1}\frac{L(E,s)L(F_0,s)}{L(F_1,s)^2}
+ =\frac{L^*(E)L^*(F_0)}{L^*(F_1)^2}
+ =\frac{\mathcal B(E)\mathcal B(F_0)}{\mathcal B(F_1)^2}.
+\]
+See the strong BSD preprint, Theorem~1.8 (p.~7), Lemma~20.1 (p.~160), Corollary~20.2 (p.~161) and Section~20.3 (p.~163). The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/paper.pdf}{relative volume theorem} (III, Theorem~1.1, p.~3) initially gives a limit in planar density. Identifying the central analytic value requires further arguments on harmonic extension and sign.
+
+\sub{An exact test of what the ratios determine}
+Write $d=L^*/\mathcal B$ and $d_0,d_1$ for the corresponding ratios of the two calibrators. For a rank $r\ge1$ target with compatible twists, the product comparison gives
+\[
+  d\,d_0^{r-1}=d_1^r,\qquad
+  \boxed{d=d_0(d_1/d_0)^r}.
+\]
+Every comparison of products with equal dimension and equal rank is unchanged by multiplying each elliptic coefficient by $A t^r$ for fixed $A,t>0$. Taking $A=1,t=2$ passes all such ratio tests and the rank-zero calibration while missing rank two by a factor of four. The two separate calibrations $d_0=d_1=1$ remove this ambiguity. In log units, errors bounded by $\eta_0,\eta_1$ in the anchors and $\varepsilon$ in the comparison give $|\log d|\le\varepsilon+(r-1)\eta_0+r\eta_1$ for positive ratios.
+
+\claim{A conditional audit.}{\texttt{MathComparison} verifies the cancellation, calibration, counterexample and error bound. The counterexample concerns ratio data alone. The preprint supplies additional anchors. Its \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/NumberTheory/EllipticCurve/BSD/MinimalEquation.lean\#L72}{external Lean proof} and the arithmetic comparison have not been independently rechecked here.}
+\clearpage
+\def\bookmarkDepth{2}
+\hd{B.1.3}{Does reflection locate all the zeros?}
+The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf}{19 December manuscript on elliptic curves and symmetric powers} states, in Theorems~1.1 and~1.3, that the zeros of the completed functions for an elliptic curve over $\mathbb Q$ and its positive symmetric powers lie on their critical lines. In the arithmetic normalization the centre for the $m$th power is $c=(m+1)/2$. The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/386.md}{formalization guide for family 386} includes the elliptic case and explicitly excludes the higher symmetric powers from that verification. The separate Dedekind zeta statement in the manuscript, including the case of $\mathbb Q$, lies outside this comparison.
+
+\sub{Which part can a finite record certify?}
+Set $z=s-c$ and suppose a completed function written in this variable obeys $f(-z)=\epsilon f(z)$ with $\epsilon=\pm1$. A zero away from the centre line would have a reflected partner. Reflection alone contains no contradiction. The issue resembles Section~16.10.4, where an entire class of perturbations was invisible to all two-block tests at one total.
+
+Here the record consists of finitely many exact complex values at a set $S$, together with the reflection law. Choose $w$ with $\Re w\ne0$, $w^2\ne t^2$ for all $t\in S$, and put
+\[
+ P_S(z)=\prod_{t\in S}(z^2-t^2),\qquad
+ g(z)=f(z)\left(1-\frac{P_S(z)}{P_S(w)}\right).
+\]
+Since $P_S$ is even and vanishes on the sample,
+\[
+ \boxed{g|_S=f|_S,\qquad g(-z)=\epsilon g(z),\qquad g(w)=g(-w)=0.}
+\]
+Taking $f=1$ gives two entire functions with identical readings and parity but opposite answers to the question whether every zero lies on $\Re z=0$. One may choose $w$ outside the zero set of any given nonzero entire $f$ to insert a new pair. The algebra of the construction and the constant example are checked in \texttt{ReflectionCheck}.
+
+\sub{What the comparison leaves to arithmetic}
+The polynomial multiplier need not preserve an Euler product, prescribed coefficients or the arithmetic growth conditions. The modified function has no claim to be a completed elliptic $L$-function. The original paper uses arithmetic intersection and height estimates to control weighted trace sums, additional information absent from our record.
+
+\claim{Decision.}{The finite record fails the identification test of Section~6.4 in the larger class of entire functions. The result gives neither a refutation nor an independent proof of the claimed zero location in the arithmetic class. Independent validation would have to address the arithmetic estimates or a complete formal proof for the precise target.}
 \clearpage
 \def\bookmarkDepth{1}
 \hd{B.2}{Langlands parameters and shtukas}
@@ -7985,7 +8651,7 @@ Counting avoids the field solve. The set implementation was faster on these inpu
 \sub{How to check the mathematical claims}
 The source guide maps each calculation to its Lean modules. Compile groups separately where names recur, including \texttt{Radiation} and \texttt{Radial}. The fourteen inventories through version 0.12 list 3,335 declarations in 303 files, including auxiliary lemmas. Seven reconstruction groups account for 1,106 entries.
 
-The \texttt{geometry} folder covers composed readings, the choice of metric, cycle characters, surface groups and the order experiment. The reported dependencies lie within \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The \texttt{extension} and \texttt{compatibility} folders extend the results and test calibration. The guides also cover \texttt{normalization} and \texttt{gravity}. The exchange and measurement series ends with \texttt{planck} on page~\pageref*{endplanck}.
+The \texttt{geometry}, \texttt{extension} and \texttt{compatibility} groups cover composed readings, geometry and calibration. The guides also cover \texttt{normalization} and \texttt{gravity}. See the \hyperlink{jointproofs.1}{joint test guide} for the 147 statements in \texttt{joint}. The \hyperlink{responseproofs.1}{response guide} covers 295 statements on loading, clocks and the comparisons in Appendices~B and F.
 \par The separate file \texttt{identities/Arithmetic.lean} proves 257 auxiliary integer equalities and gives one counterexample. Subtracting $x$ from both terms of a sum changes the total by $-2x$. At $a=b=0$ and $x=1$, $(a-x)+(b-x)=-2\ne a+b$. This check tests the sign convention.
 
 \sub{Limits of verification}
@@ -7994,6 +8660,100 @@ Section~16.27 checks a solution against supplied component equations. Section~17
 The \texttt{measures} folder contains 40 statements on curvature, clocks, fluid balance and the state trajectory. SymPy calculates the curvature contractions independently of Lean. The reduced equations, contraction formulas and visibility law are inputs to the relevant Lean proofs. The radial limit, continuation of the fluid and experimental applicability are separate questions. The source guide distinguishes historical calculations from the independent checks that readers can run without OKHAM.
 \sub{Author and research tools}
 Alejandro Teixeira Muñoz formulated the three axioms and seven principles and retains responsibility for the manuscript. OKHAM compared finite records, selected distinguishing readings, computed rational nullspaces and checked algebraic subproblems. OpenAI Codex assisted with analysis, literature review, formalization, numerical checks and preparation. Lean checked the specified mathematical proofs. This preprint has not been peer reviewed.
+\clearpage
+\def\bookmarkDepth{1}
+\hd{F.1}{Two tests of universality}
+Suppose two different transitions agree on a redshift. They could still agree on the wrong response to an energy transfer. To separate these possibilities, use both transitions to measure the same two stationary exteriors. Reserve a third prediction from the field and spin experiment. This proposal adds a second clock channel to the comparison in Section~17.36.
+
+\sub{What three existing experiments constrain}
+\textbf{Clock dependence.} \href{https://doi.org/10.1103/PhysRevLett.126.011102}{Lange et al.\ (2021)} fitted changes of clock frequency ratios $R$ to the annual variation of the solar potential $\Phi$. Their Table II gives
+\[
+ \frac{c^2}{R}\frac{dR}{d\Phi}=
+ \begin{cases}
+  (-9.7\pm7.7)\,10^{-8} & {}^{171}\mathrm{Yb}^+\ \text{E3 against E2},\\
+  (-4\pm44)\,10^{-8} & {}^{171}\mathrm{Yb}^+\ \text{E3 against Cs}.
+ \end{cases}
+\]
+The first comparison changes the transition within one species. The second also changes the species. A common multiplicative change in both frequencies cancels from each ratio. These measurements constrain differential sensitivity to a varying potential. They leave the size of a common response open.
+
+\textbf{Universality of free fall.} The \href{https://doi.org/10.1103/PhysRevLett.129.121102}{MICROSCOPE collaboration (2022)} compared titanium and platinum alloy test masses in orbit. Its E\"otv\"os parameter was
+\[
+ \eta(\mathrm{Ti},\mathrm{Pt})=
+ (-1.5\pm2.3_{\rm stat}\pm1.5_{\rm syst})\,10^{-15}.
+\]
+This constrains a differential acceleration in the Earth's field. Converting it to a bound on either clock coefficient would require a theory coupling the test materials to the internal transitions.
+
+\textbf{Instrument agreement.} \href{https://doi.org/10.1038/s41586-026-11072-8}{Arnold et al.\ (2026)} compared two $^{176}\mathrm{Lu}^+$ references and found a relative frequency difference of $(-0.1\pm5.7_{\rm stat}\pm1.0_{\rm sys})\,10^{-19}$. The comparison provides a scale for laboratory precision. A separated pair of clocks would also require a frequency transfer link.
+
+\sub{From four measured ratios to two changes of compactness}
+Use fixed areal radii $r_A$ and $r_B=2r_A$. At each radius operate both transitions $X,Y$. For each transition $j$ and source state $i=1,2$, let $s_{ji}$ be the square of the inner to outer rate ratio after correcting instrument and link shifts. In a static Schwarzschild exterior, with identical local transition standards at the two radii and $\zeta_i=\mu_i/r_A\in[0,1/2)$,
+\[
+ s_{ji}=S(\zeta_i)=\frac{1-2\zeta_i}{1-\zeta_i},
+ \qquad Z(s)=\frac{1-s}{2-s},
+ \qquad Z(S(\zeta_i))=\zeta_i .
+\]
+The radius ratio of two simplifies the inverse. The argument does not require resolving visibility zeros. The two frequency comparisons use the same exterior hypothesis as the fringe experiment. Compare the transitions at each state as well. A constant offset in reconstructed compactness would disappear on differencing.
+
+\clearpage
+\def\bookmarkDepth{1}
+\hd{F.2}{A prediction shared by two clock transitions}
+Freeze the estimate $C=G_\Phi/(c^4r_A)$ before examining the second state. Independently determine the signed energy transfer $\Delta E_\infty$, accounting for losses and binding energy. Under the additional source law $\mu_2-\mu_1=r_A C\Delta E_\infty$ the prediction is
+\[
+ \boxed{\quad D_X=D_Y=P,\qquad
+ D_j=Z(s_{j2})-Z(s_{j1}),\qquad
+ P=C\Delta E_\infty=\frac{d_\infty}{\eta_A}\mathcal K_\Phi.\quad}
+\]
+The dimensionless form uses Section~17.36.2 and needs no tabulated $G$. A disagreement between $D_X$ and $D_Y$ would first call for checks of clock shifts, location and transfer links. Their agreement with each other but disagreement with $P$ would also require checking the energy account, exterior model and field calibration. Neither outcome alone identifies a unique cause.
+
+\sub{A rejection rule with bounded errors}
+For $s,t\le1$,
+\[
+ |Z(t)-Z(s)|=\frac{|t-s|}{(2-s)(2-t)}\le |t-s|.
+\]
+Thus absolute error bounds $e_{j1},e_{j2}$ on the squared ratios give a bound $u_j=e_{j1}+e_{j2}$ on each inferred change when the readings are in range. For an interval extending outside the physical range, first intersect it with $0<s\le1$. An empty intersection rejects the proposed model and error budget.
+
+Let $x,y,p$ be estimates of $D_X,D_Y,P$ with simultaneous absolute bounds $u,v,w$, respectively. If $c_0,e_0$ estimate $C,\Delta E_\infty$ within $\delta_C,\delta_E$, use $p=c_0e_0$ and $w=|c_0|\delta_E+|e_0|\delta_C+\delta_C\delta_E$. The three scalar intervals contain a common value exactly when
+\[
+ |x-y|\le u+v,\qquad |x-p|\le u+w,\qquad |y-p|\le v+w.
+\]
+Indeed the largest lower endpoint must lie below or at every upper endpoint. This criterion tests the intervals alone. Shared nuisance parameters can impose further restrictions. Quoted statistical uncertainties require a simultaneous coverage calculation before use as bounds.
+
+\claim{Why the first inequality matters.}{In arbitrary common units take synthetic readings $(x,y,p)=(1,5,3)$ and bounds $(u,v,w)=(1,1,2)$. Each clock interval overlaps the prediction. The clock intervals are disjoint, so no single transfer fits all three.}
+
+\sub{How small is the signal?}
+For scale only, insert the \href{https://doi.org/10.1063/5.0279860}{2022 CODATA central values, Table XXXIII}, with $r_A=1$ m and $\Delta E_\infty=10^9$ J. Then $P\simeq8.263\times10^{-36}$. The exact identity
+\[
+ S(\zeta_2)-S(\zeta_1)=
+ \frac{-(\zeta_2-\zeta_1)}{(1-\zeta_1)(1-\zeta_2)}
+\]
+bounds the change of the unsquared ratio by $5\times10^{-36}$ for both $\zeta_i<10^{-3}$. Even the statistical uncertainty in the lutetium comparison exceeds this illustrative signal by more than sixteen orders of magnitude. The experiment remains a proposal. \texttt{PhysicalTrials} checks the inversion, error bounds and numerical scale under the supplied assumptions.
+\clearpage
+\def\bookmarkDepth{1}
+\hd{F.3}{Can an interaction phase identify its mediator?}
+In the proposals of \href{https://arxiv.org/abs/1707.06050}{Bose et al.} and \href{https://arxiv.org/abs/1707.06036}{Marletto and Vedral}, two initially separate quantum systems acquire branch-dependent phases. The inference from entanglement to the nature of gravity depends on the allowed channels. We can test a narrower prediction using exactly the mixed energy difference of Section~16.10.3.
+
+\sub{From four calibrated energies to a pure state}
+Start with an equal-weight product state with independently calibrated local phases. Assume two binary paths, a diagonal phase response and a pure final state. Let $s$ be the signed conversion from energy to phase, fixed across the four branches. A time-independent energy acting for a common duration $T$ would give $s=-T/\hbar$. Denote the four energies by $U_{ij}$. Up to a global phase, the normalized coefficient matrix is
+\[
+ A=\frac12\begin{pmatrix}
+ e^{isU_{00}} & e^{isU_{01}}\\
+ e^{isU_{10}} & e^{isU_{11}}
+ \end{pmatrix}.
+\]
+It represents a product state exactly when $\det A=0$. Row and column phases multiply the determinant by a unit factor. Therefore, writing $D=U_{11}-U_{10}-U_{01}+U_{00}$,
+\[
+ \boxed{\quad 4|\det A|=|e^{isD}-1|,\qquad
+          A\text{ is a product state}\ \Longleftrightarrow\ e^{isD}=1 .\quad}
+\]
+The product criterion, cancellation of local phases and the $2\pi$ ambiguity are checked in \texttt{BranchTest}. They apply to the stated pure preparation. For mixed states one needs an independently justified entanglement witness.
+
+\sub{A third source as a control}
+If the four energies are realized by the calibrated loads $q,q+b,q+a,q+a+b$, then $D=C_q(a,b)$. Hold $s$ fixed and take $q\ge0$, $a,b,z>0$, $q+a+b+z\le H$. The fixed linear model predicts an unchanged mixed phase after adding $z$. The exponential site predicts a less negative $D$ after every positive addition. Two distinct costs can yield identical phases. Resolving the difference requires an unwrapped range or additional settings. The mapping from actual path geometries to this scalar loading law is a separate hypothesis.
+
+\sub{What a successful test would establish}
+A nontrivial mixed phase would exclude products of local phase operations on the specified pure input. Residual electromagnetic coupling could also produce it. A gravitational interpretation requires bounding competing interactions, leakage and decoherence, and specifying locality and matter dynamics.
+
+\claim{Scope of the inference.}{The debate over \href{https://doi.org/10.1038/s41586-025-09595-7}{classical descriptions} and the \href{https://arxiv.org/abs/2510.19969}{role of locality} concerns the permitted models of mediation. The magnitude $4|\det A|=2|\sin(sD/2)|$ loses the sign and winding number. It cannot identify a unique mediator.}
 \clearpage
 \fancyhead[L]{\sffamily\small\color{ink}REFERENCES}
 \pdfbookmark[0]{References}{refs}{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont References\par}\vspace{3pt}
@@ -8150,6 +8910,29 @@ Reference [83] supplies the metric field equations with $c=1$. We use energy den
 \route{18.14}{Which observations enter more than one test?}
 Use the original recoil and relative mass inputs in \hyperlink{ref77}{[77]}, entries D3--D6, and the reported mass correlation. The older rubidium result in \hyperlink{ref46}{[46]} is retained only for reproducing the scale estimate in Section~18.5.2. Reference \hyperlink{ref43}{[43]} supplies one Tokyo measurement used in both the field and the precision comparisons.
 \clearpage
+\pdfbookmark[1]{Sources for the comparison supplements}{comparisonrefs}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Sources for the comparison supplements\par}
+The mathematical comparisons fix a repository revision so that later corrections and changes of verification scope can be distinguished from the material examined here. The physical references identify experiments, proposals and interpretive arguments separately.
+
+\sub{Mathematical statements and proof scope}
+\hypertarget{ref101}{[101]} OpenAI. \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md}{Mathematical manuscripts and proof artifacts}. Entries of 19 and 25 December 2026 at revision \texttt{0364b3e06d}. The repository describes these materials as research outputs at different stages of verification.
+
+\hypertarget{ref102}{[102]} OpenAI. \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/386.md}{Family 386, rank and zero locations}. Theorems~1.1 and~1.3 of the symmetric powers manuscript are distinguished in Appendix~B.1.3. The guide specifies the elliptic case included in the external Lean development.
+
+\hypertarget{ref103}{[103]} OpenAI. \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md}{Family 387, leading coefficients and twists}. The guide reports a formal result for the untwisted leading coefficient. Its Artin-twisted comparison specifies the order of vanishing. The two targets have different information content. Appendices~B.1.1 and B.1.2 link the individual manuscripts and give theorem and page numbers.
+
+\sub{Measurements and metrological inputs}
+\hypertarget{ref104}{[104]} R. Lange et al. \href{https://doi.org/10.1103/PhysRevLett.126.011102}{Improved Limits for Violations of Local Position Invariance from Atomic Clock Comparisons}. Phys. Rev. Lett. 126, 011102 (2021), Table II.
+
+\hypertarget{ref105}{[105]} P. Touboul et al. \href{https://doi.org/10.1103/PhysRevLett.129.121102}{MICROSCOPE Mission. Final Results of the Test of the Equivalence Principle}. Phys. Rev. Lett. 129, 121102 (2022).
+
+\hypertarget{ref106}{[106]} K. J. Arnold et al. \href{https://doi.org/10.1038/s41586-026-11072-8}{Lu$^+$ optical frequency references with accuracy verified at the 19th digit}. Nature (2026). For the illustrative signal see also \href{https://doi.org/10.1063/5.0279860}{CODATA recommended values of the fundamental physical constants, 2022}, Table XXXIII.
+
+\sub{Interaction phases and gravitational mediation}
+\hypertarget{ref107}{[107]} S. Bose et al. \href{https://arxiv.org/abs/1707.06050}{A spin entanglement witness for quantum gravity} (2017). C. Marletto and V. Vedral. \href{https://arxiv.org/abs/1707.06036}{Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity} (2017).
+
+\hypertarget{ref108}{[108]} J. Aziz and R. Howl. \href{https://doi.org/10.1038/s41586-025-09595-7}{Classical theories of gravity produce entanglement} (2025). For a discussion of assumptions see C. Marletto and V. Vedral, \href{https://arxiv.org/abs/2510.19969}{Classical Gravity Cannot Mediate Entanglement by Local Means} (2025).
+\clearpage
 \fancyhead[L]{\sffamily\small\color{ink}FORMAL SUPPLEMENT}
 \pdfbookmark[0]{Formal proof guides}{guides}
 \pdfbookmark[1]{Finding a proof in the source archive}{proofindex}
@@ -8292,6 +9075,27 @@ See \texttt{PhysicalSlope.friedmann\_iff}, \texttt{PhaseCalibration.combined}, \
 
 \claim{Attribution.}{OKHAM assisted with the integer calculations. The normalization results also require separate real, complex and differential arguments in Lean. In particular, counting periods in a phase measurement does not establish a physical law for transferred energy.}
 
+\clearpage
+\pdfbookmark[1]{The joint gravitational test in Lean}{jointproofs}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont
+The joint gravitational test in Lean\par}
+The \texttt{joint} directory contains sixteen mathematical modules. The verifier builds these with 48 prerequisites and audits the dependencies of 147 statements, including auxiliary results. The dependency check allows \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The two public source packages use the same proof files.
+
+\sub{From the recorded channels to a prediction}
+\route{17.36}{Inverting a spatial mode}
+\texttt{FluxPairs.helical} proves the adjacent-strip identity. \texttt{JointTests.holdout} predicts the next pair. \texttt{FluxClosure.from\_flux\_and\_spin} uses the assumed energy correspondence and the reduced flow to relate the field reading to the Friedmann normalization. \texttt{FieldBridge.Run.unified} adds the action count and the physical readings of work and curvature. \texttt{FieldBridge.external\_slopes} tests the two supplied slopes without assuming they come from the flow.
+
+\route{17.36.1}{Reconstructing a rate from the two output settings}
+\texttt{FringeBridge.quadrature} recovers the modulus from probabilities. The balanced amplitudes, prescribed actions and probability rule are inputs. \texttt{StaticField.profile} checks the vacuum specialization with supplied spherical Ricci formulas. \texttt{JointProtocol.Scans.geometry} matches the finite clock inversion to local derivatives of the same profiles.
+
+\sub{The joint theorem and its limits}
+\route{17.36.3}{One coupling for two specified preparations}
+\texttt{QuantumScale.equivalent} proves the change to dimensionless data. \texttt{JointProtocol.Trial.identification} characterizes the existence of a unique positive coupling for the two physical constraints. \texttt{Periods.operational} expresses this criterion as a forecast in clock periods. \texttt{ShortScan.compare} proves the alternative under the additional phase bound and control.
+
+\route{19.3.2}{What calibration errors can hide}
+\texttt{GainTest.two\_runs} and \texttt{hidden\_bias} treat fixed multiplicative gains. The numerical scripts simulate a compatible scan, an incompatible scan and biased instruments. The measured torsion and clock inputs are checked separately.
+
+\claim{Scope.}{The existence of a full physical realization satisfying all hypotheses is a different question from the implication proved for every such realization. An exact identity neither specifies an experimental error budget nor proves a common microscopic origin of the interactions.}
 \clearpage
 \pdfbookmark[1]{Energy allocation and tests without a duration}{exchangeproofs}
 {\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Energy allocation and tests without a duration\par}
@@ -8451,4 +9255,27 @@ In \texttt{ResolutionAccount}, see \texttt{laws}, \texttt{matched}, \texttt{arbi
 See \texttt{PhaseResolution.arbitrary\_separation}, \texttt{resource\_cost}, \texttt{Exposure.cubic}, \texttt{ShotBudget.at\_half\_cap} and \texttt{FalseClicks.floor}. The last result is necessary for the specified decision rule. It assumes independent background events.
 
 \claim{Independent checks.}{OKHAM evaluated 89 rational systems for dimensional exponents, scaling and identifiability. The scripts solve these systems independently and reproduce the numerical examples. The physical laws, statistical decision and experimental resources enter as hypotheses.}
+\clearpage
+\pdfbookmark[1]{Work, clocks and comparison supplements}{responseproofs}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Work, clocks and comparison supplements\par}
+The \texttt{response} directory includes 27 Lean modules with 295 public theorems. They compile together against 81 prerequisite modules from the accompanying sources. The public checks require no private software. The \texttt{response/README.md} file gives the commands and the audit log records the dependencies of each proof.
+
+\sub{How to challenge the inference}
+\route{16.10.3}{What is gained by adding the costs of separate preparations?}
+\route{16.10.4}{What can a division into only two blocks miss?}
+\route{16.10.8}{Are the assumptions logically independent?}
+Start with \texttt{CompositeLedger.laws} and \texttt{third\_effect}. Then compare \texttt{GroupingInteraction.three\_iff}, \texttt{BinaryWindow.classification} and \texttt{PolarizationTest.equal\_steps\_iff}. The tests quantify over a whole window. \texttt{NecessityAudit.independent} separates the three groups of operational clauses. Its other examples vary the calibration and the pair condition independently of the observed square law.
+
+\sub{How the response reaches the field comparison}
+\route{16.10.6}{Why the linear network protects the interaction}
+\route{16.10.7}{How an equilibrium with a fixed boundary can change it}
+\route{19.3.5}{Testing the radial dependence before measuring work}
+See \texttt{NetworkInteraction.formula}, \texttt{FieldComposition.conservative\_iff}, \texttt{ExponentialSite.stationary\_value} and \texttt{ExponentialInteraction.third\_positive}. \texttt{PacketResponse.characterization} feeds \texttt{ClockSelection.field\_iff}. The latter imports the original joint experiment. \texttt{ThreeRadii} checks the alternative profile. \texttt{ResponseClosure} handles a calibrated network and finite residuals.
+
+\sub{Independent supplements}
+\route{B.1.1}{Regulator reconstruction and the arithmetic inputs}
+\route{B.1.3}{Finite records and the scope of a reflection argument}
+\route{F.1}{Which laboratory observations constrain a joint response?}
+\route{F.3}{What can a mixed phase tell us about the mediator?}
+\texttt{MathComparison} and \texttt{ReflectionCheck} check the stated algebra with specified arithmetic inputs. \texttt{PhysicalTrials} checks the inverse, tolerances and scale estimate. \texttt{BranchTest} concerns pure states. These modules make no claim to verify the external proof libraries or to certify an experimental preparation.
 \end{document}

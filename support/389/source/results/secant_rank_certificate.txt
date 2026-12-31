@@ -1,0 +1,6 @@
+37a1: root number -1, analytic rank upper bound 2.513658 (rounded).
+446d1: root number +1, analytic rank upper bound 3.553906 (rounded).
+11197a1: root number -1, analytic rank upper bound 4.776568 (rounded).
+conductor 11642: root number -1, analytic rank upper bound 4.737599 (rounded).
+conductor 12279: root number -1, analytic rank upper bound 4.749773 (rounded).
+conductor 13766: root number -1, analytic rank upper bound 4.735545 (rounded).

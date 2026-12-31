@@ -76,6 +76,11 @@ def run(folder):
     for name in ("crosscheck", "phasecheck"):
         check(f"normalization/{name}.py")
     print("Geometry, compatibility, scaling and phase controls passed.")
+    for name in ("observations", "checks", "metrology", "protocol_checks", "short_scan"):
+        check(f"joint/{name}.py")
+    print("Joint field and clock calculations passed. The combined records are synthetic.")
+    check("response/contrasts.py", reference="response/contrasts.txt")
+    print("Source response, clock and mathematical comparisons passed.")
     print(f"PASS {count} commands. Formal compilation and machine-dependent benchmarks are separate.")
 
 

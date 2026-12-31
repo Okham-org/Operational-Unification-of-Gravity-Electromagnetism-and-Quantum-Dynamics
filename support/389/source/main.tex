@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=25mm,headheight=15pt,headsep=13pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr,tikz}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\setmainfont{Liberation Serif}
+\setsansfont{Liberation Sans}
+\setmonofont[Scale=0.83]{DejaVu Sans Mono}
+\newfontfamily\shafont{DejaVu Sans}
+\providecommand{\Sha}{\mathord{\text{\upshape\shafont Ш}}}
+\definecolor{ink}{HTML}{183750}
+\definecolor{accent}{HTML}{006862}
+\definecolor{mute}{HTML}{476374}
+\definecolor{mist}{HTML}{DBECE9}
+\input{front}
+\hypersetup{linkcolor=accent,citecolor=accent,urlcolor=accent,
+  pdftitle={\PaperTitle},pdfauthor={Alejandro Teixeira Muñoz},
+  pdfsubject={OKHAM research programme. Preprint v0.3.}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{mute}OKHAM\quad / \quad NUMBER THEORY}
+\fancyhead[R]{\sffamily\footnotesize\color{mute}\RunningTitle}
+\fancyfoot[L]{\sffamily\footnotesize\color{mute}Alejandro Teixeira Muñoz\quad / \quad Preprint v0.3}
+\fancyfoot[R]{\sffamily\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\setlength{\parskip}{3pt plus 1pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\raggedbottom
+\AtBeginEnvironment{thebibliography}{\raggedright}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\color{ink}\sffamily\bfseries\large OKHAM}\hfill
+{\sffamily\small\color{mute}NUMBER THEORY\quad / \quad PREPRINT\enspace 0.3}\par
+\vspace{-5pt}\noindent{\color{accent}\rule{\linewidth}{1.1pt}}\par
+\vspace{8mm}
+{\sffamily\bfseries\color{ink}\fontsize{24}{28}\selectfont\raggedright\CoverTitle\par}
+\vspace{4mm}
+\noindent{\large\bfseries Alejandro Teixeira Muñoz}\qquad
+{\small\textcolor{accent}{ORCID 0009-0004-0151-035X}}\par
+\noindent{\small Independent Researcher, OKHAM research programme\hfill 28 December 2026}\par
+\vspace{7mm}
+\noindent{\sffamily\bfseries\color{accent}Abstract}\par
+\noindent\PaperAbstract\par
+\vfill
+\input{figure}
+\vfill
+\noindent{\small\textbf{Keywords.} \PaperKeys\par}
+\noindent{\color{mute}\rule{\linewidth}{0.35pt}}\par
+\noindent{\small\color{mute}Research preprint. No external peer review.\hfill
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}\quad / \quad
+\href{https://opensource.org/license/mit}{MIT for original code}}\par
+\clearpage
+\input{body}
+\end{document}

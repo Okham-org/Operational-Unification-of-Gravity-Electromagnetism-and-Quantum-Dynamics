@@ -1,0 +1,1 @@
+Cubic-field unit identities, dyadic exclusions and saturation bounds passed.

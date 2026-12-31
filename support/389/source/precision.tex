@@ -1,0 +1,52 @@
+\section{A precision bound for arithmetic tests}\label{sec:precision}
+
+\begin{proposition}\label{prop:precise}
+With the conventions of Theorem~\ref{thm:main},
+\[
+ |D-1|<4\cdot10^{-72}.
+\]
+Consequently \(D=a/b\ne1\) with \(a,b\) integral and \(b>0\)
+would imply \(b>2.5\cdot10^{71}\).
+\end{proposition}
+\begin{proof}
+Use the proof of Proposition~\ref{prop:sharp} with mesh \(1/h\),
+last node \(7\), \(N\) Fourier coefficients per node and \(k\)
+height doublings. The two triples \((h,N,k)\) are \((56,560,110)\)
+and \((64,640,120)\). Before multiplication by \(c\), the sum of the
+discretization and omitted-node bounds is at most
+\[
+ \frac{3200}{e^{\pi h}-1}+401600e^{-250}.
+\]
+Indeed \(e^7>1000\) and the decreasing majorant integrates to
+\(100\int_{1000}^\infty v e^{-v/4}\,dv\). At each node put
+\(q=\exp(-ce^t)<3/4\). The omitted Fourier terms of \(f_E\)
+are bounded by \(2(N+1)q^{N+1}/(1-q)^2\), hence by
+\(32(N+1)q^{N+1}\). Multiply this error by \(t^2e^t\) inside
+the sum. The height remainder is at most \(\log(54)/(3\cdot4^k)\).
+Use 320 bisections per real root and ten arithmetic--geometric
+mean steps, keeping both outer bounds.
+
+The script uses integers in units of \(10^{-240}\) with outward
+rounding. Bound each arctangent in Machin's formula after 80 terms
+by its first omitted term. For exponentials, divide the argument
+by \(512\) to reach \([0,1]\), use degree 80 with remainder
+at most \(2/81!\), then square nine times. For \(\log x\) take
+\(u=x^{1/16}\), \(z=(u-1)/(u+1)\le1/4\). In
+\(32\operatorname{arctanh}z\) the error after 64 terms is bounded
+by \(64z^{129}\). The two resulting intervals are contained,
+respectively, in
+\[
+ 1+10^{-72}[-4519940,548715],\qquad
+ 1+10^{-72}[-4,2].
+\]
+Both enclose one. To justify the strict inequality before display
+rounding, let \(l,u\) be the second pair of integer endpoints in
+units of \(10^{-240}\). The final script in Section~\ref{sec:replay}
+checks \(10^{72}\max(10^{240}-l,u-10^{240})<4\cdot10^{240}\).
+For the denominator use \(|a-b|\ge1\).
+\end{proof}
+
+The two runs share an implementation. The following sections
+describe specific arithmetic quantities for which this precision
+can distinguish consecutive admissible values. An upper bound for
+the denominator of \(D\) itself is still missing.

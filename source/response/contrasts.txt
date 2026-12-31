@@ -1,0 +1,3 @@
+PASS 969 local load triples for each of three profiles
+Exponential site: N(2h) = 0.621009541782, D(0,h) = 0.028740711714
+PASS regulator endpoints and illustrative compactness step 8.26272e-36

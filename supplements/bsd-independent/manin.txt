@@ -1,0 +1,5 @@
+Rational witness matches Lean: 370 rows. [('R', 125), ('S', 187), ('T2', 58)]
+Surviving coordinate and weight: {0: 290}
+('S', 'R') dimension: 65 central vanishing forced: False
+('S', 'R', 'T2') dimension: 2 central vanishing forced: True
+A changed multiplier is rejected.

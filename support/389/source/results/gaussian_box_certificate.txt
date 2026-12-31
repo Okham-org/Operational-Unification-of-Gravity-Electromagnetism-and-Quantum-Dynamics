@@ -1,0 +1,4 @@
+Conductor 5077: relative Mellin remainder bound 0.578589 (rounded).
+Conductor 800: relative Mellin remainder bound 0.428408 (rounded).
+5077a1 twisted by -3: Re(Lambda_T(1+h)) > 34 on the half-unit box.
+32a2: relative Mellin remainder < 1 on the radius-3/4 disk.

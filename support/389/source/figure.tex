@@ -1,0 +1,17 @@
+\begingroup\centering
+\begin{tikzpicture}[x=1.28cm,y=.56cm,font=\sffamily\small]
+\draw[mute!55] (-4,0)--(4,0);
+\foreach \x in {-4,-2,0,2,4}{
+ \draw[mute] (\x,.10)--(\x,-.10);
+ \node[below,text=mute] at (\x,-.08) {\(\x\)};}
+\draw[ink,dashed] (0,.25)--(0,4.55);
+\foreach \y/\a/\b/\n in {4/-.902754/1.053301/{D_E},3/-.929207/.929720/{D_{F_0}},2/-.941337/.930557/{D_{F_1}},1/-3.686238/3.873074/D}{
+ \node[anchor=east,text=ink] at (-4.2,\y) {\(\n\)};
+ \draw[accent,line width=1.7pt] (\a,\y)--(\b,\y);
+ \foreach \x in {\a,\b} \draw[accent,line width=1pt] (\x,\y-.13)--(\x,\y+.13);}
+\foreach \y in {2,3} \fill[ink] (0,\y) circle (2.1pt);
+\end{tikzpicture}\par
+\begin{minipage}{.94\linewidth}\small
+\textbf{\color{ink}Arithmetic comparison.}
+The initial quadrature bars enclose deviations from one in parts per thousand, with \(D_A=L^*(A)/B_A^{(0)}\) and \(D=D_E D_{F_0}/D_{F_1}^{\,2}\). The dots mark the two exact equalities obtained separately. They imply \(D=D_E\), reducing the last interval to the first. The refined quadrature of Section~\ref{sec:precision} gives \(|D-1|<4\cdot10^{-72}\).
+\end{minipage}\par\endgroup

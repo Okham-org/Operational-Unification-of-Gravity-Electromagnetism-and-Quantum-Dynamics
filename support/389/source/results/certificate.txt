@@ -1,0 +1,6 @@
+389a1: f(q)/q is strictly decreasing to q=3/4; its zero lies in (3/8, 2/5).
+990b1: f(4/5)<0 even though L(E,1)>4/5.
+11a1: exact rational bounds for L(E,1)<16/45 and Omega>8/9.
+5077a1: f(q)/q changes sign once before the Fricke fixed point.
+5077a1 twisted by -3: the reflected kernel is positive and L(T,1)>6.
+37a1 twisted by -3: the Fricke sign is +1 and L(T,1)>2.

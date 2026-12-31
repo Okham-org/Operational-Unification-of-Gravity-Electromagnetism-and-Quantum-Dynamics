@@ -3,3 +3,5 @@ source/** -text
 SHA256SUMS -text
 *.pdf binary
 *.zip binary
+supplements/** -text
+support/** -text

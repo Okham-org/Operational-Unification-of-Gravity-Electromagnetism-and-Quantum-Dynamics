@@ -1,7 +1,7 @@
 # On the Relational Foundations of Physical Reality
 
 **Operational Unification of Gravity, Electromagnetism and Quantum Dynamics**  
-Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.23 · 31 December 2026
+Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.25 · 31 December 2026
 
 This supplement contains the manuscript, mathematical proofs, experimental comparisons and independent reference calculations. OKHAM contributed to the original research. The public checks use only the equations, physical inputs and mathematical statements. They do not require access to any private system.
 
@@ -22,15 +22,21 @@ sha256sum --quiet -c SHA256SUMS
 python3 -B reproduce.py
 ```
 
-Expect 42 successful commands. The driver runs the numerical and finite checks in a temporary working copy. It compares selected outputs with the supplied reference data. Some floating-point results vary in their final digits. The driver reports any use of its relative tolerance of 10⁻¹², with no absolute allowance. Exact rational outcomes are checked separately. To verify the standalone integer statements with Lean and a compiled Mathlib, use `lean identities/Arithmetic.lean`. The [formal verification instructions](#check-the-formal-results) describe the separate builds for the physical models. The driver checks their inventories and selected historical records. A successful numerical run does not establish a formal proof.
+Expect 48 successful commands, including five for the field and clock comparison and one for the source response and mathematical comparisons. The driver runs the numerical and finite checks in a temporary working copy. It compares selected outputs with the supplied reference data. Some floating-point results vary in their final digits. The driver reports any use of its relative tolerance of 10⁻¹², with no absolute allowance. Exact rational outcomes are checked separately. To verify the standalone integer statements with Lean and a compiled Mathlib, use `lean identities/Arithmetic.lean`. The [formal verification instructions](#check-the-formal-results) describe the separate builds for the physical models. The driver checks their inventories and selected historical records. A successful numerical run does not establish a formal proof.
 
 **What can be reproduced.** The exchange studies use exact rational elimination. The finite studies compare observations and continuations. The [integer calculations](identities/README.md) include direct Lean proofs of 257 statements and a counterexample to one proposed equality. Empirical checks use published data or the summaries specified for each study. Timing tests are optional. The distribution includes neither the original research software nor the raw trajectories of the separate particle simulation. Its aggregate data support consistency checks only. Physical interpretation and generalization require evidence beyond these tests.
 
 ## Where to start
 
-**Independent review.** Sections 21.3–21.3.6 group twelve conditional results, their physical inputs and ways to challenge them. Start on page 255. Section 21.3.3 defines the port directions, the role of 243/64 and the rejection criterion for a new experiment.
+**A common gravitational coupling.** The equation on the cover compares two dimensionless strengths. Page 4 connects them to two measurements. Sections 17.36–17.36.3 (pp. 180–183) derive the forecast, Sections 19.3.2–19.3.3 (pp. 254–255) examine sensitivity and bias, and Section 21.3.7 (p. 279) lists the evidence still needed. The [joint study guide](joint/README.md) explains how to reproduce the five numerical controls and the independent Lean audit of 147 declarations. The compact response package contains the modules needed by the new comparisons. Use the full source package for the original joint experiment. Its two-state scan is an illustrative calculation, not an experimental observation.
 
-Pages 1–4 give the abstract and a linked map of the predictions. Section 1.1 uses the spherical radiation profile on an interval to predict a setting of a charged-clock experiment. This is a composition of conditional models. Sections 1.2–1.3 distinguish the joint reading from the feedback problem.
+**From the interaction to the clock.** Sections 16.10.3–16.10.10 (pp. 59–66) ask when two sources retain their interaction after a third is added. See p. 64 for the separate necessity tests. Sections 19.3.4–5 (pp. 256–257) connect a third estimate to the field and clock forecast. The two competing predictions for a reserved reading are on p. 280.
+
+**Comparison supplements.** Appendices B.1.1–3 (pp. 287–289) examine which arithmetic conclusions survive relative calibration or reflection. Appendices F.1–3 (pp. 297–299) contrast two clock channels and a coherent phase with existing physical tests. The [response guide](response/README.md) includes the reproduction commands. Reference calculations use synthetic inputs or identified published data. The arithmetic comparisons are limited to the explicit algebra and conditional bounds.
+
+**Independent review.** Sections 21.3–21.3.8 group fourteen conditional results, their physical inputs and ways to challenge them. Start on page 272. Section 21.3.3 defines the port directions, the role of 243/64 and the rejection criterion for a new experiment.
+
+Pages 1–5 give the abstract and a linked map of the predictions. Section 1.1 uses the spherical radiation profile on an interval to predict a setting of a charged-clock experiment. This is a composition of conditional models. Sections 1.2–1.3 distinguish the joint reading from the feedback problem.
 
 **From the axioms to a prediction without a duration.** Sections 6.6–6.8 classify response laws compatible with grouping and distinguish the allocation of a budget from its size. Sections 17.3.1–17.3.3 recover relative weights and test directed transfers. The [exchange guide](exchange/README.md) locates the 123 named results, the common Lean import and the reproducible numerical controls. Sections 18.1.1–18.1.2 and 18.3.1–18.3.2 ask how much can be inferred from mechanical work and thermal readings. The test in Section 18.13 fails for a directional device. Section 20.2.1 explains how orientation and coherence can be lost when projecting onto energy.
 
@@ -171,9 +177,13 @@ With Tectonic, Liberation Serif, Liberation Sans and DejaVu Sans Mono installed,
 SOURCE_DATE_EPOCH=1798675200 tectonic On_the_Relational_Foundations_of_Physical_Reality.tex
 ```
 
-Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.23_Public` to the generated PDF name.
+Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.25_Public` to the generated PDF name.
 
 ## Check the formal results
+
+For the interaction, necessity and comparison studies, use the [response verification guide](response/README.md). Run python3 -B response/verify.py with Lean and Mathlib as specified. The verifier compiles 27 study modules together with 81 prerequisites. The 295 public results include auxiliary steps. They form one audited group, without a claim about the number of independent physical laws.
+
+For the proposed common-coupling test, run `python3 -B joint/verify.py --lean-only` in the [specified Lean environment](joint/README.md). The [joint forecast](joint/Periods.lean) and [controlled delay protocol](joint/ShortScan.lean) use the measured ratios without a numerical Newton constant. The test assumes a calibrated field preparation, idealized stationary sources and a measured energy transfer.
 
 For the [compatibility studies](compatibility/README.md), use Lean 4.38.0-rc2 with matching compiled libraries as described below. Run `python3 -B compatibility/verify.py` from the extracted source tree. It rebuilds 40 prerequisites and 29 study modules, checks joint imports, audits the [366 indexed declarations](compatibility/roots.tsv), and runs seven numerical scripts. See [the integrated log](compatibility/verified.txt). The numerical inputs and the physical interpretation lie outside the theorem audit.
 

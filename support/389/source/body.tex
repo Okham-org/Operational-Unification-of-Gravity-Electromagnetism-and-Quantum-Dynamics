@@ -1,0 +1,1224 @@
+\section{The central comparison}
+
+The opening example of OpenAI's \emph{The strong Birch and
+Swinnerton-Dyer conjecture for elliptic curves over \(\mathbb Q\)}
+\cite{comparison} compares two abelian surfaces obtained from a rank-two
+curve and two twists. Its analytic side involves three different
+Taylor orders, while its geometric side involves periods of two real
+components and a height determinant. Thus factors of two can enter
+at several independent steps. We determine the two auxiliary
+arithmetic factors completely, leaving one rank-two comparison.
+
+Our starting point is the following triple of integral equations, in
+the order \(E,F_0,F_1\) throughout.
+\begin{equation}\label{eq:models}
+\begin{aligned}
+ E     &\colon y^2+y=x^3+x^2-2x,\\
+ F_0   &\colon y_0^2=x_0^3-2x_0^2-8x_0-2,\\
+ F_1   &\colon y_1^2=x_1^3-4x_1^2-32x_1-16.
+\end{aligned}
+\end{equation}
+Here \(E\) has Cremona label \(389\mathrm{a}1\). The twists \(F_0,F_1\)
+correspond to square classes \(-2,-1\), respectively. We use the
+classical center \(s=1\). Write \(L^*(A)\) for the first nonzero
+Taylor coefficient of \(L(A,s)\) there and put
+\[
+ R(s)=\frac{L(E,s)L(F_0,s)}{L(F_1,s)^2},\qquad
+ B_A^{(0)}=
+ \frac{\Omega_A\operatorname{Reg}(A)\prod_p c_p(A)}
+      {\#A(\mathbb Q)_{\rm tors}^{\,2}} .
+\]
+Here \(\Omega_A\) is the integral of the absolute minimal differential
+over all of \(A(\mathbb R)\), \(c_p(A)\) is the Tamagawa number, and
+the determinant in rank zero is one. The superscript indicates the
+omission of \(\#\Sha(A/\mathbb Q)\). We use the diagonal of the
+N\'eron--Tate pairing specified in Section~\ref{sec:height}.
+
+\begin{theorem}\label{thm:main}
+For the models in \eqref{eq:models}, the algebraic ranks and the
+orders of vanishing at \(1\) are both \((2,0,1)\). Each
+\(\Sha(A/\mathbb Q)[2]\) is zero. Each \(L(A,s)\) is strictly positive
+for real \(s>1\). For \(F_0,F_1\) the Tate--Shafarevich groups over
+\(\mathbb Q\) vanish and
+\[
+ L(F_0,1)=\Omega_{F_0},\qquad
+ L'(F_1,1)=\Omega_{F_1}\operatorname{Reg}(F_1).
+\]
+The singularity of \(R\) at \(1\) is removable. At the continued
+value, define the dimensionless ratio
+\[
+ D=\frac{R(1)\bigl(B_{F_1}^{(0)}\bigr)^2}{B_E^{(0)}B_{F_0}^{(0)}}.
+\]
+Then
+\begin{align}
+ 0.074325392 &< R(1) < 0.074325420,\label{eq:analytic}\\
+ 0.999097246 &< D=\frac{L''(E,1)}{2\Omega_E\operatorname{Reg}(E)}
+ < 1.001053301 .\label{eq:comparison}
+\end{align}
+Proposition~\ref{prop:sharp} sharpens the second estimate to
+\(\lvert D-1\rvert<6\cdot10^{-17}\).
+\end{theorem}
+
+The cubic field and points in our descent also occur in
+\cite{comparison}. We give finite residue tests, direct height bounds
+and a reflected Mellin calculation so the example can be checked
+without invoking that work's relative volume theorem. The geometric
+framework for M\"obius correlations and the two reflected arms for
+the Dirichlet eta function in \cite{okhamgeometry,okhampendulum}
+motivate the term \emph{pendulum}. Here the two arms are the
+exponentials \(e^{hu},e^{-hu}\) obtained by splitting a Mellin
+integral at the Fricke fixed point.
+
+The companion paper \cite{companion} treats the recovery of central
+orders and coefficients from Gaussian prime traces. Here we use
+reflected Mellin quadrature directly, which allows finite interval
+bounds for the rank-two example.
+
+The new calculations in Sections~\ref{sec:green}--\ref{sec:trace}
+address the remaining factor from two directions. Translated Green
+values recover the area with its time parameter. Arithmetic traces
+give discrete sets of height determinants, and a field of degree
+\(97\) gives an explicit square multiplier. The refined bound
+\(|D-1|<4\cdot10^{-72}\) turns integrality after this multiplication into
+an equivalent test for \(D=1\). We do not prove that integrality.
+
+\section{Conductors, local factors and periods}\label{sec:local}
+
+Put \(f(x)=x^3+x^2-2x+1/4\), so that \((y+1/2)^2=f(x)\).
+The two twist cubics are \(d^3 f(x/d)\) with \(d=-2,-4\).
+The discriminants of the three Weierstrass equations are \(389\),
+\(2^6\cdot389\) and \(2^{12}\cdot389\). At \(389\) each curve has
+multiplicative reduction of type \(\mathrm I_1\). At \(2\) the
+representation of \(E\) on the \(3\)-adic Tate module is unramified.
+Twisting makes its restriction to inertia two copies of the quadratic
+character, of conductor exponent \(3\) for discriminant \(-8\) and
+\(2\) for discriminant \(-4\). Thus
+\[
+ (N_E,N_{F_0},N_{F_1})=(389,64\cdot389,16\cdot389).
+\]
+In particular the last equation is minimal at \(2\), since a decrease
+of its discriminant valuation by twelve would imply good reduction.
+For background on models and local groups see \cite{silverman}.
+
+At \(2\), a nonintegral abscissa reduces to infinity. An odd integral
+abscissa on either twist gives a smooth point. Even integral abscissae
+on \(F_0\) give \(y_0^2\equiv2\bmod 4\). On \(F_1\) the right hand
+side is \(8\bmod 16\) if \(x_1\equiv2\bmod 4\) and \(48\bmod64\)
+if \(4\mid x_1\). These residues exclude squares. All local points
+therefore specialize to the smooth locus, and
+\(\prod_p c_p(A)=1\) in all three cases.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+Curve & \(a_2\) & \(a_3\) & \(a_{389}\) &
+\(\# A(\mathbb F_7)\) & \(\# A(\mathbb F_{11})\)\\
+\midrule
+\(E\)   & \(-2\)&\(-2\)& \(1\)&13&16\\
+\(F_0\) & \(0\)&\(-2\)&\(-1\)&3&16\\
+\(F_1\) & \(0\)& \(2\)& \(1\)&3&8\\
+\bottomrule
+\end{tabular}
+\caption{At bad primes \(a_p\) is the coefficient in the Euler polynomial \(1-a_p p^{-s}\).}
+\label{tab:counts}
+\end{table}
+
+The entries of Table~\ref{tab:counts} follow by counting solutions
+of the reduced equations, including the point at infinity. At a bad
+prime the count on the whole cubic includes its singular point.
+One equivalent equation used for counting has \(x'=x_1-1\), hence
+\(y_1^2=x'^3-x'^2-37x'-51\). The original \(x_1\) is used for
+the dyadic and height arguments. Reduction at a good prime \(p>2\)
+is injective on rational torsion by the formal logarithm on its
+kernel. The last two columns have relatively prime entries in each
+row, proving trivial rational torsion.
+
+At \(2,3,389\) the local factors of \(R\) evaluated at \(1\) are
+\[
+ \frac25,\qquad \frac{2^2}{6\cdot6}=\frac19,\qquad
+ \frac{389-1}{389+1}=\frac{194}{195},
+\]
+respectively. These identities use individual Euler polynomials only.
+The root number of \(E\) is \(+1\), from the sign at infinity and
+split multiplicative reduction at \(389\). For the primitive quadratic
+characters \(\chi_D\) of discriminants \(D=-8,-4\), the coprime
+twist sign is \(w_E\chi_D(-389)\), giving \(+1,-1\), respectively
+\cite{twists}.
+
+\subsection{Real and complex changes of variables}
+
+Maps from \(E\) and \(F_0\) into \(F_1\) over the indicated extensions
+are given by
+\[
+ (x,y)\longmapsto(-4x,-8i(y+1/2)),\qquad
+ (x_0,y_0)\longmapsto(2x_0,2\sqrt{2}\,y_0).
+\]
+Substitution proves both isomorphisms. Pulling back \(dx_1/(2y_1)\)
+gives multipliers \(1/(2i)\) and \(1/\sqrt 2\) on the respective
+minimal differentials. Their squared product is \(-1/8\), a useful
+check on the powers of two. The second map is real, so
+\begin{equation}\label{eq:periods}
+ \Omega_{F_1}=\Omega_{F_0}/\sqrt 2.
+\end{equation}
+All cubics have three real roots and each real curve has two
+components of equal measure by translation.
+
+\begin{lemma}\label{lem:period}
+The real period of \(E\) lies in \((4.976273271,4.984582236)\).
+For \(A=E,F_0\), \(2L(A,1)/\Omega_A\) is an integer.
+\end{lemma}
+\begin{proof}
+If \(a<b<c\) are the roots of the monic cubic after completing the
+square, substitute \(x=c+t^2\) on the unbounded branch. Counting
+both signs of the ordinate and both components gives
+\[
+ \Omega_A=4\int_0^1
+ \frac{du}{\sqrt{[u^2+(c-a)(1-u)^2][u^2+(c-b)(1-u)^2]}},
+ \qquad t=\frac{u}{1-u}.
+\]
+The root brackets for \(E\) are \((-3,-1),(0,1/2),(1/2,1)\)
+and for \(F_0\) are \((-2,-1),(-1,0),(4,5)\).
+Bisection for 52 steps, followed by interval evaluation on 2000
+equal subintervals, gives the stated bound and the period enclosure
+used below. Every panel encloses the integrand on the entire panel.
+
+We next show the rational isogeny classes are singletons. Irreducibility
+of \(8f(t/2)=t^3+2t^2-8t+2\) by Eisenstein at \(2\) excludes a
+rational line in \(E[2]\). For an odd prime \(\ell\) allowed by
+Mazur's isogeny theorem \cite{mazur}, a rational line would require
+\(a_p^2-4p\) to be a square modulo \(\ell\) at every good
+\(p\ne\ell\). The following witnesses exclude all possibilities.
+\[
+\begin{array}{c|r|r|l}
+ p&a_p&a_p^2-4p&\ell\text{ excluded}\\\hline
+ 2&-2&-4&3,7,11,19,43,67,163\\
+ 3&-2&-8&5,13,37\\
+ 5&-3&-11&17
+\end{array}
+\]
+Indeed each indicated discriminant is a quadratic nonresidue at
+the listed primes. Twisting preserves stable lines. An isogeny to
+a nonisomorphic rational curve would yield a prime-degree step
+after removing full multiplication kernels. In particular both
+curves are optimal.
+
+Cremona's verified Manin constant range \cite[Theorem~2.6]{manin}
+includes \(389\) and \(24896\). Thus the pullback of a minimal
+differential by the optimal map based at infinity is, up to sign,
+\(2\pi i f_A(z)\,dz\), where \(f_A\) denotes the normalized newform.
+The other cusp \(0\) is rational and maps to torsion by
+Manin--Drinfeld \cite{drinfeld}, hence to the identity.
+Integrating on the imaginary axis between the cusps gives
+\(\pm L(A,1)\) by the Mellin formula, now a real period of a closed
+path. The positive generator of the real periods is
+\(\Omega_A/2\), the measure of the identity component.
+\end{proof}
+
+\section{A sign test from reflected moments}
+
+Write \(c_A=2\pi/\sqrt{N_A}\), \(q_A=e^{-c_A}\), and denote
+the Fourier series of \(f_A\) by \(F_A(q)=\sum_{n\ge1}a_n(A)q^n\).
+The modularity theorem \cite{modularity} identifies the associated
+Dirichlet series with \(L(A,s)\). Put
+\[
+ K_A(u)=e^u F_A(\exp(-c_A e^u)),\qquad
+ M_j(A)=\int_0^\infty u^j K_A(u)\,du.
+\]
+Splitting the Mellin transform at height \(1/\sqrt{N_A}\),
+using the Fricke relation on the lower part and taking
+\(u=\log(\sqrt{N_A}\operatorname{Im}z)\) on the upper part gives
+\begin{equation}\label{eq:reflection}
+ J_A(h):=c_A^{-h}\Gamma(1+h)L(A,1+h)
+ = c_A\int_0^\infty K_A(u)(e^{hu}+w_Ae^{-hu})\,du .
+\end{equation}
+This holds first in the half-plane of absolute convergence and
+then by continuation. Indeed the Hecke bounds
+\(\lvert a_n\rvert\le d(n)\sqrt n\le2n\), with \(d(n)\) the divisor
+count, imply superexponential decay of the kernel. Differentiating
+on compact sets is legitimate. In particular the first nonvanishing
+coefficient is \(2c_A M_j(A)/j!\) at the first nonzero moment of
+the prescribed parity. The prefactor of \(L\) equals one at the center.
+In the quotient the two gamma factors cancel and
+\begin{equation}
+ \frac{J_E(h)J_{F_0}(h)}{J_{F_1}(h)^2}
+ = \left(\frac{\sqrt{N_E N_{F_0}}}{N_{F_1}}\right)^h R(1+h)
+ = 2^{-h}R(1+h).
+\end{equation}
+
+\begin{lemma}\label{lem:central}
+One has \(L(E,1)=0\) and \(L(F_0,1)=\Omega_{F_0}\).
+\end{lemma}
+\begin{proof}
+For sign \(+1\), integration of the Fourier terms in
+\eqref{eq:reflection} gives the particularly simple expansion
+\[
+ L(A,1)=2\sum_{n\le m}a_n(A)q_A^n/n+\epsilon_m,\qquad
+ |\epsilon_m|\le 4q_A^{m+1}/(1-q_A).
+\]
+For \(E\), \(0.72<q_E<0.73\) and the first eight coefficients are
+\(1,-2,-2,2,-3,4,-5,0\). Using the smaller endpoint for positive
+terms and the larger for negative terms, then reversing them, gives
+\(-0.97<L(E,1)<0.91\) including the tail. By Lemma~\ref{lem:period}
+the only possible value is zero. For \(F_0\), using \(m=700\)
+and the period quadrature of that lemma gives
+\[
+ 0.999070793<L(F_0,1)/\Omega_{F_0}<1.000929720.
+\]
+The only half-integer in this interval is one.
+\end{proof}
+
+\subsection{Polynomial bounds for the three kernels}
+
+Set \(V_A(q)=F_A(q)/q\). If the first \(m\) coefficients are kept,
+the error on \(0\le q\le b<1\) is at most
+\[
+ T_m(b)=2b^m\frac{m+1-mb}{(1-b)^2}.
+\]
+The bound for the differentiated series is \(T_m'(b)\), since the
+majorant has nonnegative coefficients. For \(E\), take \(m=64\)
+and \(b=3/4\). The three rational checks are
+\[
+ \sup_{[0,b]}V_E'<-199/100,\qquad
+ V_E(3/8)>3/100,\qquad V_E(2/5)<-4/100 .
+\]
+For the derivative, write the truncated polynomial derivative at
+\(bt\) as \(\sum_{j=0}^{62}p_j t^j\).
+An upper bound is the largest of the Bernstein coefficients
+\(\sum_{j\le k}p_j\binom{k}{j}/\binom{62}{j}\) for \(0\le k\le62\),
+plus \(T'_{64}(b)\). This follows by the nonnegativity and partition
+of unity of the Bernstein basis. Since \(q_E\) lies between \(2/5\)
+and \(b\), there is a unique \(u_*>0\) at which \(K_E\) changes sign,
+from negative to positive as \(u\) increases.
+
+The twist coefficients are \(a_n(E)\chi_D(n)\), including zero
+for even \(n\). With \(m=700\), interval Horner evaluation and the
+same tail bounds give the following checks, using panels of length
+\(1/100\) from zero and shortening the final panel when necessary.
+\[
+\begin{array}{c|c|c}
+\text{function} & \text{interval} &\text{sign}\\\hline
+ V_{F_0} & [0,481/500] & +\\
+ V_{F_1} & [0,86/100] & +\\
+ V_{F_1}'& [86/100,37/40] & -
+\end{array}
+\]
+Here \(q_{F_0}<481/500\) and \(86/100<q_{F_1}<37/40\).
+The sign \(w_{F_1}=-1\) forces \(V_{F_1}(q_{F_1})=0\) by Fricke
+symmetry. Both twist kernels are consequently positive for \(u>0\).
+
+\begin{proposition}
+The central orders are \(2,0,1\), and all three functions are
+positive on the real interval \(s>1\).
+\end{proposition}
+\begin{proof}
+Lemma~\ref{lem:central} gives \(M_0(E)=0\), so
+\[
+ M_2(E)=\int_0^\infty(u^2-u_*^2)K_E(u)\,du>0.
+\]
+For real \(h>0\) the same reasoning with
+\(\cosh(hu)-\cosh(hu_*)\) gives \(J_E(h)>0\).
+On \(F_0,F_1\) positivity of the kernels gives \(M_0(F_0)>0\)
+and \(M_1(F_1)>0\), and the corresponding hyperbolic cosine and
+sine integrals are positive. Apply \eqref{eq:reflection} and the
+positivity of the gamma factor.
+\end{proof}
+
+\section{Enclosing the positive-order coefficients}\label{sec:simpson}
+
+We describe the numerical proof of \eqref{eq:analytic}. For
+\((A,j)=(E,2),(F_1,1)\) integrate \(u^jK_A(u)\) on \([0,8]\)
+by Simpson's rule on 3200 panels of width \(\Delta=1/400\).
+The value at zero is exactly zero in both cases. Beyond 8, write
+\(u=8+v\). Since \(c_A e^8>80\), \(u^j\le e^u\) and
+\(e^v\ge1+v\), the absolute tail is bounded by
+\[
+ \int_8^\infty 8e^{2u-c_Ae^u}\,du
+ \le 8e^{-64}/78<10^{-20}.
+\]
+At each node the Fourier sum can be shortened. For any cutoff \(m\)
+the omitted portion of \(F_A(q)\) has absolute value at most
+\(2(m+1)q^{m+1}/(1-q)^2\). The computation uses at most
+256 terms for \(E\) and 512 for \(F_1\), with the actual cutoff
+also bounded by \(\lceil 32/z_{\min}\rceil\), where \(z_{\min}\)
+is a lower enclosure of \(c_Ae^u\) at the node.
+
+\subsection{A bound on the fourth derivative}
+
+To include the discretization error of a panel \([a,b]\), put
+\(z=c_A e^b\), \(q=\exp(-c_Ae^a)\), \(P_0(X)=1\) and
+\(P_{k+1}(X)=(1+X)P_k(X)+XP'_k(X)\).
+Differentiating \(e^u\exp(-nc_Ae^u)\) repeatedly gives a bound
+\(e^b q^n P_k(nz)\) on the absolute \(k\)-th derivative.
+For \(k\le4\) this gives the bound
+\[
+ B_k=2e^b\sum_{\nu=0}^k [X^\nu]P_k(X)\,z^\nu
+ \left(q\frac{d}{dq}\right)^{\nu+1}\frac{q}{1-q}
+\]
+for the corresponding derivative of \(K_A\). Indeed the inner
+series is \(\sum_{n\ge1} n^{\nu+1}q^n\). This estimate includes
+every Fourier term. The absolute Simpson error for this panel is
+at most
+\[
+ \frac{\Delta^5}{2880}\sum_{\nu=0}^j
+ \binom{4}{\nu}\frac{j!}{(j-\nu)!} b^{j-\nu} B_{4-\nu}.
+\]
+Summing the errors encloses each moment. The resulting bounds on
+the leading coefficients and their quotient are as follows.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Quantity & Lower bound & Upper bound\\
+\midrule
+\(L''(E,1)/2=c_E M_2(E)\)&0.759316435&0.759316567\\
+\(L(F_0,1)\)&2.788458181&2.788458219\\
+\(L'(F_1,1)=2c_{F_1}M_1(F_1)\)&5.337339456&5.337339920\\
+\(R(1)\)&0.074325392&0.074325420\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last row comes from interval operations before decimal
+reporting. The central order of the quotient is \(2+0-2=0\),
+so this calculation divides leading coefficients and avoids
+evaluating a quotient of zeros.
+
+\section{A common two-descent with a residue test}
+
+To compute regulators we need the full rational lattices. We first
+establish their ranks and the vanishing of the \(2\)-primary parts
+of the Tate--Shafarevich groups. The following calculation uses the
+standard cubic descent \cite{schaefer} and the field in
+\cite{comparison}. Here the local exclusions use arithmetic modulo
+\(4\) in one fixed integral basis.
+
+\begin{proposition}\label{prop:descent}
+The dimensions of the \(2\)-Selmer groups over \(\mathbb F_2\)
+are \(2,0,1\). The points
+\[
+ P=(0,0),\quad Q=(1,0)\quad\text{on }E,\qquad
+ S=(13,33)\quad\text{on }F_1
+\]
+account for all these dimensions.
+\end{proposition}
+\begin{proof}
+Let \(K=\mathbb Q(\theta)\) with
+\(g(\theta)=\theta^3+2\theta^2-8\theta+2=0\). Its three embeddings
+are ordered by the intervals \((-5,-4),(0,1),(1,2)\) for \(\theta\).
+The discriminant \(4\cdot389\) precludes odd index divisors.
+At \(2\), the Eisenstein equation gives a uniformizer \(\theta\)
+and total ramification. The valuations of the three nonzero terms
+in a basis expansion with rational coefficients are distinct modulo
+three, so integrality requires integral \(2\)-adic coefficients.
+Thus \(\mathcal O_K=\mathbb Z[\theta]\).
+The Minkowski bound \(2\sqrt{4\cdot389}/9<9\) leaves only primes
+of norms below nine to check. The prime over \(2\) is \((\theta)\).
+Modulo \(3\) the factorization is \((t-1)(t^2+1)\), and the prime
+of norm three is \((\theta-1)\). There are no roots modulo \(5,7\).
+Hence all ideals are principal.
+
+For the three cubics the respective roots in \(K\) are
+\(\beta=\theta/2,-\theta,-2\theta\). Recall the descent description
+\[
+ H^1(\mathbb Q,A[2])\simeq
+ \ker\bigl(K^\times/K^{\times2}\xrightarrow{N}
+              \mathbb Q^\times/\mathbb Q^{\times2}\bigr).
+\]
+Indeed \(A[2]\) is the group of sign triples of product one on
+the roots, with the product split by the diagonal. Kummer theory
+identifies a point with the class of \(x-\beta\), from the functions
+\(x-\beta_i\) with divisors \(2(\beta_i,0)-2(O)\) on the completed
+square model. Locally one can choose representatives away from
+infinity and the two-torsion since the cosets modulo doubles are open.
+
+At every odd prime \(p\), if a local abscissa is integral then
+at most one prime over \(p\) divides \(x-\beta\), of residue
+degree one. In fact \(\mathbb Z_p[\beta]\) is the full local order
+and \(\beta\) must reduce to the prescribed scalar \(x\).
+This also holds for \(p=389\). The norm being square forces even
+valuation. A nonintegral abscissa has even valuation by the
+monic cubic equation and dominates \(\beta\) at all primes over
+\(p\). At \(2\) the norm already detects valuation parity by total
+ramification. A Selmer class therefore has square fractional ideal
+and, by principality, a representative in the norm-one units.
+By Dirichlet's unit theorem there are four such unit classes modulo
+squares, since the rank is two and \(-1\) has norm \(-1\).
+
+Two representatives of the classes of \(P,Q\) are
+\[
+ e_1=-111+34\theta+15\theta^2,\qquad
+ e_2=709-218\theta-96\theta^2 .
+\]
+Indeed \(\theta^4 e_1=-2\theta\), \(\theta^4 e_2=4-2\theta\),
+and both units have norm one. The sign triples are \(+--\)
+and \(+++\). In the basis \(1,\theta,\theta^2\), the unit squares
+modulo \(4\) form the following list, obtained by squaring the eight
+residues modulo \(2\) and retaining units:
+\[
+ (1,0,0),\quad (1,2,1),\quad (1,2,2),\quad (1,0,3).
+\]
+In particular \(e_2\equiv(1,2,0)\) is nonsquare locally. The two
+classes are independent and exhaust the available dimension on \(E\).
+
+On the twists \(x-\beta\) has increasing real coordinates, excluding
+the pattern \(+--\). Only the identity and the class of \(e_2\)
+remain. For \(F_1\) the point \(S\) has class \(13+2\theta\),
+also nonsquare modulo \(4\), so equality holds in this upper bound.
+On \(F_0\) an integral \(x_0\) must be odd. Then \(x_0+\theta\)
+reduces to \(1+\theta\) modulo \(2\), whereas \(e_2\equiv1\)
+and a square in \(\mathbb F_2[\theta]/(\theta^3)\) has zero linear
+coefficient. If \(v_2(x_0)<0\), it is at most \(-2\) and even.
+Writing \(t=1/x_0\) gives
+\[
+ y_0^2/x_0^3=1-2t-8t^2-2t^3\equiv1\bmod 8 .
+\]
+Thus \(x_0\) is a square in \(\mathbb Q_2\) and
+\((x_0+\theta)/x_0\equiv1\bmod4\) in the local order. Its class
+cannot be that of \(e_2\), by the unit-square list.
+
+Finally the exact sequence
+\[
+ 0\longrightarrow A(\mathbb Q)/2A(\mathbb Q)
+ \longrightarrow \operatorname{Sel}_2(A/\mathbb Q)
+ \longrightarrow \Sha(A/\mathbb Q)[2]\longrightarrow0
+\]
+and trivial rational torsion prove the rank and vanishing assertions.
+\end{proof}
+
+\section{Saturation and the regulator}\label{sec:height}
+
+Use \(h([X:Z])=\log\max(|X|,|Z|)\) in coprime integers and
+\[
+ H(T)=\lim_{k\to\infty}4^{-k}h(x(2^k T)),\qquad
+ \langle T,U\rangle=\tfrac12\bigl(H(T+U)-H(T)-H(U)\bigr).
+\]
+Thus the pairing has diagonal \(H\), twice the canonical height
+in conventions that divide the \(x\)-height by two. We take
+\(H(O)=0\). The square root of \(H\) is the Euclidean norm on the
+real Mordell--Weil space \cite{silverman}.
+
+\begin{lemma}
+The pair \(P,Q\) is a basis on \(E\), and \(S\) generates the
+rational group of \(F_1\).
+\end{lemma}
+\begin{proof}
+For these two curves the polynomials giving \(x(2T)\) as a ratio
+are, in the affine coordinate,
+\[
+\begin{array}{c|l|l}
+ & U(x) & V(x)\\\hline
+ E& x^4+4x^2-2x+3 & 4x^3+4x^2-8x+1\\
+ F_1& x^4+64(x+1)^2+704 &4x^3-16x^2-128x-64 .
+\end{array}
+\]
+Homogenize both columns to degree four. For \(M=\max(|X|,|Z|)\),
+the numerator is at least \(M^4\) on both curves. For \(E\)
+use \(4x^2-2x+3\ge 11/4\). The absolute values of both columns
+are bounded above by \(C M^4\), with \(C=17,961\), respectively.
+
+On a rational point the two values are coprime. A prime of \(Z\)
+cannot divide the numerator. At odd primes, for a completed-square
+cubic \(g=x^3+Ax^2+Bx+C_0\), the numerator is
+\(g'^2-4g(A+2x)\) and the denominator is \(4g\). A common divisor
+would imply reduction to a singular point. At \(389\) the type
+\(\mathrm I_1\) gives trivial component group and all local points
+reduce to the smooth locus. At \(2\) the denominator for \(E\)
+is odd for an integral abscissa, and the numerator for \(F_1\)
+is odd since the abscissa must be odd. Telescoping now gives
+\begin{equation}\label{eq:heights}
+ h(x(T))\le H(T)\le h(x(T))+\tfrac13\log C .
+\end{equation}
+The two doubled abscissae on \(E\) are \(3,6\). Therefore
+\(H(P),H(Q)\le (\log 6+\tfrac13\log17)/4<\log 2\).
+Every rational point is in the real span of \(P,Q\) by
+Proposition~\ref{prop:descent}. Rounding its coordinates in
+that basis gives a remainder of norm at most
+\((\sqrt{H(P)}+\sqrt{H(Q)})/2<\sqrt{\log2}\).
+If the remainder is affine, \eqref{eq:heights} restricts its
+abscissa to \(-1,0,1\). These give precisely the points
+\(\pm(P-Q),\pm P,\pm Q\), proving saturation.
+
+For \(F_1\), three doublings from \(x_1=13\) give
+\(h(x_1(8S))<174\) by direct evaluation.
+Thus \(H(S)\le(174+\tfrac13\log961)/64<4\log2\).
+An index of at least two would imply a generator of height less
+than \(\log2\). At the three allowed abscissae the cubic takes
+values \(11,-16,-51\), none a rational square.
+\end{proof}
+
+For the interval calculation eight doublings are used. On \(E\)
+a deliberately weaker lower bound also suffices. The polynomial
+identity
+\[
+ (144-32x-48x^2)U+(-43+40x-4x^2+12x^3)V=389
+\]
+bounds the possible common divisor by \(389\) after homogenization,
+using coprimality with \(Z\). Accordingly, after eight doublings
+the certificate adds the interval
+\([-\log389,\log17]/(3\cdot4^8)\) to the scaled naive height on
+\(E\), and \([0,\log961]/(3\cdot4^8)\) on \(F_1\).
+Since \(x(P+Q)=-2\), this gives
+\[
+ 0.152426841<
+ \operatorname{Reg}(E)=H(P)H(Q)-\langle P,Q\rangle^2
+ <0.152470658,\qquad
+ \operatorname{Reg}(F_1)=H(S).
+\]
+
+\section{Two Heegner points of discriminant \texorpdfstring{\(-7\)}{−7}}\label{sec:heegner}
+
+The two auxiliary curves have exact calibrations. The extra ingredient
+is a height formula that constrains a real number to be an integer
+square. We will apply it twice with the same imaginary quadratic
+field \(K=\mathbb Q(\sqrt{-7})\).
+
+\begin{proposition}\label{prop:indices}
+For the conductor-one Heegner points \(Y_A\) defined below,
+\[
+ [F_0(K):\mathbb Z Y_{F_0}]=1,\qquad
+ [F_1(K):\mathbb Z Y_{F_1}]=2 .
+\]
+Moreover \(L'(F_1,1)=\Omega_{F_1}H(S)\), where \(S=(13,33)\).
+\end{proposition}
+
+\subsection{The field, the twists and the period convention}
+For \(A=F_0,F_1\) set \(A'=A^{(-7)}\). The two new curves are
+\[
+\begin{array}{c|l|c}
+ A & A' & N_{A'}\\ \hline
+ F_1 & B=E^{(7)}\colon y^2=x^3+28x^2-1568x+5488 &28^2\cdot389\\
+ F_0 & C=E^{(14)}\colon y^2=x^3+14x^2-392x+686 &56^2\cdot389 .
+\end{array}
+\]
+The displayed equations come from multiplying each root of the cubic
+of \(A\) by \(-7\). The conductors follow from the coprime twist
+formula at \(7\). The discriminants are \(28^6\cdot389\) and
+\(14^6\cdot389\), respectively. All valuations are below twelve
+except at \(2\) for \(B\), where a drop by twelve would contradict
+the conductor. Thus the equations are minimal. Real changes of
+variables from the completed-square model of \(E\) scale its roots
+by \(28\) and \(14\), respectively. Pulling back the minimal
+differentials gives
+\[
+ \Omega_B=\frac{\Omega_E}{2\sqrt7},\qquad
+ \Omega_C=\frac{\Omega_E}{\sqrt{14}}.
+\]
+
+The field has class number one by the imaginary quadratic Minkowski
+bound \(2\sqrt7/\pi<2\), and its only units are \(\pm1\).
+Both primes of the conductors of \(A\) split in \(K\), since
+\(-7\equiv1\bmod8\) and \(389\equiv4\bmod7\).
+For \(N=N_A\) choose a prime over each and take
+\(\mathfrak N=\mathfrak p_2^{v_2(N)}\mathfrak p_{389}\).
+Splitting gives \(\mathcal O_K/\mathfrak N\simeq\mathbb Z/N\mathbb Z\).
+Use the optimal modular parametrization \(X_0(N)\to A\) taking
+\(\infty\) to \(O\). The singleton-isogeny argument of
+Lemma~\ref{lem:period} also applies to \(F_1\), and both Manin
+constants are one by \cite[Theorem~2.6]{manin}.
+Take \(Y_A\) to be the trace from the Hilbert class field to \(K\)
+of the image of the cyclic isogeny
+\(\mathbb C/\mathcal O_K\to\mathbb C/\mathfrak N^{-1}\).
+Here this trace has just one term. We do not trace from \(K\)
+to \(\mathbb Q\).
+
+For points over a number field extend \(H\) of Section~\ref{sec:height}
+using the absolute logarithmic Weil height of the abscissa.
+Multiplication of the abscissa by a fixed scalar changes that height
+by a bounded amount, so the resulting limit is invariant under the
+twist isomorphism. For the divisor \(2[O]\) the height relative to
+\(K\) is \([K:\mathbb Q]H=2H\).
+Writing \(\omega_A\) for the minimal differential, the Gross--Zagier
+formula in these conventions is
+\begin{equation}\label{eq:gznorm}
+ L'(A/K,1)=\frac{2H(Y_A)}{\sqrt7}\,\|\omega_A\|^2,\qquad
+ \|\omega_A\|^2=i\int_{A(\mathbb C)}\omega_A\wedge\overline{\omega_A}.
+\end{equation}
+See \cite[Theorem~V.2.1]{gz}, \cite[Theorem~4]{bradshaw} and
+\cite[Theorem~4.1 and the normalization following it]{miller}.
+The factors from the Manin constant and half the number of units
+are both one.
+
+The period lattices are rectangular because the real cubics have
+three roots. The primitive real period is \(\Omega_A/2\).
+The isomorphism \(A\to A'\) sends
+\((x,y)\) to \((-7x,(-7)^{3/2}y)\) and pulls back the differential
+by \(1/\sqrt{-7}\). It takes the imaginary period line to the real
+one, identifying the two primitive sublattices. Thus the imaginary
+period of \(A\) has length \(\sqrt7\,\Omega_{A'}/2\).
+The integral in \eqref{eq:gznorm} is twice the rectangle's area.
+In particular
+\begin{equation}\label{eq:heegner}
+ L'(A/K,1)=\Omega_A\Omega_{A'}H(Y_A),\qquad
+ L(A/K,s)=L(A,s)L(A',s).
+\end{equation}
+The second equality is quadratic base change, or the factorization
+for the trivial and quadratic characters of \(\operatorname{Gal}(K/\mathbb Q)\).
+
+\subsection{Two more reflected integrals}\label{sec:extra}
+Since \(\chi_{-7}(-N_A)=-1\), the signs for \(B,C\) are
+\(+1,-1\). Their coefficients are those of \(F_1,F_0\), respectively,
+multiplied by \(\chi_{-7}(n)\), whose values on the residues
+\(0,\ldots,6\) are \(0,1,1,-1,1,-1,-1\).
+The same interval operations as in Section~\ref{sec:simpson} give
+\begin{align}
+ 3.996226153 &< L(B,1)/\Omega_B < 4.003773375,\label{eq:boundb}\\
+ 7.616929858 &< L'(C,1)/\Omega_C < 7.629648810.\label{eq:boundc}
+\end{align}
+For \(B\) use the series of Lemma~\ref{lem:central} with \(1200\)
+terms and its stated error. For \(C\) integrate \(uK_C(u)\) on
+\([0,10]\) with \(4000\) Simpson panels, the same fourth derivative
+bound and at most \(4800\) Fourier terms, and multiply by \(2c_C\).
+Here \(c_C e^{10}>80\), so the moment tail is bounded by
+\(8e^{-60}/78<10^{-20}\). The periods follow from the enclosure for
+\(\Omega_E\) before rounding. In particular both derivatives in
+\eqref{eq:heegner} are nonzero by the previously determined orders.
+Both \(Y_A\) have infinite order. Kolyvagin's theorem gives rank one
+over \(K\) and finite \(\Sha(A/K)\) in both cases
+\cite[Theorem~A]{kolyvagin}.
+
+The first ratio in \eqref{eq:boundb} is exactly four. To see the
+discreteness, use the parametrization of \(E\) at level \(389\).
+For \((a,28)=1\) the cusp \(a/28\) is equivalent to \(0\) since
+\(28\) is prime to \(389\). Both endpoints of the modular integral
+\[
+ \lambda(a/28)=2\pi i\int_{i\infty}^{a/28} f_E(z)\,dz
+\]
+therefore map to \(O\), as in Lemma~\ref{lem:period}. Each integral
+is a lattice period. The primitive even character \(\chi_{28}\)
+has Gauss sum \(\sqrt{28}\), so
+\[
+ \sum_{a\bmod28}\chi_{28}(a)\lambda(a/28)
+       =\sqrt{28}\,L(B,1)\in(\Omega_E/2)\mathbb Z .
+\]
+Indeed, stop the paths at height \(t>0\), sum the Fourier primitives
+using the Gauss sum, then let \(t\) decrease to zero. The resulting
+Abel limit equals the integral of the twisted cusp form along the
+imaginary axis by cusp decay. The sum is real, hence belongs to the
+real period sublattice. Now \(\sqrt{28}\,\Omega_B=\Omega_E\), so
+\(L(B,1)/\Omega_B\) is a half-integer. Only four lies in the interval.
+
+\subsection{Integral indices, including the factor at two}
+
+The primes \(11,67\) are split (both are \(4\bmod7\)). Direct
+counts over their prime fields give orders \(16,73\) on \(F_0\)
+and \(8,63\) on \(F_1\). Reduction at either chosen place is
+injective on torsion, by good reduction and the formal logarithm
+over \(\mathbb Q_{11}\) or \(\mathbb Q_{67}\). Coprimality within
+each pair proves that both \(A(K)\) are torsion-free.
+
+For \(F_1\) the rational point \(S\) has infinite order. Since the
+group over \(K\) is free of rank one, conjugation fixes the entire
+group. Thus \(F_1(K)=F_1(\mathbb Q)=\mathbb Z S\).
+Writing \(Y_{F_1}=mS\), equations \eqref{eq:heegner} and
+\(L(B,1)=4\Omega_B\) give
+\[
+ m^2=4\,\frac{L'(F_1,1)}{\Omega_{F_1}H(S)}.
+\]
+Using the interval for \(L'(F_1,1)\) from Section~\ref{sec:simpson},
+\eqref{eq:periods} and the height enclosure of Section~\ref{sec:height},
+the ratio after the factor four is in
+\((0.999058663,1.000930557)\). Hence \(1<m^2<9\), forcing
+\(|m|=2\) and \(L'(F_1,1)=\Omega_{F_1}H(S)\).
+
+On \(F_0\), the trace of each \(K\)-point to \(\mathbb Q\) is zero
+because \(F_0(\mathbb Q)=0\). Conjugation acts by negation, so
+twisting identifies the whole group with \(C(\mathbb Q)\).
+Let the image of \(Y_{F_0}\) be \(mP_C\) for a generator \(P_C\).
+By \eqref{eq:heegner}, Lemma~\ref{lem:central} and \eqref{eq:boundc},
+\begin{equation}\label{eq:cindex}
+ 7<H(mP_C)=L'(C,1)/\Omega_C<8 .
+\end{equation}
+
+For \(C\), the homogeneous duplication numerator is
+\[
+ U_C(X,Z)=X^4+784(XZ-\tfrac72Z^2)^2+105644 Z^4.
+\]
+It dominates \(\max(|X|,|Z|)^4\). The denominator is four times
+the homogenized cubic times \(Z\). These values are coprime on
+primitive coordinates of rational points. Indeed a prime dividing
+\(Z\) cannot divide \(U_C\). At \(2\) an even integral abscissa
+gives \(y^2\equiv2\bmod4\), and at an odd abscissa the numerator
+is odd. At \(7\) a singular abscissa \(x=7t\) gives
+\(y^2=7^3(t^3+2t^2-8t+2)\) with a unit in parentheses, impossible.
+At \(389\) the type is \(\mathrm I_1\) and every local point
+has smooth reduction. Good reduction handles the other odd primes
+as in Section~\ref{sec:height}. Bounding coefficients of both
+polynomials and telescoping gives
+\[
+ h(x(T))\le H(T)\le h(x(T))+\tfrac13\log121521
+ \qquad(T\in C(\mathbb Q),\ T\ne O).
+\]
+If \(|m|\ge2\) then \(h(x(P_C))<2\). The reduced denominator is
+a square by the monic integral equation. Thus \(x=a/b^2\) with
+\(|a|\le7\), \(b=1,2\) and \((a,b)=1\). The integer
+\[
+ W(a,b)=a^3+14a^2b^2-392ab^4+686b^6
+\]
+must be a square. The following sieve displays all survivors of
+successive tests among the 23 initial pairs. Each column gives
+the possible numerators after imposing the indicated square test
+and all earlier ones.
+\begin{center}
+\begin{tabular}{ccll}
+\toprule
+\(b\)&Modulo \(3\)&Modulo \(8\)&Modulo \(13\)\\
+\midrule
+\(1\)&\(-5,-2,1,4,7\)&none&none\\
+\(2\)&\(-5,1,7\)&\(1\)&none\\
+\bottomrule
+\end{tabular}
+\end{center}
+Consequently \(|m|=1\), completing Proposition~\ref{prop:indices}.
+
+Direct substitution gives \(T=(-1391/64,38151/512)\) on \(C\). The upper bound
+\(H(T)\le\log1391+\tfrac13\log121521<12\) and
+\(H(P_C)>7\) exclude every multiple of absolute value at least two.
+Thus \(T=\pm P_C\), and the height of this particular point realizes
+the derivative in \eqref{eq:cindex}.
+
+\section{The complete auxiliary factors}\label{sec:sha}
+
+\begin{theorem}\label{thm:aux}
+Both \(\Sha(F_0/\mathbb Q)\) and \(\Sha(F_1/\mathbb Q)\) vanish.
+For these two curves the full Birch and Swinnerton-Dyer coefficients
+are respectively \(\Omega_{F_0}\) and \(\Omega_{F_1}H(S)\).
+\end{theorem}
+\begin{proof}
+Fix either \(A=F_0,F_1\). We apply Matar and Nekovář
+\cite[Section~6.1 and Theorem~6.7(1)]{mn}, using the corrected
+text \cite{mncorr}. In this setting their theorem gives
+\(\Sha(A/K)[p^\infty]=0\) for an odd prime \(p\) if the
+\(G_{\mathbb Q}\)-module \(A[p]\) is irreducible over \(\mathbb F_p\)
+and \(Y_A\notin pA(K)\). The excluded pair
+\((\mathbb Q(\sqrt{-3}),3)\) does not arise. Section~\ref{sec:heegner}
+verified the splitting, ideal and parametrization conditions and
+used their basic Heegner point. The stable-line calculation in
+Lemma~\ref{lem:period} proves the required irreducibility for
+every odd \(p\), since twisting multiplies the matrices by scalars.
+The indices \(1,2\) in Proposition~\ref{prop:indices} are both
+prime to \(p\), so the point is indivisible by \(p\) in the full
+group over \(K\). Part (1) imposes no exclusion for \(p\mid7N_A\).
+In particular the argument covers \(3,7\) and \(389\).
+
+Restriction followed by corestriction is multiplication by \(2\).
+Restriction to \(K\) is therefore injective on the odd primary
+part of \(\Sha(A/\mathbb Q)\). Its \(2\)-primary part is zero
+by Proposition~\ref{prop:descent} and the Selmer exact sequence.
+Since the group is torsion, it vanishes. The coefficient identities
+now follow from the trivial rational torsion and Tamagawa products,
+Lemma~\ref{lem:central} and Proposition~\ref{prop:indices}.
+\end{proof}
+
+\section{The residual arithmetic factor}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm:main}]
+With trivial torsion and unit Tamagawa products the period identity
+\eqref{eq:periods} simplifies the relative factor to
+\[
+ \frac{B_E^{(0)} B_{F_0}^{(0)}}{(B_{F_1}^{(0)})^2}
+   =\frac{2\Omega_E\operatorname{Reg}(E)}
+                {\Omega_{F_0}H(S)^2}.
+\]
+Computing the ratios \(D_A=L^*(A)/B_A^{(0)}\) using the interval
+operations before rounding gives
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Quantity & Lower bound & Upper bound\\
+\midrule
+\(D_E\)&0.999097246&1.001053301\\
+\(D_{F_0}\)&0.999070793&1.000929720\\
+\(D_{F_1}\)&0.999058663&1.000930557\\
+\(D_E D_{F_0}/D_{F_1}^2\)&0.996313762&1.003873074\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last row is a direct interval check, made before using the
+arithmetic identities. Theorem~\ref{thm:aux} gives
+\(D_{F_0}=D_{F_1}=1\) exactly. Hence \(D=D_E\), and the first row
+gives the sharper enclosure \eqref{eq:comparison}.
+\end{proof}
+
+The remaining BSD assertion for the triple is precisely the finiteness
+of \(\Sha(E/\mathbb Q)\) together with
+\[
+ \frac{L''(E,1)}{2}
+   =\Omega_E\operatorname{Reg}(E)\,\#\Sha(E/\mathbb Q).
+\]
+Indeed the two auxiliary orders are one, so the complete relative
+identity would give \(D=\#\Sha(E/\mathbb Q)\). If that equality
+holds, the only possible integer in \eqref{eq:comparison} is one.
+The interval alone does not prove integrality. The two-descent
+eliminates the \(2\)-primary part, leaving the odd primary parts
+and the exact rank-two height identity outside this argument.
+
+\section{An area and a determinant in rank two}
+
+\subsection{The analytic area}
+
+For \(E=389\mathrm{a1}\) write \(c=2\pi/\sqrt{389}\). We write \(t\) for the argument of \(K_E\) and \(t_*=u_*\). With the sign of the parametrization chosen as in the following integral, the continuous elliptic logarithm of the vertical modular path based at the cusp is
+\[
+ \ell(t)=2\pi\int_{e^t/\sqrt{389}}^\infty f_E(iy)\,dy,
+ \qquad \ell'(t)=-cK_E(t).
+\]
+The moment \(M_0(E)=0\) gives \(\ell(0)=0\), and cusp decay gives \(\ell(\infty)=0\). The single change of sign of \(K_E\) makes \(\ell\) increase strictly up to its positive maximum at \(t_*\) and decrease strictly afterwards. The two reflected graphs \((u,v)=(t^2/2,\pm\ell(t))\) enclose a region of finite Euclidean area. Integrating its width, then integrating by parts, gives the exact identity
+\[
+ \mathcal A=\int_0^\infty 2\ell(\sqrt{2u})\,du
+ =2\int_0^\infty t\ell(t)\,dt
+ =cM_2(E)=\frac{L''(E,1)}2.
+\]
+The projected path on \(E(\mathbb R)\) retraces the same arc in reverse, since its lift goes from \(0\) to \(\ell(t_*)\) and back. In particular every integral \(\int F(\ell)\,dG(\ell)\) with smooth single-valued \(F,G\) cancels between the two branches. The positive area uses the coordinate \(u=t^2/2\) in addition to the projected elliptic point.
+
+\subsection{The arithmetic determinant}
+
+Use the rectangular Néron period lattice \(\Lambda=\omega\mathbb Z+i\beta\mathbb Z\), where \(\omega=\Omega_E/2\) and \(\beta>0\). Write \(z_R\) for the elliptic logarithm of a point \(R\). In the uniformization, \(x(z)=\wp_\Lambda(z)-1/3\) and \(2y(z)+1=\wp_\Lambda'(z)\). Let \(\sigma\) and \(\zeta\) be the Weierstrass functions for \(\Lambda\), with \(\sigma'(0)=1\) and \(\eta=\zeta(z+\omega)-\zeta(z)\). Define the normalized elliptic Green function by
+\[
+ g_\Lambda(z)=-2\log\left|\sigma(z)\exp\left(-\frac{\eta z^2}{2\omega}-\frac{\pi(\Im z)^2}{\omega\beta}\right)\right|.
+\]
+The real quasi-period \(\eta\) and the imaginary quasi-period
+\(i\beta\eta/\omega-2\pi i/\omega\) satisfy Legendre's relation.
+Substitution in the sigma translation laws shows that the modulus
+is periodic. See \cite{dlmf} for these laws and the sigma addition formula. The two correcting exponents are homogeneous of degree two under real scaling. The sigma duplication formula thus gives, away from poles and half-periods,
+\[
+ g_\Lambda(2z)=4g_\Lambda(z)-2\log|\wp_\Lambda'(z)|.
+\]
+Near the identity \(g_\Lambda(z)=-2\log|z|+o(1)\). This asymptotic fixes the additive constant.
+
+Write \(x(R)=X/Z(R)\) in lowest terms with \(Z=Z(R)>0\). The duplication polynomials in Section~\ref{sec:height} are primitive on rational point coordinates, and their denominator is \(Z^4(2y(R)+1)^2\). Hence \(Z(2R)=Z(R)^4(2y(R)+1)^2\). This cancels the logarithm in the Green duplication formula, so \(g_\Lambda(z_R)+\log Z(R)\) quadruples under doubling. Its difference from \(h(x(R))\) is bounded as \(R\) varies, because \(g_\Lambda(z)-\log\max(1,|x(z)|)\) extends continuously across the identity on the compact torus. Taking the doubling limit proves
+\[
+ H(R)=g_\Lambda(z_R)+\log Z(R)\qquad(R\ne O).
+\]
+For \(P=(0,0)\), \(Q=(1,0)\) and \(P+Q=(-2,-1)\), all three denominators are one. In particular the determinant in the BSD normalization is exactly
+\[
+ \operatorname{Reg}(E)=g_\Lambda(z_P)g_\Lambda(z_Q)
+ -\left(\frac{g_\Lambda(z_P+z_Q)-g_\Lambda(z_P)-g_\Lambda(z_Q)}2\right)^2.
+\]
+The primitive duplication denominator is what makes this a formula with only the three archimedean values for this basis.
+
+\subsection{The remaining comparison}
+
+The projected arc misses all three marked points in the determinant. The roots of \(x^3+x^2-2x+1/4\) lie in \((-2.1,-2)\), \((0,1/4)\), and \((3/4,1)\). Thus \(P\) and \(P+Q\) lie on the bounded oval, outside the identity component containing the arc. On the identity component, the shortest real-log distance from the origin to \(Q\) is
+\[
+ \int_1^\infty\frac{dx}{\sqrt{4x^3+4x^2-8x+1}}\ \ge\ \frac{1}{\sqrt2},
+\]
+using the bound \(4x^3+4x^2-8x+1\le8x^3\) for \(x\ge1\). The branch stops before reaching the largest root, halfway around the component. At the maximum of the arc, \(q_*=\exp(-ce^{t_*})<2/5\) by the reflected sign certificate. The Fourier expression for \(\ell(t_*)\), with \(a_1=1\), \(a_2=-2\) and \(|a_n|\le2n\), gives
+\[
+ 0<\ell(t_*)\le q_*-q_*^2+\frac{2q_*^3}{1-q_*}<\frac{34}{75}<\frac1{\sqrt2}.
+\]
+The missing relation is between \(\mathcal A/\Omega_E\) and this
+determinant, including the Tate--Shafarevich factor. We next sharpen
+the comparison independently of the Simpson quadrature.
+
+\subsection{A sharper enclosure via the trapezoidal rule}
+
+\begin{proposition}\label{prop:sharp}
+For the ratio \(D\) in Theorem~\ref{thm:main},
+\[
+ |D-1|<6\cdot10^{-17}.
+\]
+If \(D\) is rational and differs from one, its reduced denominator
+is at least \(16\,666\,666\,666\,666\,667\).
+\end{proposition}
+\begin{proof}
+Set \(G(z)=z^2K_E(z)\). This function is analytic on
+\(|\operatorname{Im}z|<\pi/2\) by the Fourier expansion and even by
+the Fricke relation. For \(z=x+iy\), \(x\ge0\), \(|y|\le1/2\),
+put \(v=e^x\). Since \(c_E\cos y\ge 7c_E/8>1/4\), the Fourier
+argument has modulus at most \(e^{-v/4}<4/5\). Using
+\(|a_n|\le2n\) and \(x^2+1/4\le2e^x\) gives
+\[
+ |G(z)|\le 100v^2e^{-v/4},\qquad
+ \int_{\mathbb R}|G(x+iy)|\,dx
+ \le 200\int_1^\infty v e^{-v/4}\,dv<3200.
+\]
+Shift the contour for the Fourier transform with kernel
+\(e^{-2\pi i x\xi}\) by \(-i\operatorname{sgn}(\xi)/2\).
+The uniform decay makes the vertical sides negligible and gives
+\(|\widehat G(\xi)|\le3200e^{-\pi|\xi|}\). Poisson summation at
+spacing \(1/20\) applies since \(G\) and its derivatives decay
+rapidly by the strip bound and Cauchy's estimates. Sum the geometric
+series at nonzero frequencies \(20j\) and divide by two, using
+\(G(0)=0\). The majorant decreases for \(x\ge6\), so the omitted
+nodes beyond \(6\) contribute at most
+\(100\int_{400}^\infty v e^{-v/4}\,dv=161600e^{-100}\).
+Consequently
+\[
+ \left|M_2(E)-\frac1{20}\sum_{k=1}^{120}G(k/20)\right|
+ \le\frac{3200}{e^{20\pi}-1}+161600e^{-100}.
+\]
+Use 200 Fourier terms per node with the same geometric tail as
+before, and multiply by \(c_E\) to obtain the area.
+
+For the roots \(a<b<d\) of the completed-square cubic, the period
+integral of Lemma~\ref{lem:period} gives
+\[
+ \Omega_E=\frac{2\pi}{\operatorname{AGM}(\sqrt{d-a},\sqrt{d-b})}.
+\]
+Indeed, the substitution \(t=\sqrt{d-b}\tan\theta\) in the
+integral over \(0<t<\infty\) gives the complete elliptic integral
+in Gauss's arithmetic--geometric mean formula \cite[Eq.~19.8.5]{dlmf}. Bisect the brackets
+\((-3,-1),(0,1/2),(3/4,1)\) 52 times, then use eight steps of
+arithmetic and geometric means as upper and lower bounds.
+
+To refine the heights take \(R=P,Q,P+Q\) and write
+\(x(2^kR)=X_k/Z_k\) in lowest terms with \(Z_k>0\). For \(k\ge1\)
+the point lies on the identity component, so \(x(2^kR)>3/4\).
+Put \(r_k=Z_k/X_k\). With the homogeneous polynomials of
+Section~\ref{sec:height} we have
+\[
+ X_{k+1}=X_k^4 U(1,r_k),\qquad
+ r_{k+1}=V(1,r_k)/U(1,r_k).
+\]
+Here \(1\le U(1,r_k)\le17(4/3)^4<54\). Thus the difference
+between \(\log X_k\) and the naive height stays bounded. Starting
+with \(X_1=U(x(R),1)\), telescope to get
+\[
+ H(R)=\frac{\log X_1}{4}
+ +\sum_{k=1}^{29}\frac{\log U(1,r_k)}{4^{k+1}}+\epsilon,
+ \qquad 0\le\epsilon\le\frac{\log54}{3\cdot4^{30}} .
+\]
+Intersect each reciprocal interval with \([0,4/3]\). Take four
+successive square roots before evaluating each logarithm and
+multiply the result by sixteen. For \(\pi\) use the 24- and
+25-term alternating sums in Machin's identity
+\(\pi=16\arctan(1/5)-4\arctan(1/239)\).
+The outward-rounded computation in the fourth script below gives
+\[
+ 0.9999999999999999577<D<1.0000000000000000598 .
+\]
+For \(D=a/b\ne1\) with \(b>0\), we have \(1/b\le|D-1|\).
+Hence \(b>10^{17}/6\), as claimed.
+\end{proof}
+
+\subsection{Arithmetic information at finite primes}
+The enclosure does not establish rationality, a denominator bound
+from above or finiteness of the Tate--Shafarevich group.
+
+Stein and Wuthrich \cite[Theorem~12.3]{sw} prove
+\(\Sha(E/\mathbb Q)[p]=0\) for \(p=2\) and every good ordinary
+prime below \(48859\) except \(16231\). Their first uncovered prime
+is \(107\). If the group is finite, its order is consequently one
+or at least \(107^2\), since the Cassels--Tate pairing gives a
+square order for elliptic curves \cite{ct}.
+
+For comparison, Castella and Hsieh \cite[Section~6, p.~26]{ch}
+give the anticyclotomic theta element for this curve over
+\(\mathbb Q(\sqrt{-2})\) at \(11\), beginning with
+\(10T^2+69T^3\) modulo \((121,T^4)\). One local calculation can be
+made in our basis. Direct counting gives \(\#E(\mathbb F_{11})=16\).
+Four doublings using the tangent slope
+\((3x^2+2x-2)/(2y+1)\) give, for \(t=-x/y\),
+\[
+ t([16]P)\equiv99,\qquad t([16]Q)\equiv66\pmod{121}.
+\]
+The formal logarithm for the minimal differential agrees with
+\(t\) modulo \(121\) on \(11\mathbb Z_{11}\), by integration of
+the integral power series for the differential. Dividing by
+\(16\cdot11\) gives residues \(4,10\) modulo \(11\) for
+\(\log_{11}(P)/11,\log_{11}(Q)/11\). Thus the kernel of this
+normalized logarithm on \(E(\mathbb Q)\otimes\mathbb Z_{11}\)
+has a generator reducing to \(10P-4Q\). This computation supplies
+no comparison between a derived \(11\)-adic height and the real
+determinant above.
+
+\input{green}
+\input{precision}
+\input{fields}
+\input{cyclic}
+\input{traces}
+
+\section{Reproducing the numerical bounds}\label{sec:replay}
+
+From the source archive's root run the following commands with
+standard Python 3 and assertions enabled.
+\begin{verbatim}
+python3 -E -B certificates/certificate.py
+python3 -E -B certificates/paper_v_descent_certificate.py
+python3 -E -B certificates/paper_v_certificate.py
+python3 -E -B certificates/paper_v_denominator_certificate.py
+python3 -E -B certificates/quadratic_certificate.py
+python3 -E -B certificates/paper_v_base_change_certificate.py
+python3 -E -B certificates/real_norm_certificate.py
+python3 -E -B certificates/comparison_389_integrality.py
+\end{verbatim}
+The first script supplies the Bernstein check for \(E\). Other
+curves in that script are separate tests. The second checks the
+cubic arithmetic, including the unit identities and exclusions
+modulo \(4\), and the saturation bounds on \(E\). The third computes the local counts, twist signs
+of the Fourier kernels, quadratures and heights. Its output label
+\emph{Paper V relative value} denotes \(R(1)\). The sign of the
+functional equation, the period integrality argument and the
+Selmer interpretation are mathematical inputs to the computation.
+The last two lines of the third script refer to \(B,C\) in
+Section~\ref{sec:extra}. The supplementary file
+\texttt{results/index-sieve.csv} lists every candidate and its
+residues for the index test. These are small integer substitutions
+in \(W\). The Heegner point theorems are used in the proof itself.
+The fourth script prints the interval for \(D\) in
+Proposition~\ref{prop:sharp} and checks its distance from one
+by rational arithmetic. The fifth checks the twist by \(-14\)
+and split primes in \(H\). The sixth isolates the winding integers,
+computes the norm in dimension 96 and counts the two reductions
+in \(F\). Its first output row lists coefficients of
+\(\Theta(1+T)\) through degree four for the representative of
+degree less than 97. The seventh recomputes the norm through the
+real resultant and prints \(M\). The eighth uses the two meshes of
+Section~\ref{sec:precision} and tests the sole possible integer
+for \(M^2D\). The archive also includes two supporting modules with
+their own control examples.
+
+For specificity, the coefficient recurrence starts from \(a_1=1\)
+and finite-field counts at primes. It uses multiplicativity at
+coprime indices and
+\(a_{p^k}=a_p a_{p^{k-1}}-p a_{p^{k-2}}\) at good primes for
+\(k\ge2\), dropping the second term at \(389\) for \(E\).
+Twists are then applied to this sequence. Except in the final high-precision calculation, interval endpoints are
+integers in units of \(10^{-30}\), with products rounded outwards.
+The first three scripts use \(3.1415926<\pi<3.1415927\) where needed. Square roots use
+integer square roots, and exponentials on nonnegative arguments
+are reduced by halving to \([0,1]\), enclosed using degree 24
+with upper tail \(2/25!\), then squared back. Logarithms reduce
+to \(1\le x\le2\). For \(z=(x-1)/(x+1)\), the series
+\(2\sum_{j\ge0}z^{2j+1}/(2j+1)\) through degree 23 leaves at
+most \(2z^{25}/(25(1-z^2))\). These conventions allow the
+enclosures to be checked without a table of special values,
+regulators or conjectural group orders.
+
+\subsection*{Use of generative AI and author responsibility}
+OpenAI's ChatGPT and Codex were used for mathematical exploration,
+proposing and drafting arguments, preparing the manuscript, writing
+and running verification code, and checking references. In this
+revision, AI agents also developed and cross-checked the Green
+function and trace arguments and the degree-97 calculations.
+The author is responsible for the mathematical claims, citations,
+code and final text. The scripts check finite computations.
+AI-assisted checks are internal and do not constitute external
+peer review or formal proof verification.
+
+\paragraph{Version history.}
+Version 0.3 extends
+\href{https://doi.org/10.5281/zenodo.25726519}{version 0.2}
+with Sections~\ref{sec:green}--\ref{sec:trace} and four additional
+verification scripts.
+
+\begin{thebibliography}{99}
+
+\bibitem{comparison}
+OpenAI.
+\href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/build/main.tex}{\emph{The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over \(\mathbb Q\)}}.
+Preprint, 25 December 2026, revision \texttt{0364b3e}.
+See the opening quotient in rank two, the common cubic-field
+descent and the calculations for the two twists.
+
+\bibitem{silverman}
+J.~H. Silverman. \emph{The Arithmetic of Elliptic Curves}.
+Second edition, Graduate Texts in Mathematics 106, Springer, 2009.
+
+\bibitem{twists}
+H. Iwaniec and E. Kowalski. \emph{Analytic Number Theory}.
+Colloquium Publications 53, American Mathematical Society, 2004,
+Proposition 14.20 and p.~538.
+
+\bibitem{mazur}
+B. Mazur. Rational isogenies of prime degree.
+\emph{Inventiones Mathematicae} 44 (1978), 129--162.
+
+\bibitem{manin}
+A. Agashe, K. Ribet and W. Stein, with an appendix by J. Cremona.
+\emph{The Manin constant}. \emph{Pure and Applied Mathematics Quarterly}
+2 (2006), 617--636.
+\href{https://wstein.org/papers/ars-manin/agashe-ribet-stein-the_manin_constant.pdf}{PDF, Theorem 2.6}.
+
+\bibitem{drinfeld}
+V.~G. Drinfeld. Two theorems on modular curves.
+\emph{Functional Analysis and Its Applications} 7 (1973), 155--156.
+
+\bibitem{modularity}
+C. Breuil, B. Conrad, F. Diamond and R. Taylor.
+On the modularity of elliptic curves over \(\mathbb Q\):
+wild 3-adic exercises. \emph{Journal of the American Mathematical
+Society} 14 (2001), 843--939.
+
+\bibitem{schaefer}
+E.~F. Schaefer. 2-descent on the Jacobians of hyperelliptic curves.
+\emph{Journal of Number Theory} 51 (1995), 219--232.
+
+\bibitem{gz}
+B.~H. Gross and D.~B. Zagier.
+Heegner points and derivatives of \(L\)-series.
+\emph{Inventiones Mathematicae} 84 (1986), 225--320.
+Chapter V, Theorem 2.1.
+
+\bibitem{bradshaw}
+R. Bradshaw and W. Stein.
+\href{https://wstein.org/papers/bs-heegner/bs-heegner.pdf}{\emph{Heegner points and the arithmetic of elliptic curves over ring class extensions}}.
+Equation (1) and Theorem 4.
+
+\bibitem{miller}
+R.~L. Miller.
+\href{https://arxiv.org/pdf/1010.2431}{\emph{Proving the Birch and Swinnerton-Dyer conjecture for specific elliptic curves of analytic rank zero and one}}.
+arXiv:1010.2431, Theorem 4.1.
+
+\bibitem{kolyvagin}
+V.~A. Kolyvagin.
+\href{https://www.wstein.org/papers/bib/kolyvagin-structure_of_sha.pdf}{On the structure of Shafarevich--Tate groups}.
+In \emph{Algebraic Geometry}, Lecture Notes in Mathematics 1479,
+Springer, 1991, 94--121. Theorem A.
+
+\bibitem{mn}
+A. Matar and J. Nekovář.
+\href{https://www.numdam.org/item/10.5802/jtnb.1091.pdf}{Kolyvagin's result on the vanishing of \(\Sha(E/K)[p^\infty]\) and its consequences for anticyclotomic Iwasawa theory}.
+\emph{Journal de Théorie des Nombres de Bordeaux} 31 (2019), 455--501.
+
+\bibitem{mncorr}
+A. Matar and J. Nekovář.
+\href{https://www.numdam.org/item/10.5802/jtnb.1172.pdf}{Correction to the preceding paper}.
+\emph{Journal de Théorie des Nombres de Bordeaux} 33 (2021), 627--628.
+See the \href{https://arxiv.org/pdf/1808.09544v2}{corrected text},
+Theorems 0.12(1) and 6.7(1).
+
+\bibitem{dlmf}
+NIST Digital Library of Mathematical Functions.
+\href{https://dlmf.nist.gov/19.8}{Section 19.8} on the arithmetic--geometric mean and
+\href{https://dlmf.nist.gov/23.2}{Section 23.2} and
+\href{https://dlmf.nist.gov/23.10}{Section 23.10}.
+
+\bibitem{sw}
+W. Stein and C. Wuthrich.
+\href{https://wstein.org/papers/mcom2649-iwasawa-alg.pdf}{Algorithms for the arithmetic of elliptic curves using Iwasawa theory}.
+\emph{Mathematics of Computation} 82 (2013), 1757--1792.
+
+\bibitem{ct}
+B. Poonen and M. Stoll.
+\href{https://arxiv.org/abs/math/9911267}{The Cassels--Tate pairing on polarized abelian varieties}.
+\emph{Annals of Mathematics} 150 (1999), 1109--1149.
+
+\bibitem{ch}
+F. Castella and M.-L. Hsieh.
+\href{https://arxiv.org/pdf/1809.09066v4}{On the non-vanishing of generalized Kato classes for elliptic curves of rank 2}.
+arXiv:1809.09066v4, Section~6.
+
+\bibitem{kato}
+K. Kato.
+\href{https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf}{\(p\)-adic Hodge theory and values of zeta functions of modular forms}.
+\emph{Astérisque} 295 (2004), 117--290, p.~235.
+
+\bibitem{dd}
+T. Dokchitser and V. Dokchitser.
+\href{https://annals.math.princeton.edu/wp-content/uploads/annals-v172-n1-p11-p.pdf}{On the Birch--Swinnerton-Dyer quotients modulo squares}.
+\emph{Annals of Mathematics} 172 (2010), 567--596.
+
+\bibitem{lmfdb}
+The LMFDB Collaboration.
+\href{https://www.lmfdb.org/EllipticCurve/Q/389/a/1}{Elliptic curve 389.a1 over \(\mathbb Q\)}.
+Modular degree and optimality.
+
+\bibitem{companion}
+A.~Teixeira Muñoz, \emph{Gaussian reconstruction of central orders and leading coefficients of elliptic L-function quotients}, OKHAM preprint v0.1 (2026).
+\href{https://doi.org/10.5281/zenodo.25726753}{doi:10.5281/zenodo.25726753}.
+\bibitem{okhamgeometry}
+A.~Teixeira Muñoz, \emph{A Geometric and Arithmetic Framework for Möbius Correlations and the Riemann Hypothesis}, v0.6, Zenodo (2026).
+\href{https://doi.org/10.5281/zenodo.25695067}{doi:10.5281/zenodo.25695067}.
+\bibitem{okhampendulum}
+A.~Teixeira Muñoz, \emph{Variable-Geometry Pendulums and the Riemann Hypothesis: From Octahedral Duality to a Uniform Scale-Energy Criterion}, v0.2, Zenodo (2026).
+\href{https://doi.org/10.5281/zenodo.25701847}{doi:10.5281/zenodo.25701847}.
+\end{thebibliography}

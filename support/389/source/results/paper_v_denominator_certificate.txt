@@ -1,0 +1,2 @@
+Normalized area in [0.999999999999999957782273967870, 1.000000000000000059785576899605]
+Lower bound for a reduced denominator if rational and unequal to one: 16,666,666,666,666,667

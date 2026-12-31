@@ -1,0 +1,405 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+1/108 Modelos
+2/108 ResponseLaw
+3/108 PacketResponse
+4/108 PolarizationTest
+5/108 FluxPairs
+6/108 Symmetry
+7/108 InternalClock
+8/108 Exchange
+9/108 Localization
+10/108 ActionCore
+11/108 RelSchrodinger
+12/108 Qubit
+13/108 SourceODE
+14/108 RelEinstein
+15/108 HilbertMatter
+16/108 GravityFlow
+17/108 Backreaction
+18/108 FreeCoefficients
+19/108 MaxwellXYZ
+20/108 Stress
+21/108 Radiation
+22/108 Geometry
+23/108 EinsteinFlow
+24/108 Sectors
+25/108 Rotate
+26/108 SectorQuantum
+27/108 CurvedMaxwell
+28/108 DynamicMaxwell
+29/108 LocalFields
+30/108 HilbertEM
+31/108 SectorStress
+32/108 Stationary
+33/108 TotalStress
+34/108 FreeBalance
+35/108 Principios.Records
+36/108 AnchorCore
+37/108 CoupledAnchor
+38/108 PhaseResponse
+39/108 FreePhase
+40/108 ScaleBalance
+41/108 ScaleData
+42/108 LocalScale
+43/108 Exterior
+44/108 NewtonClock
+45/108 NewtonBridge
+46/108 ActionDensity
+47/108 FieldCalibration
+48/108 CurvatureScale
+49/108 JointScale
+50/108 PhysicalSlope
+51/108 JointInverse
+52/108 CrossOrbit
+53/108 FluxClosure
+54/108 ClockSpacing
+55/108 StaticRoute
+56/108 JointTests
+57/108 Comparison
+58/108 StaticField
+59/108 ClockFlux
+60/108 FringeBridge
+61/108 ClockPower
+62/108 ClockCountermodels
+63/108 QuantumScale
+64/108 Forecast
+65/108 FieldBridge
+66/108 JointProtocol
+67/108 GainTest
+68/108 Periods
+69/108 TrialBridge
+70/108 RadialGravity
+71/108 ThreeRadii
+72/108 ResponseNetwork
+73/108 ClockSimilarity
+74/108 OperationalModels
+75/108 ResponseClosure
+76/108 ClockSelection
+77/108 GroupingInteraction
+78/108 BinaryWindow
+79/108 BranchTest
+80/108 CompositeLedger
+81/108 ExponentialSite
+82/108 ExponentialInteraction
+83/108 FieldComposition
+84/108 MathComparison
+85/108 NecessityAudit
+86/108 Contrast
+87/108 Principios.Representation
+88/108 Determinista
+89/108 Principios.Minimalidad
+90/108 ObservableTests
+91/108 RelojInterno
+92/108 Excursions
+93/108 Redshift
+94/108 Clock
+95/108 Balance
+96/108 Hopf
+97/108 Quantum
+98/108 Joint
+99/108 Foundations
+100/108 Protocol
+101/108 Transport
+102/108 Sphere
+103/108 Unified
+104/108 Source
+105/108 NetworkInteraction
+106/108 PhysicalTrials
+107/108 ReflectionCheck
+108/108 RelaxedMediator
+'ResponseLaw.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.finite_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.range_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.affine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseLaw.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.local_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.local_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.square_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.local_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.pair_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.power_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.direct_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.direct_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PacketResponse.direct_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.diagonal_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.diagonal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.equal_steps_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PolarizationTest.square_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.Reduced.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.Reduced.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.Reduced.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.Reduced.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.Reduced.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.Reduced.outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.fall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.End.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.response_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockFlux.lapse_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.quantum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.lossless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.symmetric_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockPower.nonlinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.operational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.step_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.clock_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.scale_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.redshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.direct_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.root_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.both_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.same_weak_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.affine_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.other_choices_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockCountermodels.distinct_ticks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.first_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.prospective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.residual_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TrialBridge.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.Vacuum.radial_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.Vacuum.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.profile_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.Vacuum.clock_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.Vacuum.log_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.Vacuum.acceleration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.shifted_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.shifted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.shifted_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.shifted_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadialGravity.shifted_not_vacuum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRadii.vacuum_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRadii.shifted_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRadii.vacuum_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRadii.shifted_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRadii.two_clocks_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeRadii.noise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseNetwork.Window.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseNetwork.Link.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseNetwork.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseNetwork.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseNetwork.sample_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseNetwork.disconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSimilarity.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSimilarity.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSimilarity.attraction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSimilarity.shift_breaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSimilarity.choice_matters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.operational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.linear_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.linear_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.quadratic_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.shared_first_tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.no_transfer_only_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.no_fixed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.same_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperationalModels.no_common_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.network_gravity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.network_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.equal_packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResponseClosure.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.redshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.power_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.mass_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.field_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.shell_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.shell_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.equal_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.finite_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockSelection.surface_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.grouping_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.cancel' depends on axioms: [propext]
+'GroupingInteraction.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.three_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.equal_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.clock_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GroupingInteraction.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.binary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.complementary_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.asymmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWindow.misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.local_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.zero_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.aliasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchTest.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.tick_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.run_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.run_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.associative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.order_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.commutative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.third_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.three_packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.not_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompositeLedger.no_square_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.not_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.not_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.at_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.continuous_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.parametric_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.parametric_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.stationary_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialSite.stationary_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.rate_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.pair_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.third_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.apparent_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentialInteraction.four_readings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.eliminated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.no_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.reciprocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.conservative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.increment_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.symmetric_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.boundary_solve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.fixed_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.fixed_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldComposition.moving_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.same_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.relative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathComparison.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.derivative_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.pairs_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.fitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.square_without_calibration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.square_without_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.pairs_without_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.calibrated_without_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.stopped_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NecessityAudit.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.arbitrary_background' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.total_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.rate_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.packets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NetworkInteraction.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.transfer_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.prediction_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.common_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.synthetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhysicalTrials.rate_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionCheck.even_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionCheck.record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionCheck.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionCheck.extra_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReflectionCheck.nonidentification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.fixed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.square_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.unique_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.calibrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.weight_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.third_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.unit_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelaxedMediator.not_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 27 modules, 81 prerequisite modules, 295 public theorems audited together

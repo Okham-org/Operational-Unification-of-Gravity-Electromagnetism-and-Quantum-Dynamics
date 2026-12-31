@@ -1,10 +1,10 @@
 # Operational Unification of Gravity, Electromagnetism and Quantum Dynamics
 
-**[On the Relational Foundations of Physical Reality](On_the_Relational_Foundations_of_Physical_Reality_v0.23_Public.pdf)**
+**[On the Relational Foundations of Physical Reality](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf)**
 
-[Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Preprint 0.23 · 31 December 2026 · 293 pages · Not peer reviewed
+[Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Preprint 0.25 · 31 December 2026 · 321 pages · Not peer reviewed
 
-[Read the PDF](https://zenodo.org/records/25843931/files/On_the_Relational_Foundations_of_Physical_Reality_v0.23_Public.pdf) · [Download the source ZIP](https://zenodo.org/records/25843931/files/On_the_Relational_Foundations_of_Physical_Reality_v0.23_Public_Sources.zip) · [Browse the sources](source/) · [Reproduction guide](source/README.md) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25843931)
+[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [BSD supplement](supplements/bsd-independent/README.md)
 
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
@@ -14,28 +14,45 @@ The paper follows this prediction from the source to the detector. It also exami
 
 For the radiation profile studied in §16.27, the clock rate is proportional to the square root of the radius. Compare paths at radii *r* and 4*r* with paths at *r* and 9*r*. The differences in clock rate are in the ratio 1 to 2. With the same balanced clock, the predicted spacing between successive zeros of fringe visibility is therefore **twice as large for the first pair** as the dwell time varies. The test assumes the specified profile over the radii sampled. The joint experiment remains a proposal.
 
+For a smaller download, the [field and clock tests](Joint_Field_and_Clock_Test_v0.24_Public.zip) and [source response and comparisons](Source_Response_and_Comparisons_v0.25_Public.zip) can each be replayed separately.
+
 ## Find a result
 
-Pages 1–4 map the argument. Section 21.3 (pp. 255–261) brings together twelve results, their assumptions and ways to test them.
+Pages 1–5 map the argument. Sections 21.3–21.3.8 (starting on p. 272) collect fourteen conditional results and their proposed tests.
 
 | Question | Paper | Code and evidence |
 | --- | --- | --- |
+| What fixes the power of the clock rate? | §§16.10.3–16.10.10 | [Response theorem and counterexamples](source/response/README.md) |
+| Could a field and spin experiment predict a clock reading? | §§17.36–17.36.3, 19.3.2–19.3.5, F.1–F.2 | [Field and clock comparison](source/joint/README.md) |
+| Can a mixed phase identify a gravitational mediator? | F.3 | [Pure state criterion](source/response/BranchTest.lean) |
+| How do arithmetic comparisons constrain a scale? | B.1.1–B.1.3 | [Regulator](source/response/MathComparison.lean) · [Finite reflection test](source/response/ReflectionCheck.lean) |
 | How do curvature and relative clock rates constrain the interference signal? | §§16.27, 17.4–17.8 | [Curvature](source/extension/CurvatureFamily.md) · [Interference](source/interference/README.md) |
 | What would a measurement of Newton’s constant require? | §§17.32.1, 17.35 | [Calibration](source/normalization/README.md) · [Precision](source/precision/README.md) |
 | When does energy conservation determine how a transfer is shared? | §§6.6–6.8, 17.3 | [Rational systems and controls](source/exchange/README.md) |
 | Which optical and thermal measurements distinguish competing models? | §18.13 | [Transmission](source/optical/README.md) · [Thermal scales](source/thermal/README.md) |
 | When do trial counts and incident energy scale as ℓ⁻⁴ and ℓ⁻³? | §18.9 | [Resolution assumptions and limits](source/planck/README.md) |
 
+## Independent check of the conductor-389 example
+
+The [new mathematical supplement](supplements/bsd-independent/README.md) extends Appendix B.1. It accompanies the PDF and has its own [ZIP](BSD_389_Independent_Checks.zip). It asks which parts of the Birch–Swinnerton-Dyer formula one can recover from the same operational laws.
+
+The [Lean certificate](supplements/bsd-independent/Manin389.lean) eliminates the central symbol using 370 Manin and Hecke relations. The standard modular interpretation gives the central zero without using the arithmetic rank or the period. A reflected Mellin integral and a separate height and period calculation for 389.a1 give
+
+$$
+\left|\frac{L''(E,1)}{2\Omega_E\operatorname{Reg}(E)}-1\right| < 3\times10^{-132}.
+$$
+
+The [computed intervals](supplements/bsd-independent/comparison.txt) enter Lean as explicit hypotheses. This test omits the order of the Tate–Shafarevich group. The exact equality, the group order and the general conjecture remain outside the result. See the [earlier study](support/389/OKHAM_Conductor_389_v0.3.pdf) and its [ten certificates](support/389/source/README.md) for the descent and the numerical methods.
+
 ## Run a first check
 
-The [PDF](On_the_Relational_Foundations_of_Physical_Reality_v0.23_Public.pdf) and [ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.23_Public_Sources.zip) match the Zenodo deposit. The [source directory](source/) contains the extracted ZIP. Use either the checkout or the ZIP. No OKHAM installation or account is required.
-
-On Linux with Git and Python 3, run the following. The interference check uses only the Python standard library.
+The [source directory](source/) matches the main 0.25 source archive. The additional BSD study has a separate manifest. The quick checks below need Git and the Python standard library. The numerical and formal tests run without OKHAM services.
 
 ```sh
-git clone --branch v0.23 --single-branch https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics.git foundations
+git clone --branch main --single-branch https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics.git foundations
 cd foundations
 sha256sum --quiet -c SHA256SUMS
+(cd supplements/bsd-independent && sha256sum --quiet -c SHA256SUMS && python3 -E -B manin.py && python3 -E -B compare.py)
 cd source
 sha256sum --quiet -c SHA256SUMS
 python3 -B interference/checks.py
@@ -45,7 +62,7 @@ The last line should read `PASS 8 independent synthetic comparisons`. See the [e
 
 ## Reproduce the numerical results
 
-Stay in `source/`. If you downloaded the Zenodo ZIP instead, extract it into an empty directory and start there. Use Python 3.12 and the pinned dependencies. Installation requires access to the packages. The checks then run offline.
+Stay in `source/`. If you downloaded the main 0.25 ZIP instead, extract it into an empty directory and start there. Use Python 3.12 and the pinned dependencies. Installation requires access to the packages. The checks then run offline.
 
 ```sh
 python3.12 -m venv ../foundations-env
@@ -54,13 +71,13 @@ python3 -m pip install -r requirements.txt
 python3 -B reproduce.py
 ```
 
-Expect **42 successful commands**. The rational solver checks 711 systems across eight studies. Of these, 304 have a fixed value for the quantity tested, 398 leave it free and 9 have inconsistent constraints. The driver also checks numerical examples and selected proof records. It reports any use of its floating-point tolerance.
+Expect **48 successful commands**. The rational solver checks 711 systems across eight studies. Of these, 304 have a fixed value for the quantity tested, 398 leave it free and 9 have inconsistent constraints. The driver also checks numerical examples and selected proof records. It reports any use of its floating-point tolerance.
 
 For a fresh build of the [Lean proofs](source/README.md#check-the-formal-results) or the [paper](source/README.md#build-the-paper), follow the separate instructions. The particle study supplies aggregate results only. Its original trajectories and simulator are outside this supplement.
 
 ## Cite and review
 
-Cite [the versioned preprint](https://doi.org/10.5281/zenodo.25843931) using [CITATION.cff](CITATION.cff). To report a discrepancy, please include the section, input, command, software versions and observed output in a [GitHub issue](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/issues).
+Cite edition 0.25 with this commit and [CITATION.cff](CITATION.cff). The [Zenodo deposit of 0.23](https://doi.org/10.5281/zenodo.25843931) corresponds to the [earlier snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/701cac3067d43693da63e156c287d686852d0671). The companion [conductor-389 paper](https://doi.org/10.5281/zenodo.25727719) has its own DOI. To report a discrepancy, please include the section, input, command, software versions and observed output in a [GitHub issue](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/issues).
 
 OKHAM contributed symbolic calculations and model comparisons. OpenAI Codex assisted with analysis, literature review, formalization, numerical checks and preparation. The author retains responsibility for the content.
 
