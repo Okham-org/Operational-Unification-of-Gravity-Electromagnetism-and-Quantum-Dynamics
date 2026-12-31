@@ -4,7 +4,7 @@
 
 [Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Preprint 0.25 · 31 December 2026 · 321 pages · Not peer reviewed
 
-[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [BSD supplement](supplements/bsd-independent/README.md)
+[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
@@ -15,6 +15,18 @@ The paper follows this prediction from the source to the detector. It also exami
 For the radiation profile studied in §16.27, the clock rate is proportional to the square root of the radius. Compare paths at radii *r* and 4*r* with paths at *r* and 9*r*. The differences in clock rate are in the ratio 1 to 2. With the same balanced clock, the predicted spacing between successive zeros of fringe visibility is therefore **twice as large for the first pair** as the dwell time varies. The test assumes the specified profile over the radii sampled. The joint experiment remains a proposal.
 
 For a smaller download, the [field and clock tests](Joint_Field_and_Clock_Test_v0.24_Public.zip) and [source response and comparisons](Source_Response_and_Comparisons_v0.25_Public.zip) can each be replayed separately.
+
+## Three estimates of one coupling
+
+The [equation plate](supplements/equations/equations-v5.png) follows the field and the stationary clocks to a common comparison. A third route uses the change in the cost of loading a source at fixed radius. Under the source and exterior matching assumptions of §19.3.4, the source and clock expressions agree. Their agreement with the field estimate remains an experimental question.
+
+$$
+\frac{G_\Phi}{c^4}
+\overset{?}{=}-R_s\frac{C_0(a_1,a_2)}{a_1 a_2}
+\overset{?}{=}\frac{r_A(\zeta_2-\zeta_1)}{\Delta E_\infty}.
+$$
+
+[Vector PDF](supplements/equations/equations-v5.pdf) · [Assumptions and Lean proofs](supplements/equations/README.md) · [Link to the withheld clock reading](supplements/equations/PlateLink.lean)
 
 ## Find a result
 
@@ -34,7 +46,7 @@ Pages 1–5 map the argument. Sections 21.3–21.3.8 (starting on p. 272) collec
 
 ## Independent check of the conductor-389 example
 
-The [new mathematical supplement](supplements/bsd-independent/README.md) extends Appendix B.1. It accompanies the PDF and has its own [ZIP](BSD_389_Independent_Checks.zip). It asks which parts of the Birch–Swinnerton-Dyer formula one can recover from the same operational laws.
+The [first mathematical supplement](supplements/bsd-independent/README.md) extends Appendix B.1. It accompanies the PDF and has its own [ZIP](BSD_389_Independent_Checks.zip). It asks which parts of the Birch–Swinnerton-Dyer formula one can recover from the same operational laws.
 
 The [Lean certificate](supplements/bsd-independent/Manin389.lean) eliminates the central symbol using 370 Manin and Hecke relations. The standard modular interpretation gives the central zero without using the arithmetic rank or the period. A reflected Mellin integral and a separate height and period calculation for 389.a1 give
 
@@ -44,15 +56,23 @@ $$
 
 The [computed intervals](supplements/bsd-independent/comparison.txt) enter Lean as explicit hypotheses. This test omits the order of the Tate–Shafarevich group. The exact equality, the group order and the general conjecture remain outside the result. See the [earlier study](support/389/OKHAM_Conductor_389_v0.3.pdf) and its [ten certificates](support/389/source/README.md) for the descent and the numerical methods.
 
+### Exact comparison and the Tate–Shafarevich group
+
+The [follow-up supplement](supplements/bsd-exactness/README.md) separates two remaining tasks. The exact coefficient requires control of an infinite sequence of Green approximations in the proposed test. The vanishing argument requires uniform bounds for Selmer groups. The [joint Lean theorem](supplements/bsd-exactness/JointCriterion.lean) gives conditional equivalences, leaving both universal conditions to be proved. The [torsion calculation](supplements/bsd-exactness/TorsionProbes.lean) also explains why a real reading with background-independent mixed differences cannot distinguish a torsion shift.
+
+[Download the reproducible ZIP](BSD_389_Exactness_and_Sha.zip) · [Audit of 86 new theorems and 52 prerequisites](supplements/bsd-exactness/verification.txt)
+
 ## Run a first check
 
-The [source directory](source/) matches the main 0.25 source archive. The additional BSD study has a separate manifest. The quick checks below need Git and the Python standard library. The numerical and formal tests run without OKHAM services.
+The [source directory](source/) matches the main 0.25 source archive. Each supplement has its own manifest. The quick checks below need Git and the Python standard library. The numerical and formal tests run without OKHAM services.
 
 ```sh
 git clone --branch main --single-branch https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics.git foundations
 cd foundations
 sha256sum --quiet -c SHA256SUMS
 (cd supplements/bsd-independent && sha256sum --quiet -c SHA256SUMS && python3 -E -B manin.py && python3 -E -B compare.py)
+(cd supplements/bsd-exactness && sha256sum --quiet -c SHA256SUMS)
+(cd supplements/equations && sha256sum --quiet -c SHA256SUMS)
 cd source
 sha256sum --quiet -c SHA256SUMS
 python3 -B interference/checks.py

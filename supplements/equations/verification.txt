@@ -1,0 +1,100 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checked FluxPairs
+Checked Symmetry
+Checked InternalClock
+Checked Exchange
+Checked Localization
+Checked ActionCore
+Checked RelSchrodinger
+Checked Qubit
+Checked SourceODE
+Checked RelEinstein
+Checked HilbertMatter
+Checked GravityFlow
+Checked Backreaction
+Checked FreeCoefficients
+Checked MaxwellXYZ
+Checked Stress
+Checked Radiation
+Checked Geometry
+Checked EinsteinFlow
+Checked Sectors
+Checked Rotate
+Checked SectorQuantum
+Checked CurvedMaxwell
+Checked DynamicMaxwell
+Checked LocalFields
+Checked HilbertEM
+Checked SectorStress
+Checked Stationary
+Checked TotalStress
+Checked FreeBalance
+Checked Principios.Records
+Checked Modelos
+Checked AnchorCore
+Checked CoupledAnchor
+Checked PhaseResponse
+Checked FreePhase
+Checked ScaleBalance
+Checked ScaleData
+Checked LocalScale
+Checked Exterior
+Checked NewtonClock
+Checked NewtonBridge
+Checked ActionDensity
+Checked FieldCalibration
+Checked CurvatureScale
+Checked JointScale
+Checked PhysicalSlope
+Checked JointInverse
+Checked CrossOrbit
+Checked FluxClosure
+Checked ClockSpacing
+Checked StaticRoute
+Checked JointTests
+Checked Comparison
+Checked QuantumScale
+Checked FringeBridge
+Checked Forecast
+Checked FieldBridge
+Checked StaticField
+Checked JointProtocol
+Checked GainTest
+Checked Periods
+Checked PlateAudit
+Checked CompactProbe
+Checked PhaseResolution
+Checked PlanckWindow
+Checked PlatePlanck
+Checked PlateSource
+Checked PlateLink
+'PlateAudit.K_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.Z_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.Gphi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.Gclock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.shared_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.predicted_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.first_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateAudit.flux_independent_visibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plate.planck_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plate.probe_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.quadratic_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.matched_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.mass_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.pair_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.pair_SI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.test_SI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.scale_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.scale_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.scale_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.three_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.source_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateSource.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateLink.recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateLink.same_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateLink.identifiability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateLink.withheld' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlateLink.violet' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 69 modules, 29 plate theorems.

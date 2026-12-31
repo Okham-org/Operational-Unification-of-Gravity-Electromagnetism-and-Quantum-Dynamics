@@ -1,0 +1,192 @@
+% Preprint 0.25. Three estimates from two physical preparations.
+% Compile with Tectonic (or XeLaTeX), then render the single PDF page at 144 dpi.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=2000bp,paperheight=3380bp,margin=0bp,noheadfoot]{geometry}
+\usepackage{fontspec,amsmath,amssymb,xcolor,graphicx}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Three estimates of the gravitational coupling — flux, source preparation and clocks},pdfsubject={On the Relational Foundations of Physical Reality, preprint 0.25. Sections 16.10.5, 17.36, 18.9.5 and 19.3.4.},pdfauthor={Alejandro Teixeira Muñoz}}
+\setmainfont{Liberation Serif}
+\setsansfont{Noto Sans Display}
+\definecolor{bg}{HTML}{0B111B}
+\definecolor{ink}{HTML}{F1F4F7}
+\definecolor{lag}{HTML}{70E1D2}
+\definecolor{flux}{HTML}{FFCB7B}
+\definecolor{clock}{HTML}{C8B3FF}
+\definecolor{small}{HTML}{B9C9D8}
+\pagecolor{bg}\color{ink}
+\pagestyle{empty}\setlength\parindent{0pt}
+\setlength\topskip{0pt}
+\setlength{\unitlength}{1bp}
+\newcommand{\aqua}[1]{\textcolor{lag}{#1}}
+\newcommand{\gold}[1]{\textcolor{flux}{#1}}
+\newcommand{\vio}[1]{\textcolor{clock}{#1}}
+\newcommand{\dtau}{\aqua{\Delta\tau}}
+\newcommand{\flux}{\gold{\Phi_B}}
+\newcommand{\rr}{\aqua{N}}
+\newcommand{\om}{\vio{\omega}}
+% Fixed-size captions throughout the plate.
+\newcommand{\subt}[1]{\text{\makebox[0pt][c]{\normalsize\sffamily\scalebox{\capheight}{#1}}}}
+\newcommand{\partphase}[3]{\textcolor{#1}{\underbrace{\vphantom{\dfrac{1+e^{-i\omega\Delta\tau}}{2}}#2}_{\text{\sffamily\scalebox{0.78}{#3}}}}}
+\newcommand{\labelmath}[1]{\textcolor{small}{\subt{#1}}}
+\newcommand{\testeq}{\mathrel{\overset{?}{=}}}
+\newcommand{\pair}[1]{\gold{\vec\Phi_{#1}}}
+\newcommand{\nv}[1]{\gold{\mathbf n_{#1}}}
+\newcommand{\kp}{\gold{\mathcal K_\Phi}}
+\newcommand{\kc}{\aqua{\mathcal K_{\rm clock}}}
+\newcommand{\zp}{\aqua{Z_{\rm pred}}}
+\newcommand{\piv}[1]{\vio{\Pi_{#1}}}
+\newcommand{\resp}{\vio{\chi}}
+\newcommand{\ep}{\ell_\perp}
+\newcommand{\hp}{h_{\rm P}}
+\newcommand{\de}{\Delta E_\infty}
+\newcommand{\di}{d_\infty}
+
+\newsavebox{\naturalbox}
+\newsavebox{\finalbox}
+\ExplSyntaxOn
+\newcommand{\captionratio}[1]{\fp_eval:n{round(2.255*\dim_to_fp:n{\wd\naturalbox}/\dim_to_fp:n{#1bp},4)}}
+\ExplSyntaxOff
+\newcommand{\At}[4]{\begingroup
+  \def\capheight{0.65}
+  \sbox{\naturalbox}{$\displaystyle #4$}%
+  \edef\capheight{\captionratio{#3}}%
+  \sbox{\finalbox}{\resizebox{#3bp}{!}{$\displaystyle #4$}}%
+  \typeout{BOUNDS #1 #2 #3 \the\dimexpr\ht\finalbox+\dp\finalbox\relax}%
+  \put(#1,-#2){\makebox(0,0){\usebox{\finalbox}}}%
+\endgroup}
+\newcommand{\Lhs}[3]{\At{510}{#1}{#2}{#3}}
+\newcommand{\Rhs}[3]{\At{1490}{#1}{#2}{#3}}
+\newcommand{\Mid}[3]{\At{1000}{#1}{#2}{#3}}
+\newcommand{\Caption}[5]{\put(#1,-#2){\makebox(0,0){\sffamily\fontsize{#3bp}{#3bp}\selectfont\textcolor{#4}{#5}}}}
+\newcommand{\gp}{\gold{G_\Phi}}
+\newcommand{\gc}{\aqua{G_{\rm clock}}}
+\newcommand{\sa}{\vio{s_i}}
+\newcommand{\zz}[1]{\aqua{\zeta_{#1}}}
+\newcommand{\rate}[1]{\aqua{N_{#1}}}
+\newcommand{\lp}{\aqua{\ell_{\rm P}}}
+\begin{document}
+\noindent\begin{picture}(2000,0)
+% A. Expansion. The first comparison checks two extra calibrations for this source.
+\Caption{510}{69}{43}{flux}{Expanding field}
+\Lhs{198}{785}{
+ \underbrace{3c^2L^2=8\pi G\rho_{\rm tot}}_{\labelmath{Flat FLRW, 12 sectors, $\Lambda=0$}}
+ \qquad 8\pi G I=c^2\resp}
+\Lhs{337}{627}{2u_B=I c^2 k^2 \qquad I c a_*=\hbar k^2}
+\Lhs{447}{810}{
+ C_R=\frac{dR_{\rm SI}}{dy}\qquad
+ U=-\frac12\frac{du}{dy}\qquad
+ W_y=\frac{d\sigma_{\rm mat}}{dy}}
+\Lhs{644}{670}{
+ \underbrace{\frac{c^2\resp}{8\pi}\sqrt{\frac{c^3a_*}{2\hbar u_B}}}_{\labelmath{Field and action}}
+ \quad\testeq\quad
+ \underbrace{\vphantom{\frac{c^2\chi}{8\pi}\sqrt{\frac{c^3a_*}{2\hbar u_B}}}\frac{c^4 C_R}{192\pi\,U W_y}}_{\labelmath{Curvature and work, $UW_y\ne0$}}}
+\Lhs{885}{740}{
+ \underbrace{\pair j=\ep(\mathbf A_{j+1}-\mathbf A_j)}_{\labelmath{Flux pairs on adjacent strips}}
+ \qquad \|\pair 0\|>0}
+\Lhs{1101}{429}{
+ \underbrace{\resp=\frac{(\ddot u/\dot u-\ddot z/\dot z)^2}{2(\dot y^2-\ddot x)}}_{\labelmath{Synchronized flux and spin, $\dot u\,\dot z\,\dot y\ne0$, $\dot y^2>\ddot x$}}}
+\Lhs{1282}{706}{
+ D_\Phi=\|\pair0\|^2
+ \qquad J_\Phi=\|\pair1-\pair0\|^2}
+\Lhs{1450}{750}{
+ \underbrace{I=\varepsilon_0 A_*^2=
+ \frac{\varepsilon_0 D_\Phi^2}{\ep^2 J_\Phi}}_{\labelmath{One resolved helical mode}}
+ \quad\Rightarrow\quad\underbrace{\vphantom{\frac{\varepsilon_0D_\Phi^2}{\ep^2 J_\Phi}}\gp=\frac{c^2\resp}{8\pi I}}_{\labelmath{Field estimate}}}
+% B. General static rate relation followed by a balanced interferometer.
+\Caption{1490}{69}{43}{lag}{Stationary clocks}
+\Rhs{208}{786}{
+ \kappa=\frac{8\pi G}{c^4}\qquad
+ \underbrace{\frac{\Delta_\gamma\rr}{\rr}=
+ \frac{\kappa}{2}\bigl(\rho+\textstyle\sum_i p_i\bigr)-\Lambda}_{\labelmath{Static Einstein gravity}}}
+\Rhs{385}{773}{
+ \underbrace{\vphantom{\frac{F_{\rm support}(0)}{m}}a^{\rm rel}=-c^2\partial_h\log\rr}_{\labelmath{Free fall at release}}
+ \qquad \underbrace{\aqua{g}=-a^{\rm rel}(0)=\frac{F_{\rm support}(0)}{m}}_{\labelmath{Support at $h=0$, $N(0)=1$}}}
+\Rhs{514}{778}{
+ d\tau=\rr\,dt \quad
+ \dtau=T(\rate B-\rate A)
+ \ \overset{\textcolor{small}{\text{\sffamily\scriptsize local, $N_A=1$}}}{\simeq}\
+ \frac{\aqua{g}\,\Delta h\,T}{c^2}}
+\Rhs{617}{588}{
+ \flux=\int_{\Sigma}\mathbf B\cdot d\mathbf S
+ \qquad E_1-E_0=\hbar\om}
+\Rhs{722}{851}{
+ \Delta S_n=-E_n\dtau+q\flux
+ \quad\Rightarrow\quad F=\frac{e^{i\Delta S_0/\hbar}+e^{i\Delta S_1/\hbar}}{2}}
+\Rhs{895}{847}{
+ F=
+ \partphase{lag}{e^{-iE_0\Delta\tau/\hbar}}{Proper time}
+ \;\partphase{flux}{e^{iq\Phi_B/\hbar}}{Magnetic flux}
+ \;\partphase{clock}{\frac{1+e^{-i\omega\Delta\tau}}{2}}{Quantum clock}}
+\Rhs{1108}{839}{
+ \underbrace{\vphantom{\left|\cos\frac{\omega\Delta\tau}{2}\right|}P_+(\beta)=\frac{1+\operatorname{Re}(e^{i\beta}F)}{2}}_{\labelmath{Balanced two-level probe}}
+ \qquad \underbrace{\mathcal V=|F|=\left|\cos\frac{\om\,\dtau}{2}\right|}_{\labelmath{Fringe visibility}}}
+\Rhs{1278}{865}{
+ \underbrace{\piv i=\frac{\om\,\sa}{2\pi}\,,\quad T_A=\rate A\,T}_{\labelmath{$s_i$ between consecutive zeros of $\mathcal V(T_A)$}}
+ \quad R_i=\frac{\rate{B,i}}{\rate{A,i}}=1+\frac{1}{\piv i}
+ \quad b=\frac{r_B}{r_A}}
+\Rhs{1457}{795}{
+ \underbrace{\zz i=\frac{\mu_i}{r_A}=\frac{b(R_i^2-1)}{2(b R_i^2-1)}}_{\labelmath{Schwarzschild compactness}}
+ \quad \underbrace{\vphantom{\frac{b(R_i^2-1)}{2(b R_i^2-1)}}0<2\mu_i<r_A<r_B}_{\labelmath{Fixed radii, $\Lambda=0$}}}
+% Third measurement on the stationary source. U_s avoids the spin
+% derivative U, w avoids electric charge q, and a_1,a_2 avoid r_B/r_A.
+\Caption{1000}{1644}{43}{clock}{Source preparation}
+\Mid{1770}{1750}{
+ \underbrace{\vphantom{\frac12}U_s'(w)=N_s(w)>0}_{\labelmath{Marginal calibration}}
+ \qquad
+ \underbrace{\vphantom{\frac12}C_w(a_1,a_2)=
+ U_s(w+a_1+a_2)-U_s(w+a_1)-U_s(w+a_2)+U_s(w)}_{\labelmath{Interaction cost for two positive energy inputs}}
+ \quad
+ \underbrace{\vphantom{\frac12}C_w=C_0}_{\labelmath{All allowed loads}}}
+\Mid{1960}{1760}{
+ \underbrace{\vio{k_s}=\frac{C_0(a_1,a_2)}{a_1 a_2}}_{\labelmath{Pair coefficient}}
+ \quad\Longrightarrow\quad
+ \underbrace{\Delta (N_s^2)=2\vio{k_s}\,\Delta U_s}_{\labelmath{Squared clock rate at the source}}
+ \qquad
+ \underbrace{N_s^2=1-\frac{2\mu}{R_s}}_{\labelmath{Fixed surface radius $R_s$}}
+ \quad\Longrightarrow\quad
+ \underbrace{\Delta\mu=\vio{K_{\rm pair}}\Delta U_s}_{\labelmath{$K_{\rm pair}=-R_s k_s$}}}
+\At{1000}{2120}{235}{\text{\sffamily One shared $G$?}}
+\At{645}{2120}{47}{\gold{\searrow}}
+\At{1355}{2120}{47}{\aqua{\swarrow}}
+\Mid{2305}{1810}{
+ \underbrace{\frac{\resp\,\ep^2}{8\pi\varepsilon_0 c^2}
+ \frac{\|\pair1-\pair0\|^2}{\|\pair0\|^4}
+ =\frac{\gp}{c^4}}_{\labelmath{Flux and spin}}
+ \;\testeq\;
+ \underbrace{\vphantom{\frac{\|\pair1-\pair0\|^2}{\|\pair0\|^4}}
+ \vio{K_{\rm pair}}=-R_s\frac{C_0(a_1,a_2)}{a_1 a_2}}_{\labelmath{Source preparation}}
+ \;\testeq\;
+ \underbrace{\vphantom{\frac{\|\pair1-\pair0\|^2}{\|\pair0\|^4}}
+ \frac{\gc}{c^4}=\frac{r_A(\zz2-\zz1)}{\de}}_{\labelmath{Clocks, independent $\Delta U_s=\de\ne0$}}}
+% Nondimensionalization and the conventional Planck scale, for positive G.
+% Here d indexes the probe design of Section 18.9.5. Its f, b and kappa
+% are distinct from the ordinary reference, the radius ratio and Einstein coefficient.
+\Mid{2580}{1795}{
+ \underbrace{\lp=\sqrt{\frac{\hbar G}{c^3}}}_{\labelmath{Planck length, $G>0$}}
+ \qquad
+ \underbrace{\vphantom{\sqrt{\frac{\hbar G}{c^3}}}\mathcal K(G)=\frac{\hp f_*^2}{c^5}G
+ =2\pi\left(\frac{\lp f_*}{c}\right)^2}_{\labelmath{Shared reference frequency $f_*>0$}}
+ \qquad
+ \underbrace{\vphantom{\sqrt{\frac{\hbar G}{c^3}}}\ell>\ell_*=\lp\sqrt{\frac{2 f_d\arccos(1-2p_d)}{b_d\kappa_d}}}_{\labelmath{Single-probe bound for design $d$}}}
+\Mid{2785}{1610}{
+ \nv j=\frac{2e\pair j}{\hp}\qquad
+ \eta_\perp=\frac{\ep f_*}{c}\qquad
+ \hp=2\pi\hbar\qquad \mathcal K_X=\mathcal K(G_X)\qquad
+ \eta_A=\frac{r_A f_*}{c}\qquad
+ \di=\frac{\de}{\hp f_*}}
+\Mid{2950}{1725}{
+ \frac{\alpha_{\rm em}\resp\,\eta_\perp^2}{\pi}
+ \frac{\|\nv1-\nv0\|^2}{\|\nv0\|^4}
+ \;=\;\kp \;\testeq\; \vio{\mathcal K_{\rm pair}}=\frac{\hp f_*^2}{c}\,\vio{K_{\rm pair}} \;\testeq\; \kc\;=\;
+ \frac{\eta_A}{\di}(\zz2-\zz1)}
+% The forecast only uses the first scan. The withheld reading tests it.
+\Mid{3195}{1750}{
+ \underbrace{\vphantom{\left(\sqrt{\frac{1-2 Z/b}{1-2 Z}}-1\right)^{-1}}
+ \zp=\zz1+\frac{\di}{\eta_A}\kp}_{\labelmath{Scan 1, field and net transfer}}
+ \quad\Longrightarrow\quad
+ \underbrace{\piv{2,\rm pred}=\left(\sqrt{\frac{1-2\zp/b}{1-2\zp}}-1\right)^{-1}}_{\labelmath{Predicted spacing, $0<Z_{\rm pred}<\tfrac12$}}
+ \quad\testeq\quad
+ \underbrace{\vphantom{\left(\sqrt{\frac{1-2 Z/b}{1-2 Z}}-1\right)^{-1}}
+ \piv2=\frac{\om\,\vio{s_2}}{2\pi}}_{\labelmath{Scan 2, measured separately}}}
+\end{picture}
+\end{document}
