@@ -7,21 +7,21 @@
 \definecolor{ink}{RGB}{27,52,71}
 \definecolor{sea}{RGB}{4,101,104}
 \definecolor{ice}{RGB}{238,246,246}
-\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={What one pendulum arm can predict},pdfauthor={Alejandro Teixeira Muñoz}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={From pendulum readings to adaptive control},pdfauthor={Alejandro Teixeira Muñoz}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.05}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
 \fancyhead[R]{\sffamily\small\color{sea}APPENDIX\quad 0.29}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad / \quad Research supplement}
-\fancyfoot[R]{\sffamily\small\color{sea}\thepage\quad / \quad 2}
+\fancyfoot[R]{\sffamily\small\color{sea}\thepage\quad / \quad 6}
 \newcommand{\topic}[1]{\par\medskip{\sffamily\bfseries\large\color{sea}#1}\par}
 \newcommand{\titleline}[1]{{\sffamily\bfseries\LARGE\color{ink}#1}\par}
 \newcommand{\panel}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{8pt}\colorbox{ice}{\parbox{\dimexpr\linewidth-16pt\relax}{#1}}\endgroup\par}
 \begin{document}
-\titleline{What one pendulum arm can predict}
+\titleline{From pendulum readings to adaptive control}
 {\sffamily\small\color{sea}Companion to Sections 6.2, 9, 11, 17.5 and A.1 \quad / \quad Draft, not peer reviewed}
 
-A projection hides part of the state. How much information must we retain to predict any subsequent reading? The second arm gives an exact answer for a specified set of operations. The same calculation predicts an interference probability. Adding a threshold and controlled pulses gives a separate result about finite computation.
+A projection hides part of the state. How much information must we retain to predict any subsequent reading? The second arm gives an exact answer for a specified set of operations. The same calculation predicts an interference probability. We then ask when the arm can use its own forecasts, identify how commands act and correct a failed strategy.
 
 \topic{A minimal record for future readings}
 In the \href{https://doi.org/10.5281/zenodo.25757383}{pendulum construction}, the first two arms sum to $1-2^{-(\sigma+it)}$. Write $\theta=t\log 2$ and $r=2^{-\sigma}$. Here $t$ is a mathematical parameter. The horizontal reading and the pair of readings a quarter turn apart are
@@ -78,8 +78,127 @@ Reset the phase to zero for each gate. Each input bit of value one contributes a
  \end{array}
  \qquad(\sigma\le1,\ r\ge1/2).
 \]
-The comparison computes NAND with additive readout error $|e|<1/4$. At $e=1/4$ a mixed input can fail. The two mixed inputs coincide, so a single gate cannot distinguish their order. With reset, controlled pulses, reusable inputs, a true constant, comparison and wiring, finite trees realize every finite Boolean truth table. Physical cascading and autonomous control require separate evidence.
+The comparison computes NAND with additive readout error $|e|<1/4$. At $e=1/4$ a mixed input can fail. The two mixed inputs coincide, so a single gate cannot distinguish their order. With reset, controlled pulses, reusable inputs, a true constant, comparison and wiring, finite trees realize every finite Boolean truth table. A fixed bank of these circuits with a persistent register and simultaneous updates realizes every deterministic transition on a fixed number of bits for all iterations. The register, timing and wiring are assumed. Pages 3–6 ask what a system can do with the predictions it retains.
 \vfill
 {\small\color{ink}Lean checks \quad \texttt{ArmFringe.four\_predict}, \texttt{ArmProjection.nand}, \texttt{edge}, \texttt{finite\_logic}.\\
 Reproduction \quad \texttt{bash verify.sh} checks the proofs and runs the numerical controls. The guide lists dependencies, related signal-processing work and limitations.}
+\newpage
+\titleline{When a forecast becomes a command}
+\topic{A causal loop using rotations}
+Two readings $X_-,X$ separated by one actual positive quarter turn give the updated record $p=(X,2-X_-)=(X,Y)$. The second coordinate predicts the next reading \emph{if} the arm takes another quarter turn. After issuing a different command, both coordinates must be rotated by that actual command.
+
+In the oriented sensor frame the pair determines both the radius and the unit orientation
+\[
+ r=\sqrt{(X-1)^2+(Y-1)^2},\qquad z=\frac{(1-X)+i(Y-1)}r.
+\]
+Predict a virtual quarter turn and apply that predicted orientation itself as a rotation. In this example the state is also an operator.
+\[
+ \widehat z_n=i z_n,\qquad
+ \boxed{z_{n+1}=\widehat z_n z_n=i z_n^2},\qquad
+ \theta_{n+1}\equiv2\theta_n+\pi/2\pmod{2\pi}.
+\]
+At phases $\pi/2$ and $-\pi/2$ both present readings are $1$. The first state issues a half turn and the second the identity. Both finish at $-i$. The rule is a design choice. On normalized rotations it requires only composition and reuse. Reconstruction from scalar readings additionally requires a reference, storage and arithmetic.
+
+\panel{\textbf{An intervention.} The shortcut $iz^2$ has the same output as the loop. To test a separate prediction channel, perturb only $\widehat z$ by $e^{i\varepsilon}$ while holding $z$ fixed. The loop output rotates by $\varepsilon$. A shortcut without that channel is unaffected. The supplied test intervenes in code. Physical access to such a channel remains an experimental question.}
+
+\topic{What can be built from composition alone?}
+Every fixed finite expression built from one variable orientation, constant rotations and composition has the form
+\[
+ f(z)=e^{i\alpha}z^m,\qquad m\in\{0,1,2,\ldots\}.
+\]
+Composition adds the exponents and the offsets. Conversely every such expression can be built. With one use of the state the command reduces to a fixed rotation. Two uses suffice for the loop above. This classification excludes inversion of a variable and state-dependent switches.
+
+A fixed network of affine combinations and projections gives $A\cos\theta+B\sin\theta+C$. A continuous output cannot be a nonconstant bit over the full circle. The smallest uniform error for such a binary target is $1/2$. Discrete inputs and the comparator on page 2 change the available operations.
+\topic{Two ways to act on a threshold}
+With $r\ge1/2$, advance a quarter turn while $Y<5/4$ and hold otherwise. Within three advances the forecast reaches the threshold, since the four possible forecasts are $Y,2-X,2-Y,X$ and their centered coordinates cannot all have magnitude below $1/4$. Instead, issue two quarter turns whenever $Y\ge5/4$. Starting at phase zero, the sampled readings now repeat $1-r,1,1$. The intermediate phase of the double turn is still traversed.
+\vfill
+{\small\color{ink}Lean checks \quad \texttt{Composition.lean}, \texttt{Word.lean} and \texttt{AffineLimit.lean}.}
+
+\newpage
+\titleline{Control without knowing the direction}
+\topic{A symmetry no adaptive scalar test can break}
+Suppose the arm reads only $X=1-r\cos\theta$. An angular command $u$ changes the phase by $\beta+su$, where the fixed offset $\beta$ and sign $s\in\{1,-1\}$ are unknown. The next command may depend on the entire history of readings.
+
+The two initial descriptions $(\theta,\beta,s)$ and $(-\theta,-\beta,-s)$ have the same first reading. A deterministic policy therefore chooses the same command in both. The phases remain negatives of each other and the next readings agree. By induction the two histories agree at every finite horizon. No such controller can always identify $s$ or steer both versions into the externally specified open upper semicircle at a prescribed step.
+
+\topic{An internal target survives the symmetry}
+Minimizing $X$ is different because the target phase zero is unchanged by reflection. Set $\beta=0$ and keep the sign fixed. Issue $u_1=\pi/2$ and read $Y$. Now issue a second command that undoes the probe and applies a correction with chosen gain $\kappa$.
+\[
+ Y=1+sr\sin\theta,\qquad
+ u_2=-\pi/2+\kappa(1-Y),\qquad
+ \boxed{\theta^+=\theta+s(u_1+u_2)=\theta-\kappa r\sin\theta.}
+\]
+The two appearances of $s$ cancel. Let $a=\kappa r>0$. With exact measurements, no delay and a continuous angle input, the sharp condition is
+\[
+ \boxed{\quad \theta_n\to0\ \text{for every }|\theta_0|<\pi
+              \quad\Longleftrightarrow\quad a\le2.\quad}
+\]
+For $0<a\le2$ and $0<|t|<\pi$, the ratio $a\sin(t)/t$ lies strictly between 0 and 2. Hence the magnitude decreases. Continuity excludes a positive limiting magnitude. Above 2, the equation $a\sin t=2t$ has a solution in $(0,\pi)$, giving a two-cycle $t,-t$. The antipodal phases $\pm\pi$ remain fixed at every gain.
+
+\panel{\textbf{Why the age of a reading matters.} At $a=\pi/2$, the current reading brings phase $\pi/2$ to zero in one update. A one-update delay gives $\theta_{n+1}=\theta_n-a\sin\theta_{n-1}$. Starting from two copies of $\pi/2$, the next six phases are $0,-\pi/2,-\pi/2,0,\pi/2,\pi/2$. The initial pair returns.}
+
+The goal and the correction rule were supplied. Regulation does not require learning the missing absolute sign. A sensor that resolves orientation independently changes what can be learned.
+\topic{If only quarter turns are available}
+After the probe let $X_0,X_1$ be the pre- and post-probe readings. The next four options, counting zero extra turns, give $(X_1,2-X_0,2-X_1,X_0)$. Choosing the smallest predicted reading gives the best of these four. If each reading is wrong by at most $\varepsilon$, the choice loses at most $2\varepsilon$ relative to the true best option. Each score shifts by at most $\varepsilon$ and the comparison involves two scores. The control in \texttt{blind.py} attains this bound.
+\vfill
+{\small\color{ink}Lean checks \quad \texttt{Identifiability.lean}, \texttt{Analog.lean}, \texttt{AnalogWide.lean}, \texttt{Delay.lean}.}
+
+\newpage
+\titleline{Learning a reusable correction}
+\topic{Two probes identify the actuator}
+Now suppose the sensor supplies an oriented pair using a reference independent of the actuator. It can report the unit orientation $z$ on page 3 before and after each command $u$, also a unit complex number. The actuator has one fixed phase offset $b$ with $|b|=1$ and one fixed sign $s$. We choose the family
+\[
+ z^+=z\,b\,u^s,\qquad s\in\{+1,-1\}.
+\]
+An identity command still incurs the offset. Apply the commands $1$ and $i$ in that order. From the three observed orientations $z_0,z_1,z_2$, including the initial one, compute
+\[
+ \widehat b=\frac{z_1}{z_0},\qquad
+ D=\frac{z_0 z_2}{z_1^2}=i^s,\qquad
+ \widehat s=\operatorname{sign}(\Im D).
+\]
+The two alternatives are $i$ and $-i$. For any subsequent state $z$ and goal $w$ in the same frame the resulting policy is
+\[
+ \boxed{\quad u_*=\left(\frac{w}{z\widehat b}\right)^{\widehat s},
+ \qquad z\,b\,u_*^s=w.\quad}
+\]
+The goal can be a second arm's measured orientation held fixed during the update. Neither the subsequent state nor the goal has to occur in the calibration data.
+
+\topic{Why one probe cannot suffice in general}
+For any proposed first command $v$, consider $(b,s)=(1,+1)$ and $(v^2,-1)$. Both give the same reading $y=z_0v$. To reach the same target $yvi$ from $y$, the first actuator requires $vi$ and the second requires $-vi$. A single probe cannot select a universally correct command for new targets.
+
+\panel{\textbf{Revision after a mismatch.} Try a retained command. If the measured state equals the target, stop. Otherwise recalibrate at the state reached, then apply the corrected command. In the exact model the goal is reached in one or four commands in total. The actuator must stay fixed during recalibration and correction. The trigger is supplied, and exact equality would need a tolerance rule in a noisy instrument.}
+
+In the synthetic change test the old policy missed by $-67/210$ of a turn. Two new probes restored exact transfer. Across 154 calibrations the rational tests checked 6,006 target transfers. These are arithmetic checks of a specified response family.
+\topic{A worked transfer}
+In degrees, take observed phases $0^\circ,30^\circ,-30^\circ$ after recording the initial state and applying the two probes. The first difference gives a $30^\circ$ offset. The second difference is $-90^\circ$, so the actuator reverses the command. From a new state $20^\circ$ to a new target $80^\circ$ the policy issues $-30^\circ$. The resulting phase is $20^\circ+30^\circ-(-30^\circ)=80^\circ$.
+\vfill
+{\small\color{ink}Lean checks \quad \texttt{ArmCalibrate.identify}, \texttt{learned\_policy}, \texttt{one\_probe}, \texttt{retry\_hits}.}
+
+\newpage
+\titleline{How reliable is the selected policy?}
+\topic{A sharp angular error threshold}
+Let the three oriented readings on page 5 have angular errors $e_j$, with $|e_j|\le\varepsilon$ in radians. Write their measured phases as $\phi_j$. The offset disappears in the second difference. Taking a sine makes the decision independent of whole turns.
+\[
+ \sin(\phi_0-2\phi_1+\phi_2)
+     =s\cos(e_0-2e_1+e_2),\qquad
+ |e_0-2e_1+e_2|\le4\varepsilon.
+\]
+Thus the sign is always correct for $4\varepsilon<\pi/2$. Conversely put $h=\pi/8$. The true triples $(h,-h,h)$ and $(-h,h,-h)$ arise from opposite signs and offsets $-2h$ and $2h$, respectively. Both can be observed as $(0,0,0)$ at tolerance $h$. For these two probe commands and three observations,
+\[
+ \boxed{\text{uniform identification of }s\text{ is possible}
+             \quad\Longleftrightarrow\quad \varepsilon<\pi/8.}
+\]
+With the sign identified, the offset error is $e_1-e_0$. An additional measurement of the current phase with error at most $\varepsilon$ gives a final angular error at most $3\varepsilon$ for an exact target. The error bound applies to measured angles. Raw scalar projections require a separate error model. It makes no claim about protocols with more probes.
+
+\topic{Selecting among competing explanations}
+A separate result needs no circle geometry. Start with $m$ deterministic models of the observed transition. Assume one is exact throughout and that each candidate's policy satisfies a chosen one-step goal in its own model from every state. Choose any survivor, execute its command and remove every model whose predicted successor differs from the observed one.
+
+\panel{\textbf{Mistake bound.} The exact model survives. Every missed goal eliminates at least the selected model, since its own prediction met the goal. Thus any finite horizon contains at most $m-1$ missed goals. One need never identify a unique surviving model. The first action can still fail.}
+
+The bound requires exact observable transitions. A change of actuator can remove the true model from a previously filtered set. Restarting calibration is a separate rule. The continuous family of offsets on page 5 is not a finite catalogue.
+
+\topic{What remains open}
+A model can use a forecast, align to a chosen reference and revise a command after failure. The target, admissible actions, model family and revision procedure are supplied. A physical implementation must test the sensor reference, latency, actuator drift and how the system obtains its objective. The results here establish conditional mathematical guarantees and synthetic controls. They leave experimental validation open.
+\vfill
+{\small\color{ink}Lean checks \quad \texttt{ArmNoise.sharp}, \texttt{transfer}, \texttt{ArmSelection.Library.mistake\_bound}.}
 \end{document}

@@ -34,6 +34,86 @@ Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a619
 'ArmFringe.arm_port' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ArmFringe.four_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ArmFringe.zero_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCircuit.Feedback.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCircuit.Feedback.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCircuit.Feedback.readout_obstruction' does not depend on any axioms
+'ArmCircuit.Feedback.controller_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCircuit.Feedback.controller_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCircuit.Feedback.command_alone_insufficient' depends on axioms: [propext]
+'ArmFeedback.causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.same_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.turn_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.stop_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.stop_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.arm_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.nonuniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.read_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.read_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.apply_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.internal_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.self_from_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.self_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.self_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.opposite_commands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.echo_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.adjust_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.adjust_causal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.Word.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.Word.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.Word.exact_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.Word.one_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.Word.closed_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFeedback.Word.not_one_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.sharp_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.odd_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.abs_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.strict_drop_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.converges_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.delay_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Analog.delay_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.Wire.rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.Wire.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.Wire.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.Wire.continuous_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.continuous_binary_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.no_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.error_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineLimit.optimal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.retry_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.sensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.nz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.unit_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.learned_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalibrate.one_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmNoise.signed_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmNoise.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmNoise.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmNoise.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmNoise.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmIdentity.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmIdentity.no_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmIdentity.no_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmIdentity.relative_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmIdentity.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmIdentity.internal_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSelection.Library.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSelection.Library.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSelection.Library.mistake_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSelection.no_safe_first' does not depend on any axioms
 125 synthetic five-sample sequences, first four used for identification.
 Maximum absolute residuals: withheld coordinate 2e-15, squared radius 2.55e-15.
 Three-sample ambiguity verified. The fourth centered readings are 0 and -0.6.
@@ -41,3 +121,28 @@ Synthetic balanced port. Exact first four: 9/10 29/50 49/250 69/1250
 Identified cosine, visibility squared and withheld probability: 3/5 4/5 1689/6250
 256 three-input Boolean functions, 2048 evaluations, all correct.
 A single two-pulse sum cannot distinguish input order 01 from 10.
+112 fases, 3 radios. 2016 pasos exactos de composición.
+Radio invariable, parada en tres giros como máximo y ciclo de tres mandos.
+Historia 1 cuartos calibrados 683/1250 567/1250 repetir/deshacer 1689/6250 49/250
+Historia -1 cuartos calibrados 567/1250 683/1250 repetir/deshacer 1689/6250 49/250
+Probabilidades comunes 9/10 29/50 49/250 69/1250 1689/6250
+Filtro lineal con dos cosenos y contraejemplo con un tercero, verificados.
+Etiquetas NAND con dos cuadraturas y radio conocido, verificadas.
+6120 fases y ganancias. Errores máximos de un paso
+estado 8.47e-16, pronóstico X 3.77e-15, sonda de ensayo y retorno 2.48e-16
+Cero y antípoda fijos. Con g=π se alternan +π/2 y −π/2.
+g=0.25, desde 0.99π tras 100 ciclos, |fase|=1.3912e-10
+g=1, desde 0.99π tras 100 ciclos, |fase|=1.14492e-16
+g=1.5, desde 0.99π tras 100 ciclos, |fase|=4.70025e-17
+g=2, desde 0.99π tras 100 ciclos, |fase|=0.121873
+Fases opuestas, misma X siguiente, mandos opuestos.
+X anterior como Y. El cero salta a π/2 y π/2 puede quedar bloqueado.
+Y retrasada, g=π/2, dos fases iniciales π/2. Ciclo de seis pasos.
+6006 exact target transfers from 154 independent calibrations
+Switched actuator: old policy missed by -67/210 turns. Two new probes restored exact transfer.
+648 bounded-error transfers. Maximum reached three times the error bound.
+Both orientations fit identical observations at exactly 1/16 turn.
+159 interventions in code. Physical access to the channel is untested.
+2880 exact adaptive rounds on reflected pairs
+27648 synthetic cases within angular and discrete error bounds
+Discrete regret reaches 2 epsilon. At r/sqrt(2) the direction can vanish.

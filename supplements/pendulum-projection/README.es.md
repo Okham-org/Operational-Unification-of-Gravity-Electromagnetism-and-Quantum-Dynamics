@@ -1,4 +1,4 @@
-# Qué conserva la proyección del segundo brazo
+# De las lecturas del brazo al control adaptativo
 
 Apéndice de verificación para las secciones 6.2, 9, 11, 17.5 y A.1 de [Fundamentos 0.29](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/blob/4ef0b076122f4b62fe7a76b759d8e8e49186c843/On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft.pdf). El código importa la definición original de [Eta.lean](base/Eta.lean#L14) del [péndulo 0.5](https://doi.org/10.5281/zenodo.25757383). En Lean el índice 0 es el primer brazo. No se asigna a $t$ una unidad de tiempo física.
 
@@ -52,6 +52,27 @@ Para cada puerta reiniciamos la fase en cero. Cada entrada 1 suma $\pi/2$ y cada
 
 Las entradas 01 y 10 producen exactamente la misma señal. Un brazo usado una sola vez de esta manera no representa cualquier función. Al disponer de entradas reutilizables, una constante verdadera, reinicio, fases controladas, comparación y composición de puertas, existen árboles finitos para todas las funciones booleanas de aridad finita. La demostración no garantiza eficiencia, un transductor autónomo ni una máquina universal con memoria no acotada. Los ensayos de [puertas mecánicas encadenadas](https://doi.org/10.1088/1361-6439/aaf0e6) ilustran por qué la conexión física entre etapas exige su propia prueba.
 
+## Qué aprende al actuar
+
+Las páginas 3 a 6 del [apéndice](Pendulum_Projection.pdf) preguntan qué puede hacer el brazo con esa predicción. El objetivo, las operaciones disponibles y la regla de revisión están especificados desde el principio.
+
+**Usar una predicción.** En el plano orientado, el estado es $z=((1-X)+i(Y-1))/r$. La maniobra hipotética predice $\widehat z=iz$. Si esa orientación se aplica al estado actual, queda $z^+=iz^2$. Con giros constantes y composición, toda expresión finita que reutilice el estado tiene la forma $e^{i\alpha}z^m$ para un entero $m\ge0$. [Composition.lean](Composition.lean) y [Word.lean](Word.lean) prueban la equivalencia. [Controller.lean](Controller.lean), [AffineLimit.lean](AffineLimit.lean) y [FeedbackCircuit.lean](FeedbackCircuit.lean) delimitan lo que cambia al añadir comparación y memoria.
+
+**Regular sin identificar.** Cuando solo se observa $X$, invertir simultáneamente la fase, el desfase y el sentido del actuador conserva todo el historial, incluso si se elige cada orden según lo observado. Aun así, sin desfase y con sentido fijo, una sonda de cuarto de giro y una segunda orden de compensación producen $\theta^+=\theta-\kappa r\sin\theta$. La convergencia desde toda fase interior exige y admite $0<\kappa r\le2$ para ganancia positiva. Un ciclo de retraso puede introducir una órbita de seis pasos. Véanse [Identifiability.lean](Identifiability.lean), [Analog.lean](Analog.lean), [AnalogWide.lean](AnalogWide.lean) y [Delay.lean](Delay.lean).
+
+**Aprender una corrección.** Con una referencia de orientación independiente del mecanismo se ensaya $z^+=zbu^s$, donde $b$ es un desfase fijo de módulo uno y $s=\pm1$ es el sentido de respuesta. Las órdenes $1,i$ producen tres observaciones contando la inicial. Entonces
+
+$$
+\widehat b=z_1/z_0,\qquad D=z_0z_2/z_1^2=i^s,\qquad
+u_*=\left(\frac{w}{z\widehat b}\right)^{\widehat s}.
+$$
+
+El signo de la parte imaginaria de $D$ selecciona $\widehat s$. El objetivo $w$ puede ser la orientación de otro brazo mientras permanezca fija en una referencia común. Una única prueba no garantiza acertar cualquier objetivo posterior. Si falla una orden previa, el procedimiento exacto recalibra y corrige con tres órdenes más. En [Calibration.lean](Calibration.lean) se demuestra esta regla. Con errores angulares acotados, [Noise.lean](Noise.lean) establece el umbral estricto de $22{,}5^\circ$ por lectura para identificar el sentido con esas dos pruebas. El límite se refiere al error angular. [blind.py](blind.py) comprueba por separado errores sobre la proyección.
+
+**Elegir entre explicaciones.** Con $m$ modelos deterministas, uno de ellos exacto y cada estrategia capaz de cumplir el objetivo de un paso en su propio modelo desde cualquier estado, descartar modelos que predicen mal permite fallar el objetivo como máximo $m-1$ veces. [Selection.lean](Selection.lean) no exige identificar un modelo único. Este resultado finito y la calibración con un continuo de posibles desfases tienen hipótesis distintas.
+
+Los cálculos son sintéticos. Falta probar en un montaje la estabilidad del sensor, el retardo, la deriva y la conexión entre una predicción y el mando. El sistema todavía recibe el criterio de éxito. La [nota de orientación](limits.md) detalla ejemplos adicionales y su alcance.
+
 ## Verificación
 
 - [Projection.lean](Projection.lean) parte de los dos primeros brazos, prueba el registro mínimo para espera y cuarto de giro, la tabla NAND y su composición abstracta mediante [Circuits.lean](Circuits.lean).
@@ -60,4 +81,4 @@ Las entradas 01 y 10 producen exactamente la misma señal. Un brazo usado una so
 - [controls.py](controls.py) verifica el ejemplo exacto, 125 series sintéticas y las 256 tablas booleanas de tres entradas. Los errores numéricos miden el redondeo del cálculo.
 - [verification.txt](verification.txt) recoge la comprobación y los axiomas de las declaraciones auditadas.
 
-En esta carpeta, con Lean 4.38.0-rc2 y Mathlib previamente compilada en LEAN_PATH, ejecutar `bash verify.sh`. Para los controles numéricos basta `python3 -B controls.py`.
+En esta carpeta, con Lean 4.38.0-rc2 y Mathlib previamente compilada en LEAN_PATH, ejecutar `bash verify.sh`. El verificador compila los 16 módulos, comprueba los 115 informes de axiomas y ejecuta los seis programas de Python. Para el control inicial basta `python3 -B controls.py`.
