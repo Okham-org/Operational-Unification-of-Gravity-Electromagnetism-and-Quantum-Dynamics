@@ -1,0 +1,7 @@
++z relative budget 0   exact joint radius / delta 324/263
++z relative budget 1/5   exact joint radius / delta 162/133
++z relative budget 7/33   exact joint radius / delta 297/244
++z relative budget 1   exact joint radius / delta 297/244
++z relative budget 2   exact joint radius / delta 297/244
+Clock corner controls passed for 147 boxes
+Receiver controls passed for 676 budget pairs

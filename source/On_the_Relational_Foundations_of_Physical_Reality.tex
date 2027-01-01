@@ -9,7 +9,7 @@
 \definecolor{ice}{RGB}{238,246,246}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
-\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.26}
+\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.27}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad /\quad Relational Foundations of Physical Reality}
 \fancyfoot[R]{\sffamily\small\color{sea}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -64,7 +64,7 @@ Proper time, magnetic flux and quantum level splitting determine an interference
 \]
 The left side uses signed flux pairs $\mathbf n_j$ in units of the flux quantum, the spin and field response $\chi$ and the fine-structure constant. The lengths $\eta_\perp,\eta_A$ and net transfer $d_\infty$ use a shared reference frequency. Changing it preserves the test. The field data, first clock scan and measured transfer predict the second compactness $\zeta_2$.}
 
-The analysis separates optical resolution from physical focusing and source response from energy lost in transit. The action and absolute coupling remain open. Published observations test individual inputs. The joint prediction awaits an experiment.
+Two light readings can pass separately yet exclude a common tensor. We derive the exact threshold for opposite residuals and test how calibration changes it. Published data test individual inputs. The joint experiment and the absolute coupling remain open.
 
 {\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part16.33.1}{Light and clocks, Section~16.33}\quad $\cdot$\quad Selected proofs checked in Lean.\\
 This preprint has not been peer reviewed.\par}
@@ -87,7 +87,7 @@ In a static orthonormal frame, with $c=1$, the Einstein equation gives
 Energy density and principal pressures enter together. Recovering a rate ratio from this local equation also calls for spatial and boundary data. For radiation the stress trace vanishes, yet the source of the clock field need not vanish.
 \route{16.19.3}{One clock for many different processes}
 \route{16.23}{Stress, geometry and the reconstruction of clock rates}
-\route{16.33}{Light directions, clock pairs and a pressure measurement}
+\route{16.42}{When two light readings exclude a common tensor}
 
 \sub{From a clock comparison to a detection probability}
 For a charged clock with equally populated levels on prescribed arms, the fringe coefficient is
@@ -214,7 +214,7 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \route{16.10.3}{How work, a third load and a squared clock rate connect}
 \route{16.13}{Which features of space can clocks distinguish?}
 \route{16.23}{Stress, boundary data and relative clock rates}
-\route{16.30}{Thermal contact, curvature and optical resolution}
+\route{16.30}{Thermal contact, curvature and finite precision}
 
 \sub{IV\quad What does the quantum probe see?}
 \route{17.3.1}{Energy paths, contrasts and absolute transmissions}
@@ -237,9 +237,9 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \route{18.13}{Six optical paths, thermal scales and reciprocity}
 \route{18.14}{Precision at matched inputs and limits of a common fit}
 \route{19}{Reserved measurements of phase, energy and curvature}
-\route{19.3.4}{A third estimate and tests of the radial law}
+\route{19.3.4}{A third estimate, radial tests and two pulses}
 \route{20}{Competing hypotheses and bounds from charged states}
-\route{21}{Conclusions and seventeen results for independent review}
+\route{21}{Conclusions and twenty results for independent review}
 
 \sub{Technical material}
 \route{A.1}{Records, mathematical comparisons and computation}
@@ -3343,6 +3343,181 @@ Use dimensionless readings $X=\rho/\rho_0$, $n=N/N_0=X^{-w/(1+w)}$, $w>0$. Add a
 Radiation gives $8/3$ under this drift condition. A prediction needs an independent reason for the bound on $B_*$, since $E$ occurs inside it.
 
 \claim{Two different comparisons.}{Vacuum collapse V \hyperlink{ref115}{[115]} uses first signed marks. For $\kappa_*<2$ its index $4/(2-\kappa_*)$ agrees numerically with $g(w)$ exactly for $\kappa_*=(1-w)/(1+w)$. A window $(2,2+4/j)$ requires $(j-2)/(j+6)<w<1$, excluding radiation for covered $j\ge6$. VI uses magnitude marks and a second clock. At this exponent and calibration, bounded logarithmic error at emission is equivalent to bounded $|\log B_*|$, stronger than the limit above. Vacuum has no fluid ratio $p/\rho$.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.40}{One correction for all the readings}
+The same nine light readings can predict several other directions. If each prediction is allowed to correct the nine inputs differently, two successful checks can conceal a failure. The following criterion applies before any choice of gravitational law.
+
+\sub{A finite test with shared calibration}
+Let $y\in\R^m$ be measured readings. The model permits vectors $x$ in a linear subspace $V$. Include any free additive biases in a second subspace $U$. For each bounded calibration error $z_j$ specify a pattern $A_j$ across the readings. Its magnitude is bounded by $d_j\ge0$. Allow local errors $|\xi_i|\le e_i$ with $e_i\ge0$. Joint compatibility means a single solution of
+\[
+ y=x+u+\sum_j A_jz_j+\xi,\qquad
+ x\in V,\quad u\in U,\quad |z_j|\le d_j,\quad |\xi_i|\le e_i.
+\]
+Use any vector $w$ orthogonal to both $V$ and $U$ to form a contrast. The exact criterion is
+\[
+ \boxed{\quad |w^\top y|\le
+  \sum_i e_i|w_i|+\sum_j d_j|w^\top A_j|
+  \quad\text{for every } w\in V^\perp\cap U^\perp .\quad}
+\]
+A common zero has $A_j=(1,\ldots,1)$. It costs nothing in a contrast whose coefficients sum to zero. Assigning a fresh copy of the same error to each reading would increase its allowance.
+
+\sub{Why all these inequalities suffice}
+Necessity follows by taking the scalar product with $w$. For sufficiency, the permitted errors form a compact convex set $K$ symmetric about zero. If $y-K$ misses $V+U$, strict separation gives a linear functional separating them. It must vanish on the subspace since it is bounded on one side there. Choose the sign so it is positive on $y-K$. Maximizing over the error box gives exactly the right side above, strictly less than $w^\top y$. This contradicts the test.
+
+This is an application of convex separation and estimation with bounded errors \hyperlink{ref117}{[117]}, \hyperlink{ref118}{[118]}. The Lean proof also treats zero budgets. It represents the shared coefficients as extra coordinates constrained by their own intervals.
+
+\claim{Scope.}{The criterion covers finite linear predictions with the stated error set. For fixed directions, the image of all symmetric tensors is such a subspace. Additional field equations, positivity or an unknown orientation can reduce or change the allowed set. Acceptance here leaves those tests open.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.41}{One direction held out of the fit}
+Keep one frame, one normalization $k=(1,n)$ and the same event. Take the nine readings of Section~16.33 in the order
+\[
+ s=(s_{+x},s_{-x},s_{+y},s_{-y},s_{+z},s_{-z},s_{xy},s_{xz},s_{yz}) ,
+ \qquad n_{ij}=(3e_i+4e_j)/5.
+\]
+Reserve $n=(2,2,1)/3$ and its opposite. Write $t_\pm$ for the two observed readings. The two predicted values are $w_\pm^\top s$, with
+\[
+ \begin{pmatrix}w_+^\top\\ w_-^\top\end{pmatrix}
+ =\frac1{54}
+ \begin{pmatrix}
+ -6&3&-18&1&-24&-2&50&25&25\\
+ -42&39&-54&37&-42&16&50&25&25
+ \end{pmatrix}.
+\]
+\sub{Where the coefficients come from}
+For a target direction $n$, matching the coefficient of $2T_{ij}$ requires the oblique weight $25n_i n_j/12$. Subtract those three weighted readings. The remaining terms involve only $T_{0i}$ and $T_{ii}+T_{00}$, available from the differences and sums on each axis. The first six weights follow by matching these terms. Both rows sum to one. Reversing $n$ preserves all three mixed products but changes the terms linear in $n$.
+
+\sub{The exact tolerance for one reserved direction}
+Set $r_\pm=t_\pm-w_\pm^\top s$. Let each of the nine readings and the selected tenth reading vary by at most $\varepsilon$ in absolute value. For each test considered alone,
+\[
+ \boxed{|r_\pm|\le(1+\|w_\pm\|_1)\varepsilon},\qquad
+ 1+\|w_+\|_1=\frac{104}{27},\qquad 1+\|w_-\|_1=\frac{64}{9}.
+\]
+These bounds are necessary and sufficient. Set $a=r_\pm/(1+\|w_\pm\|_1)$. Add $a\,\operatorname{sign}(w_{\pm,i})$ to each input and subtract $a$ from the reserved reading. The corrected nine admit an interpolant and it now reproduces the tenth exactly. No smaller uniform correction is possible by the triangle inequality.
+
+\claim{An exact synthetic example.}{For $s=(13,9,8,16,19,7,289/25,433/25,16)$ the predictions are $127/9$ and $115/9$. At $\varepsilon=1/100$ the first admissible interval is $[9499,9551]/675$. A reading $3184/225$ exceeds its upper end by $1/675$. The smallest uniform allowance for that reading is $27/2600$.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.42}{Two successes without a common tensor}
+Use both reserved directions with the same nine inputs. For any $\delta>0$ take $r_+=3\delta$ and $r_-=-3\delta$. Each test passes separately at tolerance $\delta$. Their minimum individual corrections are $81\delta/104$ and $27\delta/64$. Yet no single tensor passes both at that tolerance.
+
+\sub{A contrast that detects the conflict}
+Combine the two prediction rows so the $+z$ reading cancels. Its coefficients $-24/54$ and $-42/54$ give the integer ratio $7:4$. The sum of absolute weights in $7w_+-4w_-$ is $145/9$. Including the two reserved readings gives
+\[
+ |7r_+-4r_-|\le(7+4+145/9)\varepsilon=\frac{244}{9}\varepsilon .
+\]
+The left side is $33\delta$. Now let $d=297\delta/244$ and add to the eleven data, in order, the vector
+\[
+ d\,(1,-1,1,-1,-7/33,-1,1,1,1,-1,1).
+\]
+Direct substitution makes both residuals zero. The inequality and this construction prove the exact optimum for these opposite residuals,
+\[
+ \boxed{\varepsilon_{\min}=\frac{297}{244}\,\delta>\delta}.
+\]
+For $\delta=0.01$ this requires about $0.012172$ per reading. No single contrast is claimed to decide arbitrary pairs of residuals.
+
+\sub{What changes if the zero is shared?}
+A zero shift on all eleven data cancels. If the axial and oblique blocks shift by $A$ and $O$, respectively, both predictions shift by $(-23A+50O)/27$. Allow a common correction $c$ to the two reserved readings relative to that shift, with $|c|\le b$. The uniform error still applies to every reading. The least feasible radius is now
+\[
+ \boxed{\varepsilon_{\min}(b)=
+ \max\left\{\frac98\delta,\frac{297\delta-27b}{244}\right\}}.
+\]
+The first term follows from $|r_+-r_-|\le16\varepsilon/3$ after the common correction. The second follows from the preceding $7:4$ contrast. For sufficiency take $d=\varepsilon_{\min}(b)$, $c=(244d-297\delta)/27$ and replace the fifth correction $-7d/33$ above by $18\delta-15d$. Both corrected equations hold.
+
+\claim{A limit to calibration.}{Even a free common zero on the two reserved readings cannot restore agreement at tolerance $\delta$. Separate offsets could. Which errors really are shared must be fixed before testing.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.43}{How far apart should the clocks be?}
+Section~16.32 took a limit. A real instrument compares clocks at a finite separation $h>0$. Denote the two measured squared ratios by $x,y$. The corresponding quadratic readings $u,v$ obey
+\[
+ u=(1+ah)^2+qh^2,\qquad v=(1-ah)^2+qh^2,\qquad
+ |u-x|,\ |v-y|\le e .
+\]
+The allowance covers both measurement error and the remainder of the local expansion. Put
+\[
+ B_h(x,y)=\frac{x+y-2}{2h^2}
+       -\left(\frac{x-y}{4h}\right)^2 .
+\]
+\sub{An exact finite interval}
+For $e>0$ the condition $|x-y|+e\le4$ is necessary and sufficient for the entire real error box to yield exactly
+\[
+ \boxed{q\in[B_h(x,y)-e/h^2,\ B_h(x,y)+e/h^2]} .
+\]
+Indeed, set $m=(u-v)+(x-y)$. The exact change in the inferred coefficient is
+\[
+ h^2[B_h(u,v)-B_h(x,y)]
+ =\frac{8-m}{16}(u-x)+\frac{8+m}{16}(v-y).
+\]
+The condition makes the weights nonnegative and their sum is one. Equal shifts of $x$ and $y$ reach every point of the interval with the same $a=(x-y)/(4h)$. If the condition fails, opposite shifts of magnitude $e$ increasing $|x-y|$ give an absolute change $e(|x-y|+e)/(4h^2)>e/h^2$. For the full box to represent nonnegative squared ratios require $e\le\min(x,y)$ as well.
+
+\sub{Instrument precision competes with the expansion error}
+Suppose an independently bounded instrument error $\delta>0$ and a remainder at most $Lh^3$, $L>0$, hold throughout the admissible range. The radius $\delta/h^2+Lh$ has its minimum at $s=(2\delta/L)^{1/3}$ if this separation is admissible. In fact
+\[
+ \frac{\delta}{h^2}+Lh-\frac{3Ls}{2}
+ =\frac{L(h-s)^2(2h+s)}{2h^2}\ge0 .
+\]
+\claim{What selects the length?}{A smaller gap can increase uncertainty. The optimum depends on two independent bounds. The small remainder $o(h^2)$ alone provides no cubic coefficient, and this calculation selects no universal minimum length.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.44}{Predicting a surface reading}
+Continue with the static comoving fluid and absorbed coupling of Sections~16.32--35. At radius $r>0$ denote the clock sum by $Q$, the normalized null contraction by $H$ and the independently measured surface derivative by $S=\lambda\mathcal C'$. In the radiation model the three channels obey
+\[
+ Q=\rho,\qquad H=4\rho/3,\qquad S=2r^2\rho .
+\]
+They must refer to the same matter and geometry. No singular radial profile is required for these local relations. Assume that the radius is known and that a common $\rho\ge0$ is the only remaining shared parameter.
+
+\sub{Predict first and compare afterwards}
+Let subscripts $-,+$ indicate measured interval endpoints. The density inferred using the first two channels lies between
+\[
+ L=\max(0,Q_-,3H_-/4),\qquad U=\min(Q_+,3H_+/4).
+\]
+If $L>U$ reject the fit before examining the surface reading. Otherwise the sharp prediction is $[2r^2 L,2r^2 U]$. A subsequent interval $[S_-,S_+]$ is jointly compatible precisely when
+\[
+ \boxed{\max(L,S_-/(2r^2))\le\min(U,S_+/(2r^2))}.
+\]
+\sub{A control at radius seven}
+Use the synthetic ratios for the profile in Section~16.35 at $r=7$, with $h=1/10$ and total error at most $1/3430000$ on each squared ratio. Take a freely falling central clock instantaneously comoving with the fluid. An observer held at fixed radius would generally accelerate. The matched squared ratios in each pair are respectively $34299/34300$, $34302/34300$ and $34302/34300$. Section~16.43 gives $Q\in[297,303]/34300$. Take $H\in[399,401]/34300$ separately.
+\begin{center}
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{@{}lcc@{}}
+Readings used & Allowed $S$ & Width\\\hline
+Clocks only & $[297,303]/350$ & $6/350$\\
+Clocks and light & $[1197,1203]/1400$ & $6/1400$
+\end{tabular}
+\end{center}
+Here light fixes both final endpoints. The clocks check their compatibility. The interval narrows by a factor of four because of the chosen errors. The model value $6/7$ passes both tests. An independent interval $[298,299]/350$ would pass the first and fail the second.
+
+\claim{Avoiding a circular test.}{Determine $S$ from a separate radial profile, propagating its derivative errors. Substituting $2r^2Q$ for the measured $S$ would remove the test. The narrower interval is a synthetic illustration of precision under stated assumptions.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.45}{Two controls for optical resolution}
+An apparent loss of resolved shear power can be caused by frame error or by averaging over a wave. These alternatives make different predictions under a controlled change of measurement.
+
+\sub{Rotate the instrument}
+Write the normalized shear vector as $q=((a-d)/\sqrt2,\sqrt2 b)$, with power $P=|q|^2$. Take two physically identical samples with weights $w,1-w$, $0\le w\le1$. An uncorrected relative rotation $\theta$ of the physical screen rotates the trace-free components through $2\theta$, up to the orientation convention. The resulting apparent variance is
+\[
+ \boxed{D_{\rm false}=w(1-w)|q-R(2\theta)q|^2
+       =4w(1-w)P\sin^2\theta}.
+\]
+For $|\theta|\le\varepsilon\le\pi/2$ this gives a sharp upper bound at $\varepsilon$. At equal weights, $P=2$ and $\theta=\pi/4$ give $D_{\rm false}=1$ as in Section~16.37. The physical screen turns by $45^\circ$ and the shear coordinates by $90^\circ$. An angle bound alone cannot bound the absolute effect if the power is unknown.
+
+\sub{Double the averaging window}
+Keep the frequency, amplitude and parallel transported frame of the circular wave in Section~16.38. Set $C=2\alpha^2$, $x=\nu h/2$ and use a rectangular window. The relation $\operatorname{sinc}(2x)=\operatorname{sinc}(x)\cos x$ gives
+\[
+ \boxed{D(2h)-D(h)=C\,\operatorname{sinc}^2(x)\sin^2 x\ge0}.
+\]
+Thus a half-cycle window followed by a full cycle gives an increase $4C/\pi^2$. Starting at a full cycle and doubling gives zero change. The starting phase cancels. In the Rosen example both windows must fit a single regular patch $f>0$. Two full cycles require $4\pi/\nu<\pi/|\alpha|$. If each reported defect has error at most $e$, a measured change below $-2e$ is incompatible with the model and controls taken together.
+
+\sub{Why doubling matters}
+A change from one cycle to one and a half cycles decreases $D$ by $4C/(9\pi^2)$. There is no general monotonicity under window enlargement. For two equal consecutive blocks of arbitrary shear with vector means $m_1,m_2$,
+\[
+ D_{[0,2h]}=(D_1+D_2)/2+|m_1-m_2|^2/4 .
+\]
+\claim{Physical interpretation.}{Compare the same calibrated windows with an independently measured area expansion before identifying missing power with effective Ricci curvature. These two controls alone do not supply that identification.}
 \clearpage
 \pdfbookmark[0]{IV. What does the quantum probe see?}{groupIV}
 \def\bookmarkDepth{1}
@@ -7977,6 +8152,38 @@ Use the static preparation contrast $C_0(a,b)$ of Section~19.3.4 at positive loa
 \]
 \claim{A loss can imitate a coupling.}{If only a fraction $\eta$ arrives and losses have no other effect on the scans, the clock change per sent energy measures $\eta k/r_A$. In common units $(k,\eta)=(1,1)$ and $(2,1/2)$ are indistinguishable by this test. Measure the received energy or the preparation cost separately. These comparisons share matching assumptions.}
 \clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.7}{Two pulses and a common coupling}
+In Section~19.3.6 the arriving energy sets the clock response. What can we infer if only sent energies are known? Use the same distant normalization and write $y_i=r_A\Delta\zeta_i$ for the mass change in units of length. Suppose
+\[
+  y_i=k\eta_i E_i,\quad E_i>0,\quad k>0,\quad
+  0\le\eta_i\le1,\quad |\eta_1-\eta_2|\le d .
+\]
+The two sent energies are exact. The efficiency bound $d\ge0$ is supplied independently. The matter that fails to arrive has no other effect on the scans. Assume the same radial and absorption laws for both pulses.
+
+\sub{Which couplings remain possible?}
+Given readings $\hat y_i$ with separately adjustable errors at most $e_i$, put
+\[
+ \ell_i=\max(0,(\hat y_i-e_i)/E_i),\quad u_i=(\hat y_i+e_i)/E_i,\quad
+ M=\max_i\ell_i,\quad g=\max(0,M-\min_i u_i).
+\]
+Reject an empty individual interval. Otherwise the exact condition is
+\[
+ \boxed{k\ge M,\qquad kd\ge g}.
+\]
+Indeed the products $x_i=k\eta_i$ must lie in $[\ell_i,\min(k,u_i)]$ within $kd$ of one another. Conversely take $x_i=\min(M,u_i)$. Increasing $k$ and reducing both efficiencies in proportion leaves the two readings unchanged. Intersect the feasible set with independent field and preparation bounds from Section~19.3.4.
+
+\sub{A change in the error model reverses a verdict}
+In fixed units choose $E=(1,2)$ and $\hat y=(4/5,9/5)$. Equal efficiencies require a common product. Since $|2\hat y_1-\hat y_2|=1/5$, the least uniform error is $1/15$, attained at product $13/15$.
+
+Now allow $e_i=3/100$. The two product intervals are $[77,83]/100$ and $[177,183]/200$. Thus $M=177/200$ and $g=11/200$. At $d=1/20$ the smallest $k$ is $11/10$. For $d=3/50$ the value $k=1$ passes.
+
+Instead suppose a single unknown additive zero $z$ with $|z|\le3/100$ accounts for all error. The products must be $4/5-z$ and $9/10-z/2$. Eliminating $z$ now requires
+\[
+ k\ge177/200,\qquad kd\ge17/200,\qquad k(1+d)\ge1 .
+\]
+\claim{Decision.}{At $k=1$ and $d=3/50$ the common zero fails. The individual error bars have the same size in both tests. The change comes entirely from which corrections can occur together.}
+\clearpage
 \def\bookmarkDepth{2}
 \hd{19.4}{Which part survives a change of gravity?}
 Now keep the matter equations and the supplied physical stress of Section~17.32.1 while leaving the metric equation open. Could a different law assign a different meaning to the same readings? Write $R=R_{\rm SI}$, $\Theta_{\rm m}=\rho-3p$ and
@@ -8354,7 +8561,7 @@ Reserve the Ricci response and measure work independently. Then reserve a second
 \clearpage
 \def\bookmarkDepth{2}
 \hd{21.3}{Principal results for independent review}
-Which numbers could have come out differently? The seventeen entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
+Which numbers could have come out differently? The twenty entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
 
 \sub{1\quad When can we combine separate tests?}
 \route{6.4}{A shared record and the questions it can settle}
@@ -8375,7 +8582,7 @@ An operation that changes at least one allocation and stabilizes upon repetition
 \route{17.9.1}{A velocity term invisible to the energy}
 For the stated smooth family the energy function over all velocities including rest fixes the velocity Hessian, leaving a term $\beta_x(v)$ linear in velocity. A nonzero exterior derivative can change the motion. Compare paths with equal measured energy and different orientations.
 
-\claim{Review guide.}{Section~21.3.1 follows gravity and the proposed measurements of $G$. Section~21.3.2 follows phase and quantum order. Sections~21.3.3--6 cover optics, heat and resolution. Sections~21.3.7--8 join the field forecast to the source response. \hyperlink{part21.3.9.1}{Section~21.3.9} tests pressure, resolution and absorption.}
+\claim{Review guide.}{Section~21.3.1 follows gravity and the proposed measurements of $G$. Section~21.3.2 follows phase and quantum order. Sections~21.3.3--6 cover optics, heat and resolution. Sections~21.3.7--8 join the field forecast to the source response. \hyperlink{part21.3.9.1}{Sections~21.3.9--10} test pressure, resolution, absorption and shared errors.}
 \clearpage
 \def\bookmarkDepth{3}
 \hd{21.3.1}{Gravity, clocks and the scale of the source}
@@ -8593,6 +8800,30 @@ Fix the radial law and measure the field response before sending a pulse. Reserv
  \boxed{\zeta_{2,\rm pred}=\zeta_1+\frac{G_\Phi E_{\rm received}}{c^4 r_A}}.
 \]
 \claim{What remains open.}{The axioms leave the response law, a physical converter and the absolute coupling undetermined. Measurements of power lost in transit and independent preparations would give the joint prediction empirical content.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.10}{Tests at finite precision}
+\sub{18\quad Do all the light readings admit one tensor?}
+\route{16.40}{A criterion for linear predictions with shared calibration}
+\route{16.42}{Two opposite directions and an exact incompatibility}
+Record the nine specified directions and reserve a pair of opposite directions. A single reserved reading can be tested using the sum of absolute interpolation weights. Testing both on the same record can reject a model that passes each separately. For residuals $(3\delta,-3\delta)$, $\delta>0$, the individual and joint minimum uniform error budgets are
+\[
+ \frac{81}{104}\delta,\qquad \frac{27}{64}\delta,\qquad
+ \boxed{\frac{297}{244}\delta}\quad\text{respectively}.
+\]
+All three numbers concern corrections to the raw contractions with fixed directions. A common shift of the two reserved readings can reduce the last threshold to $9\delta/8$ at best. A symmetric form that fits the data still leaves a metric ambiguity and requires physical identification.
+
+\sub{19\quad Can a new measurement rule out the fit?}
+\route{16.43}{Finite spacing and the error on a clock pair}
+\route{16.44}{A surface prediction made without a surface reading}
+\route{16.45}{Distinguishing an orientation error from window averaging}
+Bound the local expansion remainder and the instrument error before selecting a spacing. In the radiation control, the allowed interval for the surface derivative shrinks to one quarter of its original width. A prospective reading can now be consistent with the clocks and inconsistent with the combined prediction. The gain depends on the specified error levels.
+
+\sub{20\quad Can we distinguish loss from coupling?}
+\route{19.3.7}{A two-pulse test with an independent bound on losses}
+Two pulses with a bound on efficiency drift can impose a lower bound on $k=G/c^4$ under the common response hypothesis. They cannot fix its absolute scale while a compensating change of efficiency remains possible. An independent field estimate could violate the lower bound. If several channels share a calibration error, keep that error common in the test.
+
+\claim{Evidence.}{These examples are constructed controls. The results state exactly which readings would reject the stipulated models, subject to the given calibrations. An experimental test still requires measured inputs, justified error sets and a common physical preparation.}
 \clearpage
 \fancyhead[L]{\sffamily\small\color{ink}TECHNICAL APPENDICES}
 \pdfbookmark[0]{Technical appendices}{appendices}
@@ -9661,4 +9892,29 @@ The two modules in \texttt{bridge/} select compatible imports. \texttt{SkyClock}
 \sub{What reaches the receiver}
 \route{19.3.6}{A nonzero exchange and the role of losses}
 The separate \href{https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/5a8e8e3486d8bb0aa4f0bbb5fe9b75c15b1515fc/supplements/source-exchange}{source exchange supplement} contains \texttt{RadiationMix}, \texttt{Incoming}, \texttt{ReceivingShell}, \texttt{Joined} and \texttt{Leakage}. Its proof count is separate. The construction assumes the transfer and local matching laws.
+\clearpage
+\pdfbookmark[1]{Finite resolution and common corrections}{finiteguide}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Finite resolution and common corrections\par}
+The directory \texttt{finite/} contains ten study modules. Its verifier compiles the necessary angular dependencies, checks the new statements and imports the ten modules together. The 77 checked declarations include intermediate lemmas. They exclude the 19 supporting modules.
+
+\sub{From interval data to a consistency test}
+\route{16.40}{A common correction for a finite set of observations}
+\texttt{JointBox.simultaneous} applies geometric separation to the error box and the model subspace. \texttt{CorrelatedBox.mixed} treats shared calibration patterns and unrestricted nuisance directions. These general results concern the feasibility of linear data. The angular application below specifies a physical measurement model.
+
+\sub{One prediction and two simultaneous predictions}
+\route{16.41}{The weights for a reserved direction}
+\route{16.42}{How a shared calibration changes the exact threshold}
+\texttt{SkyBound.compatible\_iff} gives the single positive-direction test. \texttt{SharedSky.separate} and \texttt{threshold} exhibit the joint failure and prove optimality for opposite residuals. \texttt{SharedBias.threshold} extends it to a bounded shared correction. The rational control independently obtains the two rows from the directional monomials.
+
+\sub{Clock, optical and transfer controls}
+\route{16.43}{When the finite clock interval is sharp}
+\route{16.44}{Joint radiation intervals and a reserved test}
+\route{16.45}{Optical power from two windows}
+\route{19.3.7}{Delivery efficiency and a shared zero}
+See \texttt{FinitePairs.sharp\_cap}, \texttt{RadiationIntervals.predict7}, \texttt{OpticalChecks.gain}, \texttt{Receiver.pulse\_threshold} and \texttt{PulseLoss.reversal}. The synthetic calculations do not estimate experimental noise.
+
+\sub{Further references for Section 16.40}
+\hypertarget{ref117}{[117]} S. Boyd and L. Vandenberghe. \href{https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf}{Convex Optimization}, Cambridge University Press (2004), Section~2.5.1. The proof uses strict separation of a compact convex set from a disjoint closed subspace.
+
+\hypertarget{ref118}{[118]} E. Walter and H. Piet-Lahanier. \href{https://www.sciencedirect.com/science/article/pii/037847549090002Z}{Estimation of parameter bounds from bounded-error data. A survey}. Mathematics and Computers in Simulation 32 (1990), 449--468.
 \end{document}

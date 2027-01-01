@@ -1,7 +1,7 @@
 # On the Relational Foundations of Physical Reality
 
 **Operational Unification of Gravity, Electromagnetism and Quantum Dynamics**  
-Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.26 · 1 January 2027
+Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.27 · 1 January 2027
 
 This supplement contains the manuscript, mathematical proofs, experimental comparisons and independent reference calculations. OKHAM contributed to the original research. The public checks use only the equations, physical inputs and mathematical statements. They do not require access to any private system.
 
@@ -22,11 +22,13 @@ sha256sum --quiet -c SHA256SUMS
 python3 -B reproduce.py
 ```
 
-Expect `PASS 51 commands`. This counts top-level invocations. Three cover [clock and curvature comparisons](observations/README.md). One checks the clock table exactly, one runs six gravity controls and one compares the clock, light and surface calculations using rational inputs. The driver runs the numerical and finite checks in a temporary working copy. It compares selected outputs with the supplied reference data. Some floating-point results vary in their final digits. The driver reports any use of its relative tolerance of 10⁻¹², with no absolute allowance. Exact rational outcomes are checked separately. To verify the standalone integer statements with Lean and a compiled Mathlib, use `lean identities/Arithmetic.lean`. The [formal verification instructions](#check-the-formal-results) describe the separate builds for the physical models. The driver checks their inventories and selected historical records. A successful numerical run does not establish a formal proof.
+Expect `PASS 55 commands`. This counts top-level invocations. Four cover [finite resolution and shared errors](finite/README.md). Three cover [clock and curvature comparisons](observations/README.md). One checks the clock table exactly, one runs six gravity controls and one compares the clock, light and surface calculations using rational inputs. The driver runs the numerical and finite checks in a temporary working copy. It compares selected outputs with the supplied reference data. Some floating-point results vary in their final digits. The driver reports any use of its relative tolerance of 10⁻¹², with no absolute allowance. Exact rational outcomes are checked separately. To verify the standalone integer statements with Lean and a compiled Mathlib, use `lean identities/Arithmetic.lean`. The [formal verification instructions](#check-the-formal-results) describe the separate builds for the physical models. The driver checks their inventories and selected historical records. A successful numerical run does not establish a formal proof.
 
 **What can be reproduced.** The exchange studies use exact rational elimination. The finite studies compare observations and continuations. The [integer calculations](identities/README.md) include direct Lean proofs of 257 statements and a counterexample to one proposed equality. Empirical checks use published data or the summaries specified for each study. Timing tests are optional. The distribution includes neither the original research software nor the raw trajectories of the separate particle simulation. Its aggregate data support consistency checks only. Physical interpretation and generalization require evidence beyond these tests.
 
 ## Where to start
+
+**Finite precision.** Sections 16.40–16.45 ask whether light and clock measurements admit a common correction. Section 19.3.7 compares a pair of pulses at fixed and changing efficiency. The [formal guide](finite/README.md) identifies 77 checked declarations in ten additional modules. Section 21.3.10 summarizes the three proposed tests.
 
 **From clocks and light to curvature.** Sections 16.30–16.31 state the equilibrium and calibration assumptions. Sections 16.32–16.35 combine opposite clock pairs with nine light directions, identify a remaining tidal freedom and check a spherical surface law inside matter. Sections 16.36–16.39 examine the exterior, optical resolution and the need for an independent scale. The [observation guide](observations/README.md) connects each calculation to its inputs and formal checks.
 
@@ -182,9 +184,11 @@ With Tectonic, Liberation Serif, Liberation Sans and DejaVu Sans Mono installed,
 SOURCE_DATE_EPOCH=1798761600 tectonic On_the_Relational_Foundations_of_Physical_Reality.tex
 ```
 
-Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.26_Public` to the generated PDF name.
+Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.27_Public` to the generated PDF name.
 
 ## Check the formal results
+
+Run `bash finite/verify.sh` for the [additional formal checks](finite/README.md#formal-verification) with the absolute Lean library paths described there.
 
 For Sections 16.30–16.39, follow the [three isolated verification procedures](observations/README.md#formal-checks). The audit covers 155 clock declarations, 280 gravity declarations and 12 linking the two groups. These 447 checks include intermediate lemmas. The transcripts list the declared logical dependencies. The interpretation of the measurements and the physical laws used as hypotheses require separate justification.
 

@@ -1,0 +1,3 @@
+Shared bias. Two contrasts and 196 feasible boundary constructions.
+Surface range [1197,1203]/1400. The proposed [298,299]/350 fails.
+Six window checks. A 45-degree physical rotation can give a false variance of 1.

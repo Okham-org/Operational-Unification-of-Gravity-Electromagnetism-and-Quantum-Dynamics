@@ -90,6 +90,9 @@ def run(folder):
     if "PASS synthetic clock and curvature comparisons" not in bridge.splitlines():
         raise ValueError(f"Incomplete clock and curvature checks\n{bridge}")
     print(bridge.strip())
+    for study in ("controls", "heterogeneous", "crosschecks", "pulses"):
+        check(f"finite/{study}.py", reference=f"finite/{study}.txt")
+    print("Finite resolution, shared calibration, optics and pulse controls passed.")
     print(f"PASS {count} commands. Formal compilation and machine-dependent benchmarks are separate.")
 
 

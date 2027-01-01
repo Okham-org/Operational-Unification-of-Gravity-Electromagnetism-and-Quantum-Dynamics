@@ -8,7 +8,7 @@ In the standalone ZIP, the folder containing this guide plays the role of `sourc
 
 ## Numerical checks
 
-From the [full source directory](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/main/source), `python3 -B reproduce.py` runs the full numerical suite. It counts the three observation checks below as three of its 51 commands. To run just these checks, start in `source/observations` and use Bash and Python 3.12 without optimization. These scripts need only the standard library.
+From the [full source directory](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/main/source), `python3 -B reproduce.py` runs the full numerical suite. It counts the three observation checks below as three of its 55 commands in edition 0.27. To run just these checks, start in `source/observations` and use Bash and Python 3.12 without optimization. These scripts need only the standard library.
 
 ```bash
 set -eo pipefail

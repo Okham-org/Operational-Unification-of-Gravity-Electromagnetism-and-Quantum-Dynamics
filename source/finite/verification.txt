@@ -1,0 +1,108 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+ca687930debe4d182c68336cb7015f1400d8bea8097e86132da61a332d403ccf  Modelos.lean
+690dd9a42cd272f974f5b9fd948cead25b45569c61b016e681361e5258d20620  ResponseLaw.lean
+deb44964f4d6fdbe68abc6cbacc0ab169faa011c631438459b88ab602c84cf53  ResponseNetwork.lean
+c37562f172b2e07d78b2d3e0b75a608763c8aa2db2beb734efe58db9da76a217  RadialGravity.lean
+a18736760c8c08eecaaf4b7a3988b2eb1a283ad4e1da29f32f69749a85318c8e  ClockSimilarity.lean
+2f8f26d7af3656f9e98c13af3d8471ad7c512e541b1006ee955f208f9801d574  Shell.lean
+bebc3f0d0a055ba1949ce36d9aedb9f00a69db1bbbd7c6efb64e1eb9ff1ef67d  Rigidity.lean
+97dcf15d02e386be8285bb2cb96bb467a8dbb9052a18aa955962aaf119ff5041  Exchange.lean
+515d20063181ff13f5f5a1ab9a3cc4fd10fd74be167f0e8e99e48e6a142e925b  Matter.lean
+f9fb90e1ce0a2ace106404a764b471a1a7f30f6854de8feda2611b51153aa1c1  Beam.lean
+03678caed3cd2008da231028f7fe098d7b88155def8748ba17165c3bd528ed78  Flux.lean
+17bbf897d2ffad779895c306b6207569ecabf4950c477d888213d50ef2df0424  ExteriorField.lean
+6a4e3c18073891c064a9313dab2baa1e43877754195991b756a6d497b59d5284  Komar.lean
+4f4fb4b971bdef3c0bbc3e887307648e9f2daad54e23d706350735fa2c48fe13  Cases.lean
+82de5f998790b831fe4ad481f98828a1b0f3fc8f4037708bfbd69465050120a4  Tests.lean
+e34d9e7115d25b806e12ed3a61cb9c464dac111222fd1285a22ac8236b24da59  Active.lean
+bd5a73879bb5b19b944bf22e2c200fba96c6fc4393e5575e3358a1acfe50f025  Layers.lean
+4a8bc604fdc3ffbe7da4db2223ec4d033b25ecd94fe32a26e3c2cbded650a53e  Resolution.lean
+8d6decb301000fef21f2a267cb95a8dca84ed5a6461755c75b51d36802558212  Sky.lean
+32557e22251925cc7ff219957b7bded38b1bf2dd99784528707a89add6db8e38  JointBox.lean
+7b86137e5aeeecadf48795c8b9af1c25a7518e66e23657eea247b525dd2f3939  SkyBound.lean
+13b421bbfb91eaeec9aa9341e8c11346fb900b95a969933adc9c0d45268ea907  SharedSky.lean
+2b8bc2266174176068a287833348a2b5404088341f3368cb56328d83c1672a56  FinitePairs.lean
+c7d2c21bbf9867ca4fc32af2afcf49f1439e32bc6e77809c6633d0740d9c2c44  Receiver.lean
+9c2cda9ee429212cf6918348a9eb0909c3c0e64e81b07a7bd6783b2c76516245  SharedBias.lean
+90c6cf54bba5d57568bcddacea215eb11bd927db3eb45604b5777bf95079c55b  RadiationIntervals.lean
+90230116f6cb3ea0231382feb56198852463270f967f3001a87624d9d338ea32  CorrelatedBox.lean
+bfd5db1198b936e488b9b0518f8e8e11711a3e1b78b67482962d7f69f281f84b  OpticalChecks.lean
+9f9f2d71ca9b9aadb600ce9f0388d705b1f12013a79d117673b544c2f4de1ff1  PulseLoss.lean
+'JointBox.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointBox.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.weights_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.weights_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.predict_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.exact_prediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.interpolates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.predict_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.residual_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.predict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.residual_two_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.adjust_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.adjust_prediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SkyBound.compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedSky.reverse_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedSky.combination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedSky.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedSky.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedSky.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.sharp_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.three_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.scale_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.scale_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.scale_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.scale_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.clock_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.signs_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FinitePairs.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receiver.one_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receiver.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receiver.pulse_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Receiver.separate_efficiencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBias.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedBias.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.density_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.zero_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.predict7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.tighter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.quarter_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RadiationIntervals.independent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.read_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.read_effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.read_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.annihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.null_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CorrelatedBox.exact_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalChecks.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalChecks.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalChecks.rejection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalChecks.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpticalChecks.example_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseLoss.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseLoss.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PulseLoss.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 77 distinct checks in 10 study modules, plus 19 dependencies
