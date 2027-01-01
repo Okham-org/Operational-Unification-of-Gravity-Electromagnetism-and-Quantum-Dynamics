@@ -1,0 +1,150 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Checking Eta
+Checking Circuits
+Checking Projection
+Checking FeedbackCircuit
+Checking Controller
+Checking Analog
+Checking Composition
+Checking Square
+Checking Multiples
+Checking SquareMultiples
+Checking CubeScale
+Checking CubeProduct
+Checking TailBound
+Checking Calculator
+Checking Nested
+Rebuilt all 15 public dependencies
+Checking Grid
+'ArmCube.unit_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.recover_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.ray_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.Rounded.plane_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.decode_eq_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.decode_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.snapCoord_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.snapCoord_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.snap_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.snap_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Scale
+'Okham.Eta.dyadic_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_total_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_total_tolerance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.uniform_arm_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.dyadic_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sensor
+'ArmPlan.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.from_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.sensed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Alias
+'ArmCube.alias_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.alias_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.alias_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.no_dyadic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Blind
+'ArmBlind.hidden_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.mesh_refusal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.indistinguishable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.no_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.exact_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.unique_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.midpoint_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.stop_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmBlind.first_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ResolutionJoin
+'ArmPlan.join1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.join8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.common' depends on axioms: [propext]
+Checking Plan
+'ArmPlan.test_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.half_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.grid_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.tail_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.bits_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.search_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.count_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ClosedLoop
+'ArmPlan.arm_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.eta_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.closed_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Probe
+'ArmPlan.probe_measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.probe_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.probe_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.probe_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ratio
+'ArmPlan.divisor_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.ratio_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.ratio_prior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.ratio_prior_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.ratio_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Limits
+'ArmPlan.step_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.last_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.readout_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FinitePilot
+'ArmPlan.finite_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.finite_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.finite_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Termination
+'ArmPlan.snap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.upper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.H_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.P_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.delta_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.V_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.below_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.pilot_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.radius_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.eventually_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.first_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.finite_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Screen
+'ArmPlan.upper_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.finite_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Selector
+'ArmPlan.in_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.available' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmPlan.eventually_available' depends on axioms: [propext, Classical.choice, Quot.sound]
+94 checked statements in 15 new Lean modules
+Checking Demo
+8 executable Lean checks passed
+PASS 20 exhaustive comparisons, ties and three refusals
+PASS 135 additional exhaustive comparisons near thresholds
+eps=1/200, cap=15: 32 arms, 15 bits, cost=512
+eps=1/200, cap=24: 16 arms, 17 bits, cost=288
+128 terms, b=22: tail=6.210810896e-05, grid=6.103521446e-05, ratio=1.568675675e-06, total=0.0001247119991
+128 terms, b=23: tail=6.204846973e-05, grid=3.051759268e-05, ratio=7.843371224e-07, total=9.335039953e-05
+Exact rational runs. Last column bounds error by a separate integral test.
+p  eps    arms bits cost    value            certificate   check
+2  1e-02    16  13    224  1.640869140625   0.00916786   0.00406493
+2  1e-04   128  23   3072  1.644873380661   9.33504e-05   6.06874e-05
+2  1e-06  1024  36  37888  1.644933113770   9.85442e-07   9.54328e-07
+3  1e-02     8  11     96  1.201171875000   0.00890042   0.000885028
+3  1e-04    32  20    672  1.202033996582   6.63175e-05   2.29066e-05
+3  1e-06   128  28   3712  1.202056606611   9.74308e-07   2.96549e-07
+4  1e-02     4  12     52  1.081194196429   0.00891003   0.00112904
+4  1e-04    16  18    304  1.082310267857   9.11813e-05   1.29659e-05
+4  1e-06    32  27    896  1.082322708198   9.10373e-07   5.25513e-07
+Complex binary64 diagnostics only. Last column is a numerical difference.
+(2+3j) 0.0001  128 arms, 24 bits, 0.79803787-0.113727922j, 9.4624852e-05, 2.28221e-05
+(0.5+3j) 0.05  2048 arms, 18 bits, 0.532981239-0.0841724101j, 0.046522661, 0.00528156
+PASS adaptive arm checks

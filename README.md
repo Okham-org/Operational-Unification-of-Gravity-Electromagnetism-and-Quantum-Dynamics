@@ -6,7 +6,7 @@
 
 [Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.30_Draft.pdf) · [Cover and abstract](Cover_v0.30.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.30_Draft_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
-[Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md) · [Pendulum projection and adaptive control](supplements/pendulum-projection/README.md)
+[Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md) · [Pendulum projection and adaptive control](supplements/pendulum-projection/README.md) · [Adaptive resolution](supplements/pendulum-resolution/README.md)
 
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
@@ -30,6 +30,12 @@ The [twelve thematic PDFs](readings/v0.30/README.md) reproduce all 377 article p
 The same chapters ask which rules a new exchange invalidates. Under a fixed linear response on the plane, three complete readings can determine a conserved quantity. The points (4,0), (3,2) and (5/2,3) identify a reading proportional to **2x+y**. Another law fits the entire orbit but disagrees on a new preparation. For two linear responses with the contraction and identification hypotheses of Section 20.19, a common nonconstant continuous invariant exists exactly when the two directions of change are parallel.
 
 [Proofs and examples](source/arm/README.md) · [Guía en español](source/arm/README.es.md) · [158 audited declarations](source/arm/verification.txt) · [Download the arm study](Arm_Calculations_v0.30.zip)
+
+### How much resolution does a calculation need?
+
+A [supplement to draft 0.30](supplements/pendulum-resolution/README.md) asks how an arm can choose both the term count and the measurement grid without knowing the answer. For ζ(2) at a requested absolute error of 0.005, a selector limited to 15 fractional bits takes 32 terms. Given up to 24 bits, it chooses **16 terms at 17 bits** under the same cost rule. The certificate accounts for truncation, coordinate rounding and uncertainty in the divisor. It requires a repeatable signal and a record of the second arm’s completed turns.
+
+[94 Lean declarations and eight executable checks](supplements/pendulum-resolution/verification.txt) · [Guía en español](supplements/pendulum-resolution/README.es.md) · [Download with public dependencies](Pendulum_Resolution.zip)
 
 ## What can two receivers tell us without a known zero?
 
