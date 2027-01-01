@@ -1,0 +1,43 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+'ArmCircuit.Circuit.eval_shift' depends on axioms: [propext]
+'ArmCircuit.Circuit.eval_select' depends on axioms: [propext]
+'ArmCircuit.universal' depends on axioms: [propext, Quot.sound]
+'ArmProjection.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.radius_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.quadrature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.no_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.least_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.period_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.order_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.nand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmProjection.finite_logic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.middle_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.geometric_readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.blind_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.only_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSampling.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFringe.amplitude_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFringe.arm_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFringe.four_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmFringe.zero_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+125 synthetic five-sample sequences, first four used for identification.
+Maximum absolute residuals: withheld coordinate 2e-15, squared radius 2.55e-15.
+Three-sample ambiguity verified. The fourth centered readings are 0 and -0.6.
+Synthetic balanced port. Exact first four: 9/10 29/50 49/250 69/1250
+Identified cosine, visibility squared and withheld probability: 3/5 4/5 1689/6250
+256 three-input Boolean functions, 2048 evaluations, all correct.
+A single two-pulse sum cannot distinguish input order 01 from 10.

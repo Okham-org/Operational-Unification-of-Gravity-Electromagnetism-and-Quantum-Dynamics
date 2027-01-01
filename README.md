@@ -6,7 +6,7 @@
 
 [Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft.pdf) · [Cover and abstract](Cover_v0.29.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
-[Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md)
+[Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md) · [Pendulum projection](supplements/pendulum-projection/README.md)
 
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
@@ -126,6 +126,12 @@ The [weighted balance study](supplements/bsd-balance/README.md) asks whether int
 The [denominator criterion](supplements/bsd-balance/Full389.lean#L54) gives a precise arithmetic target that would imply $D=1$. The required integrality has yet to be established independently. This argument proves neither the exact coefficient nor the triviality of the Tate–Shafarevich group.
 
 [Download the balance ZIP](BSD_389_Weighted_Balance.zip) · [Numerical controls](supplements/bsd-balance/controls.txt) · [Lean audit of 63 new theorems](supplements/bsd-balance/verification.txt)
+
+## What one pendulum arm can predict
+
+Two readings a quarter turn apart determine the response to every sequence of holds and quarter turns. The invariant of a fixed step also transfers to the balanced analyzer in Section 17.5. Four equally spaced probabilities predict a fifth under a stable amplitude and a nondegenerate step. The appendix gives an exact synthetic check and shows which extra operations turn the projection into a finite Boolean gate.
+
+[Two-page appendix](supplements/pendulum-projection/Pendulum_Projection.pdf) · [Lean proofs and reproduction guide](supplements/pendulum-projection/README.md) · [Guía en español](supplements/pendulum-projection/README.es.md) · [Download the complete appendix](Pendulum_Projection.zip)
 
 ## Run a first check
 
