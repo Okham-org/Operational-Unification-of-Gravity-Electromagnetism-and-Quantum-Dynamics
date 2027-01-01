@@ -9,7 +9,7 @@
 \definecolor{ice}{RGB}{238,246,246}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
-\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.25}
+\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.26}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad /\quad Relational Foundations of Physical Reality}
 \fancyfoot[R]{\sffamily\small\color{sea}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -43,15 +43,17 @@ Operational Unification of Gravity, Electromagnetism\\and Quantum Dynamics\par}
 \vspace{5pt}
 \textbf{Alejandro Teixeira Muñoz}\qquad
 \href{https://orcid.org/0009-0004-0151-035X}{ORCID 0009-0004-0151-035X}\\
-Independent researcher\quad $\cdot$ \quad 31 December 2026
+Independent researcher\quad $\cdot$ \quad 1 January 2027
 
 {\color{sea}\rule{\linewidth}{0.7pt}}
 \sub{Abstract}
 Can field and spin measurements predict how clocks in another system respond to an energy transfer? We test operational unification by comparing independently calibrated preparations.
 
-Three axioms specify a stable reference, energy balance and the recording of change. They permit both fixed and evolving interactions. When marginal loading cost equals the relative clock rate, independence of a pair interaction from a third load is equivalent to an affine law for the squared rate in distant energy. A conservative nonlinear source violates this independence even at fixed boundary.
+Three axioms specify a stable reference, energy balance and the recording of change. With reversible work and calibrated thermal contact we derive $d\log N=-dp/(\rho+p)$ for a relative clock rate $N$ before choosing a metric. A single fluid can conceal different responses to pressure.
 
-In static Einstein gravity, density, pressure, geometry and boundary data constrain clock rates. Proper time, magnetic flux and quantum level splitting determine an interference signal. In an expanding model, a quantum state supplies current and stress to a classical geometry that acts back on it. We connect these calculations through a common coupling.
+Nine suitably chosen null directions determine a symmetric tensor up to a multiple of the metric. Three clock pairs supply the missing component if both probes measure the same Ricci tensor in the same frame and at the same scale. In a static sphere we relate this measurement to the radial change of surface mass. Two sets of additional assumptions select the same exterior profile.
+
+Proper time, magnetic flux and quantum level splitting determine an interference signal. In an expanding model a quantum state sources classical fields that govern its evolution. A second system tests whether the coupling inferred from those fields predicts how a source responds to the energy it receives.
 
 \claim{A joint test without an input value of Newton's constant.}{For a flat expanding source with twelve equivalent sectors and two stationary Schwarzschild exteriors, all with zero cosmological constant, a common coupling requires
 \[
@@ -62,9 +64,9 @@ In static Einstein gravity, density, pressure, geometry and boundary data constr
 \]
 The left side uses signed flux pairs $\mathbf n_j$ in units of the flux quantum, the spin and field response $\chi$ and the fine-structure constant. The lengths $\eta_\perp,\eta_A$ and net transfer $d_\infty$ use a shared reference frequency. Changing it preserves the test. The field data, first clock scan and measured transfer predict the second compactness $\zeta_2$.}
 
-We also derive conditional optical, thermal and resolution bounds. The axioms leave the action and constants open. Published observations test individual inputs. The joint prediction awaits an experiment. Appendices~B and F test which conclusions follow from arithmetic comparisons, clock measurements and a joint quantum phase.
+The analysis separates optical resolution from physical focusing and source response from energy lost in transit. The action and absolute coupling remain open. Published observations test individual inputs. The joint prediction awaits an experiment.
 
-{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part21.3.8.1}{Effect of a third load, Section~21.3.8}\quad $\cdot$\quad Selected proofs checked in Lean.\\
+{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part16.33.1}{Light and clocks, Section~16.33}\quad $\cdot$\quad Selected proofs checked in Lean.\\
 This preprint has not been peer reviewed.\par}
 \vfill
 \noindent\hyperlink{map.1}{\sffamily\color{sea}\textbf{Principal equations and tests}\hfill p.\,2\quad$\longrightarrow$}\par
@@ -85,7 +87,7 @@ In a static orthonormal frame, with $c=1$, the Einstein equation gives
 Energy density and principal pressures enter together. Recovering a rate ratio from this local equation also calls for spatial and boundary data. For radiation the stress trace vanishes, yet the source of the clock field need not vanish.
 \route{16.19.3}{One clock for many different processes}
 \route{16.23}{Stress, geometry and the reconstruction of clock rates}
-\route{16.27.1}{Curvature, radiation and a prediction for interference}
+\route{16.33}{Light directions, clock pairs and a pressure measurement}
 
 \sub{From a clock comparison to a detection probability}
 For a charged clock with equally populated levels on prescribed arms, the fringe coefficient is
@@ -211,8 +213,8 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \sub{III\quad From a source to a relative clock rate}
 \route{16.10.3}{How work, a third load and a squared clock rate connect}
 \route{16.13}{Which features of space can clocks distinguish?}
-\route{16.19}{Common generators, tidal measurements and exterior mass}
-\route{16.23}{Stress, boundary data, radiation and inverse curvature}
+\route{16.23}{Stress, boundary data and relative clock rates}
+\route{16.30}{Thermal contact, curvature and optical resolution}
 
 \sub{IV\quad What does the quantum probe see?}
 \route{17.3.1}{Energy paths, contrasts and absolute transmissions}
@@ -237,7 +239,7 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \route{19}{Reserved measurements of phase, energy and curvature}
 \route{19.3.4}{A third estimate and tests of the radial law}
 \route{20}{Competing hypotheses and bounds from charged states}
-\route{21}{Conclusions and fourteen results for independent review}
+\route{21}{Conclusions and seventeen results for independent review}
 
 \sub{Technical material}
 \route{A.1}{Records, mathematical comparisons and computation}
@@ -3048,6 +3050,299 @@ Eliminating $\rho$ gives $\kappa\rho_0/w=(1-N)N^3$. Its right side is zero at bo
  \end{array}
 \]
 For instance, $N=7/15$ and $N=14/15$ yield exactly the same reservoir load. Their local densities differ by a factor of sixteen. A measurement inside the cell distinguishes them. This threshold belongs to the single-cell law (\texttt{PhotonClosure}). Neither dynamical stability nor a threshold for a relativistic star follows from the count.
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.30}{From energy exchange to clock rates}
+The same reservoir load can support two local rates (Section~16.29). What changes if we measure the density and compare the systems directly? Begin with an additive capacity $V$ without assigning it a spatial geometry. Throughout Sections~16.30--39, $N>0$ denotes a relative rate. A duration along a moving trajectory will require a separate rule.
+
+\sub{Reversible work and a common instrument}
+Let a single component have energy $E$, density $\rho=E/V$, pressure $p$ defined by reversible work, and extensive entropy $S=V\sigma(E/V)$. Assume no other charges, $\sigma'>0$ and $\rho+p>0$. At unit capacity, stationarity of entropy under $dE=-p\,dV$ gives
+\[
+  0=\sigma(\rho)-(\rho+p)\sigma'(\rho).
+\]
+Exchange energy with one reference reservoir. For a transfer parameter $h$, let the two entropies add as $U(e+h)+\sigma(\rho-rh)$ at fixed capacities. A local maximum at zero gives $U'(e)=r\sigma'(\rho)$. This fixes an exchange price.
+
+Now let the reference and local clock increments be $A$ and $N$, with positive frequencies $\nu,\mu$ and matched counts $\nu A=\mu N$. In fixed reference units the two probe energy functions are continuous and additive on signed frequency increments, with the same nonzero value at one. Thus $r f(\nu)=g(\mu)$ gives $r\nu=\mu$, and $rN=A$. Different unknown gains would allow any positive pair of clock increments at the same price.
+
+\sub{A balance before choosing a metric}
+With the same reference $A$ and $\beta=U'(e)>0$ for every preparation, $N\beta=A\sigma'(\rho)$. Take a differentiable family of densities and pressures. The work identity gives
+\[
+ \log N=\log\frac{A\,\sigma(\rho)}{\beta(\rho+p)},
+ \qquad \boxed{d\log N=-\frac{dp}{\rho+p}} .
+\]
+The two density variations cancel. The differential compares preparations. It requires neither an external time coordinate nor a prior assumption that $N$ is differentiable. At constant $p/\rho=w>0$ the finite comparison is
+\[
+ \frac{N_B}{N_A}=\left(\frac{\rho_A}{\rho_B}\right)^{w/(1+w)}.
+\]
+For radiation a sixteenfold density increase halves the rate. The thermal power law has a predecessor in \hyperlink{ref109}{[109]}. The additional step here specifies how the instrument reads it.
+
+\claim{Scope.}{The three axioms alone supply neither the entropy law nor probe calibration. A power entropy gives a mathematical example for each $w>0$. Existence of this example does not select a physical equation of state.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.31}{Can clocks test a pressure coefficient?}
+Suppose an independent instrument returns $Q$. Express its response at the reference as $Z=NQ$. Assume one continuous additive map $F:\R^2\to\R$ for all preparations, with $dZ=F(N\,d\rho,-\rho\,dN)$. Choosing those two inputs is a physical hypothesis. Continuity and additivity then give two constant gains $a,b$.
+
+\sub{Classification along an exchange path}
+Since $N\,dp=-(\rho+p)\,dN$, we have $d(Np)=-\rho\,dN$. Therefore
+\[
+ dZ=aN\,d\rho-b\rho\,dN=d\!\left[N\{a\rho+(a+b)p\}\right].
+\]
+On a connected differentiable path the full family is
+\[
+ \boxed{Q=a\rho+(a+b)p+C/N}.
+\]
+Every such choice satisfies the differential law. Fixing $Z$ at one reference fixes $C$ for specified gains. With a known zero $C=0$, the choice $a=1/2$, $b=1$ gives the isotropic active combination in Section~16.23 after absorbing the Einstein coupling. We next ask what data could select this choice.
+
+\sub{Why observing radiation is insufficient}
+At fixed $w=p/\rho$, all the gain pairs $(a+wd,b-(1+w)d)$ give the same reading for any $d$. With the same instrument and a known zero, two states with $\rho_1p_2-\rho_2p_1\ne0$ determine the gains. The following ratios are exact synthetic tests.
+\begin{center}
+\renewcommand{\arraystretch}{1.34}
+\begin{tabular}{@{}cccc@{}}
+$w$ & $Q/\rho$ for $(1/2,1)$ & $Q/\rho$ for $(2/3,1/3)$ & Role\\\hline
+$1/3$ & $1$ & $1$ & Common reading\\
+$1/6$ & $3/4$ & $5/6$ & Separate the gains\\
+$1/4$ & $7/8$ & $11/12$ & Reserved prediction
+\end{tabular}
+\end{center}
+At $w=1/4$ the predicted ratio is the mean of the other two. Thus $1$ and $3/4$ predict $7/8$ without using the third reading. A common unknown $C$ requires three independent rows $(N(\rho+p),Np,1)$ before reserving another state. Independent offsets defeat this design.
+
+\claim{Independent preparation.}{Determine the source variables by a separate procedure, match the reference and vary $w$. Generating $Q$ from the proposed pressure coefficient would remove the test. The next sections specify what a tidal interpretation requires.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.32}{Removing acceleration from clock pairs}
+We now add local geometric structure. Use an orthonormal frame of signature $(-,+,+,+)$, $c=1$, and calibrated displacements. In the matter comparisons through Section~16.39 use $\Lambda=0$ and absorb $8\pi G/c^4$ into both energy density and pressure. In particular these variables have units of inverse length squared. These choices do not follow from the energy ledger.
+
+\sub{Two opposite displacements}
+Compare a central clock with two neighbouring clocks at displacements $\pm\epsilon$ along one axis. For equal Fermi coordinate intervals set $R_\pm=d\tau_\pm/d\tau_0$. Assume the expansion
+\[
+ R_\pm^2=(1\pm A\epsilon)^2+q\epsilon^2+o(\epsilon^2).
+\]
+The sign of $q$ fixes our curvature convention. A nonrotating local frame with neighbours momentarily at rest supplies the physical model \hyperlink{ref110}{[110]}. The observed odd part $(R_+^2-R_-^2)/(4\epsilon)$ tends to $A$. The even part retains $A^2$. Subtraction gives
+\[
+ \boxed{q=\lim_{\epsilon\to0}\left[
+ \frac{R_+^2+R_-^2-2}{2\epsilon^2}-
+ \left(\frac{R_+^2-R_-^2}{4\epsilon}\right)^2\right]} .
+\]
+The calculation removes the unknown acceleration at that event. A fixed measurement error in the squared ratios can overwhelm the quadratic signal as $\epsilon$ shrinks.
+
+\sub{From three axes to an equilibrium test}
+For a comoving perfect fluid, identify $q_i=R_{0i0i}$ and use the temporal Ricci equation. Denote the corrected sum by $Q_T$ to distinguish it from the candidate response $Q$ of Section~16.31. We get
+\[
+ Q_T=\sum_{i=1}^{3}q_i=R_{00}=\frac{\rho+3p}{2},
+ \qquad p=\frac{2Q_T-\rho}{3}.
+\]
+If this same fluid satisfies the conditions of Section~16.30, its rate must obey
+\[
+ \boxed{d\log N=\frac{d\rho-2\,dQ_T}{2(\rho+Q_T)}} .
+\]
+We take the displacement limit separately at each state and differentiate the resulting profile. For radiation $Q_T=\rho$ and $d\log N=-d\log Q_T/4$.
+
+\claim{What is being compared?}{The balance follows from equilibrium and common calibration. The identification of the clock sum with the active matter density uses the local geometry and field law. Agreement is meaningful when the channels are read independently.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.33}{Nine light directions and one clock sum}
+Can two incomplete measurements determine a tensor together? Fix one event and one orthonormal frame. Normalize null vectors as $k=(1,n)$ with $|n|=1$. Assume that all directional readings come from the same symmetric form $T$,
+\[
+ F(n)=T(k,k)=T_{00}+2T_{0i}n_i+T_{ij}n_i n_j .
+\]
+A shift $T\mapsto T+c\,g$ leaves every reading unchanged because $g(k,k)=0$. This ambiguity survives even with access to the entire sky.
+
+\sub{Reconstruction and an independent check}
+Take the six directions $\pm e_i$ and the three directions $(3e_i+4e_j)/5$ for $i<j$. Set the time-time entry of a representative $T_*$ to zero. Antipodal differences determine the three $T_{0i}$, and antipodal sums determine the spatial diagonal in that representative. The three oblique readings then determine the off-diagonal entries. Thus $T_*=T+T_{00}g$.
+
+If the clock sum in Section~16.32 measures $T_{00}=Q_T$ in this same frame and at the same scale, the missing component is fixed.
+\[
+ \boxed{T=T_*-Q_T g}
+\]
+This construction assumes a local metric to define the frame and the null directions. It reconstructs a symmetric tensor at a point. It gives no global metric or propagation law.
+
+Any nine values on the specified directions admit an interpolant. Test it elsewhere. For each of two orthonormal axes in a plane, add the two opposite readings and sum over the axes. Rotating this pair in its plane must preserve the sum. For $F(n)=2+2n_1^4$, the rotation with cosine $3/5$ and sine $4/5$ gives a gap of $1152/625$. If every reading is within $\delta$ of a quadratic signal, the gap is at most $8\delta$, requiring $\delta\ge144/625$.
+
+\sub{When the tensor is Ricci}
+For a comoving perfect fluid in Einstein gravity every normalized null reading is $H=\rho+p$. Together with $Q_T$ and the equilibrium assumptions this yields
+\[
+ \boxed{p=Q_T-H/2,\quad \rho=3H/2-Q_T,\quad
+ d\log N=\frac{dH/2-dQ_T}{H}} \qquad (H>0).
+\]
+\claim{The remaining ambiguity.}{If $\Lambda$ is unknown, the temporal reading becomes $(\rho+3p)/2-\Lambda$. The shift $(\rho,p,\Lambda)\mapsto(\rho+d,p-d,\Lambda-d)$ preserves both readings. A common frame alone cannot distinguish these sources.}
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.34}{Which curvature does matter leave open?}
+A Ricci reconstruction still leaves a tidal freedom. Write $\mathcal J=R_{ab}R^{ab}$ and $\mathcal K=R_{abcd}R^{abcd}$. In the local fluid frame let $\mathcal E$ and $\mathcal H$ denote the electric and magnetic parts of Weyl curvature and write $D_W=\|\mathcal E\|^2-\|\mathcal H\|^2$. The orthonormal contractions give \hyperlink{ref111}{[111]}
+\[
+ \mathcal J=\rho^2+3p^2,\qquad
+ \mathcal K=\tfrac53\rho^2+2\rho p+3p^2+8D_W.
+\]
+At $\rho>0$, $p=w\rho$, the ratio used in Section~16.27.6 therefore satisfies
+\[
+ \boxed{\frac{\mathcal K}{\mathcal J}=
+ \frac{7+2w+3w^2}{1+3w^2}
+ \quad\Longleftrightarrow\quad D_W=\frac{2\rho^2}{3}} .
+\]
+For radiation $D_W=0$ gives a ratio of two. The spherical profile gives six. This explains why a pressure law alone cannot select that ratio. Algebraic curvature blocks at a point can realize any real ratio. Extending them to a solution of a field equation is a separate existence problem.
+
+\sub{Reading the missing components}
+Use the six plane choices in \texttt{TidalPlanes}. In each, repeat a tidal measurement for speeds $0,+v,-v$ with $0<|v|<1$. Multiply the moving readings by $1-v^2$ to remove the squared Lorentz factor. The resulting quadratic response is $s(v)=A+2vH_m+v^2D$. Thus
+\[
+ H_m=\frac{s(v)-s(-v)}{4v},\qquad D=\frac{s(v)+s(-v)-2s(0)}{2v^2}.
+\]
+Three axial and three bisector channels recover the three symmetric curvature blocks under the stated fluid and cyclic identities. A common positive gain on the eighteen readings cancels from the ratios. Rest readings alone miss the odd part.
+
+\sub{A signed vacuum test}
+In vacuum $\mathcal J=0$, so the ratio above is unavailable. At a negative mark $\mathcal K\le-Y$, $Y>0$, of the kind studied in \hyperlink{ref115}{[115, V]}, the magnetic part must be large. The six-channel norm bound gives at least one channel with
+\[
+             [s(v)-s(-v)]^2\ge v^2Y/5 .
+\]
+This tests a mark obtained independently. It neither predicts when a mark occurs nor requires that every collapse reach one.
+\clearpage
+
+\def\bookmarkDepth{1}
+\hd{16.35}{A local test of a spherical surface law}
+Return to the static spherical setting of Section~16.24. Use areal radius $r$ and the metric $ds^2=-W\,dt^2+dr^2/B+r^2d\Omega^2$, with $W=N^2>0$ twice differentiable, $B>0$ differentiable. Define
+\[
+ \lambda=\sqrt{B/W},\qquad \mathcal C=\lambda r^2 W'.
+\]
+Here $\mathcal C$ is twice the geometrized Komar mass in the asymptotically normalized static convention \hyperlink{ref114}{[114]}. It has units of length. The clock sum $Q_T$ is a local curvature and has different units.
+
+\sub{The same source measured two ways}
+Multiply the static mixed components $-G^t{}_t,G^r{}_r,G^\theta{}_\theta$ by $r^2$ and add them with weights $1,1,2$. On substituting $B=W\lambda^2$ the sum becomes
+\[
+ \lambda\big[\lambda' r^2 W'+\lambda(2rW'+r^2W'')\big]
+ =\lambda \mathcal C' .
+\]
+Under the Einstein identification the sum is $r^2(\rho+p_r+2p_t)$. In the isotropic case, the clock comparison and this surface derivative obey
+\[
+ \boxed{\lambda\,\mathcal C'=2r^2 Q_T}.
+\]
+This comparison uses a radial derivative on a common static preparation. The differential in Section~16.33 compares equilibrium states. Only when the radial profile realizes such a family may one use $r$ to label both.
+
+\sub{An exact control inside matter}
+For the singular radiation profile in Section~16.27, fix a local normalization $C_0>0$. Then $W=C_0^2 r$, $B=4/7$ and, with the coupling absorbed, $Q_T=\rho=3/(7r^2)$. At every regular positive radius
+\[
+  \lambda\mathcal C'=2r^2\frac{3}{7r^2}=\frac67 .
+\]
+Directly, $\lambda=2/(\sqrt7 C_0\sqrt r)$ and $\mathcal C=2C_0r^{3/2}/\sqrt7$, giving the same derivative product. In contrast, a constant surface charge would require the active combination to vanish. It cannot be imposed throughout this radiation region.
+
+\claim{Test of the exterior assumption.}{Pressure can contribute even when the stress trace is zero. Constancy of $\mathcal C$ on a connected exterior requires a vanishing active sum there. Conservation of the total energy of a closed system alone does not impose that local condition.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.36}{Two routes to a common exterior}
+Writing $W=N^2$ merely names the squared rate. The measurable question is which power, if any, obeys linear composition over a shell.
+
+\sub{A shell, an orbit and two clocks}
+Take $U=W^s$, $s>0$. Impose the scalar shell average in three Euclidean spatial dimensions at every $r-h>R\ge0$, $h>0$, with the indicated integrals finite,
+\[
+ \int_{r-h}^{r+h} tU(t)\,dt=2hrU(r).
+\]
+This choice of weight is extra structure. Exact midpoint integration makes $rU(r)$ affine, so $U=A+C/r$. Locate a circular null orbit at $a>R$ independently \hyperlink{ref113}{[113]}. Suppose that static clocks give $W(2a)=2W(a)$. The orbit condition $(W/r^2)'(a)=0$ yields $-C/a=2sU(a)$. Consequently
+\[
+ 2^s U(a)=U(2a)=(1+s)U(a)
+ \quad\Longrightarrow\quad \boxed{s=1}.
+\]
+Strict convexity of $2^s-1-s$ leaves only the roots zero and one. With $W(\infty)=1$ we get $W=1-2m/r$, $m=a/3$. The clock ratio here is a proposed measurement.
+
+Take the whole domain $r>2m$. Let $L=B/W$ be differentiable and tend to one at infinity. Impose the reduced radial null convergence condition $-(r-2m)L'\ge0$ everywhere and the angular condition $1-L+(3m-r)L'/2\ge0$ for $r\le3m$. The first gives $L\ge1$. The second gives $L\le1$ up to the orbit, so monotonicity fixes $B=W$ throughout.
+
+\sub{Exchange across a family of sources}
+Alternatively let $E\in[0,1]$ label a normalized source load. At each radius assume a bounded response, $W_0=1$, and equality of the sum of two readings when equal loads are redistributed to an endpoint and the remainder. Then $W_E=1+E(W_1-1)$. Assume $W_1$ differentiable with nonzero derivative somewhere and limit one at infinity. On a common exterior $r>R\ge0$ require $\lambda_E\to1$ as $E\downarrow0$ at fixed $r$ and as $r\to\infty$ at fixed $E>0$.
+
+If $\mathcal C_E$ is independent of radius for every $E>0$, compare $\mathcal C_E/E$ at two radii and take $E\downarrow0$. This gives $r^2 W_1'=J_*\ne0$. Integration and then the large-radius normalization of $\lambda_E$ give
+\[
+ \boxed{B_E=W_E=1-J_*E/r,\qquad \mathcal C_E=J_*E}\qquad (0<E\le1).
+\]
+The two routes agree for $J_*E=2m$. Exchange leaves the sign and size of $J_*$ open.
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.37}{What does a change of resolution erase?}
+A scalar balance can hide the difference between two metrics. In fixed dimensionless units, for $r>2$ consider $W=1-E/r+dE/r^2$ and $B=1-E/r+bE/r^2$. All four rows below meet the same scalar accounting tests. At unit load the shell test on $W$ and null convergence separate independently.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+$d$ & $b$ & Shell average & Null convergence\\\hline
+$0$ & $0$ & Yes & Yes\\
+$0$ & $1$ & Yes & No\\
+$1/4$ & $1/4$ & No & Yes\\
+$1/4$ & $1/8$ & No & No
+\end{tabular}
+\end{center}
+A related ambiguity arises when the instrument combines rays or observations along a ray. Resolution now enters the data used to infer a curvature.
+
+\sub{A quadratic cost of combining observations}
+Use a common transported two-dimensional screen and a symmetric optical deformation matrix
+\[
+ M=\begin{pmatrix}a&b\\ b&d\end{pmatrix},\qquad
+ z=(a-d,2b),\qquad S(z)=|z|^2/2 .
+\]
+Why this quadratic form? Suppose a nonnegative cost $C$ vanishes at zero and takes equal values at equal radii. Require that splitting a mean $z$ into $z\pm u$ has the same excess cost at every centre. Then
+\[
+ C(z+u)+C(z-u)-2C(z)=2C(u).
+\]
+Choose $z$ and $u$ perpendicular. The common squared radius of $z\pm u$ is the sum of their squared lengths. Hence cost is additive in squared radius and, by nonnegativity, proportional to $S$. The normalization is still a choice.
+
+With normalized positive weights, let $D$ measure power absent from the mean. Direct subtraction gives
+\[
+ \boxed{D=\langle S(z)\rangle-S(\langle z\rangle)
+   =\tfrac12\operatorname{Var}(a-d)+2\operatorname{Var}(b)} .
+\]
+For groups of weights $p_i$ with consistent within-group weights, $D_{\rm fine}-D_{\rm coarse}=\sum_i p_i D_i\ge0$. This comparison keeps the same samples and groups them.
+
+\claim{Frame control.}{A common rotation preserves $D$. Take two equally weighted copies of $z=(2,0)$. Rotating only one to $(0,2)$ changes $D$ from zero to one while preserving both individual powers. Relative orientation must be established before averaging.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.38}{Focusing in an unresolved wave}
+Consider twist-free vacuum rays in a transported screen with affine coordinate $u$. On regular windows $[0,h_n]$, $h_n\downarrow0$, take the Jacobi matrix $J_n(0)=I$, $J_n'=M_n J_n$ and the vacuum focusing law $-\theta_n'=a_n^2+2b_n^2+d_n^2$, $\theta_n=\operatorname{tr} M_n$.
+
+\sub{Matching the optical measurements}
+Require $J_n-I\to0$ uniformly on the windows. The $11,21,22$ entries of the endpoint secant tend to $a,b,d$. Assume $\theta_n(0)\to a+d$ and $P_n=(\theta_n(0)-\theta_n(h_n))/h_n\to P$ finite. The integrated focusing law bounds the mean square of $M_n$, so replacing $M_nJ_n$ by $M_n$ in the mean introduces a vanishing error. Monotonicity controls the expansion throughout the window. Subtracting the resolved power yields
+\[
+ \boxed{\lim D_n=P-(a^2+2b^2+d^2)\ge0}.
+\]
+If a macroscopic Jacobi matrix starts at $I$ with this same symmetric first derivative and its area expansion has initial derivative $-P$, the right side equals minus the trace of its second derivative. Interpreting this as $R_{\rm eff}(k,k)$ uses the macroscopic Jacobi equation. One ray determines one contraction. Section~16.33 describes the angular test needed for a tensor.
+
+\sub{A family in which the distinction can be computed}
+In Rosen coordinates \hyperlink{ref116}{[116]}, set $f=\cos(\alpha u)$, $\alpha\ne0$, $\omega>0$, $p=2\alpha/\omega$, $q=\sqrt{1+p^2}$ and use the transverse metric
+\[
+ H=f^2\begin{pmatrix}q+p\cos\omega u&p\sin\omega u\\
+ p\sin\omega u&q-p\cos\omega u\end{pmatrix}.
+\]
+On a patch with $f>0$ the matrix formula
+$R_{uu}=-\operatorname{tr}(H^{-1}H'')/2+\operatorname{tr}((H^{-1}H')^2)/4$
+reduces to $-2f''/f-p^2\omega^2/2=0$. As $\omega\to\infty$ the metric tends to $f^2 I$ whose $R_{uu}$ is $2\alpha^2$. Taking curvature and taking this limit give different answers.
+
+Assume a parallel transported screen. For circular shear of frequency $\nu=q\omega$, a rectangular window gives
+\[
+ D(h)=2\alpha^2[1-\operatorname{sinc}^2(\nu h/2)],\qquad
+ \operatorname{sinc} x=\sin(x)/x,\quad \operatorname{sinc}0=1 .
+\]
+Quarter, half, one and one-and-a-half cycles hide respectively $18.94\%$, $59.47\%$, $100\%$ and $95.50\%$ of the power. Enlarging a window changes the sample. The fixed-sample inequality in Section~16.37 need not apply.
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.39}{Does curvature fix a duration?}
+For the singular sphere \hyperlink{ref112}{[112]}, $p=w\rho$ gives $\rho\propto r^{-2}$ and $N\propto r^{2w/(1+w)}$. A curvature growing as $r^{-4}$ sets a radial scale. A duration between two marks still requires a prescription for the moving clock.
+
+\sub{A counterexample with the same static readings}
+Fix a budget $H_0\ge1$ and let the source amount fall from $u$ to $v$ with $0<v<u\le1$. The observer holds the remainder and detects the change. Choose relative readings $\rho=u^{-4}$, $p=\rho/3$, $N/N_0=u$. At each state the curvature blocks of Section~16.34 can give $\mathcal K=8\rho^2$ and $\mathcal K/\mathcal J=6$. Between normalized marks $Y=u^{-8}$ and $Y^2$, consider
+\[
+ D_\alpha(u,v)=\frac{u^\alpha-v^\alpha}{1-2^{-\alpha}},
+ \qquad
+ \lim_{u\downarrow0}\frac{\log Y}{\log(1/D_\alpha(u,u^2))}=\frac8\alpha,\quad \alpha>0 .
+\]
+Each duration is positive, additive along the steps and equal to one from $1$ to $1/2$. One can even retain all durations of the $\alpha=3$ clock on any finite calibration set by changing the power only below its smallest amount and matching continuously. These are consistent records. They need not describe geodesics of the same spacetime.
+
+\sub{What selects the exponent}
+Use dimensionless readings $X=\rho/\rho_0$, $n=N/N_0=X^{-w/(1+w)}$, $w>0$. Add a mode $f>0$ with $f^2=X$ and a mark $Y=X^2$. For the measured interval $E>0$ set $B_*=Ef/n$ and $D=\log(1/E)\to\infty$. Then
+\[
+ g(w)=\frac{4(1+w)}{1+3w},\qquad
+ \frac{\log Y}{g(w)}-D=\log B_*,
+ \qquad \boxed{\frac{\log Y}{D}\to g(w)\ \Longleftrightarrow\
+ \frac{\log B_*}{D}\to0}.
+\]
+Radiation gives $8/3$ under this drift condition. A prediction needs an independent reason for the bound on $B_*$, since $E$ occurs inside it.
+
+\claim{Two different comparisons.}{Vacuum collapse V \hyperlink{ref115}{[115]} uses first signed marks. For $\kappa_*<2$ its index $4/(2-\kappa_*)$ agrees numerically with $g(w)$ exactly for $\kappa_*=(1-w)/(1+w)$. A window $(2,2+4/j)$ requires $(j-2)/(j+6)<w<1$, excluding radiation for covered $j\ge6$. VI uses magnitude marks and a second clock. At this exponent and calibration, bounded logarithmic error at emission is equivalent to bounded $|\log B_*|$, stronger than the limit above. Vacuum has no fluid ratio $p/\rho$.}
 \clearpage
 \pdfbookmark[0]{IV. What does the quantum probe see?}{groupIV}
 \def\bookmarkDepth{1}
@@ -7663,6 +7958,25 @@ Here $E_i$ denotes distant energy in state $i$. Replacing the chamber contents a
 
 \claim{Three separate checks.}{First test the radial shape. Then test the transfer dependence. Finally reserve the absolute change for the independently calibrated field prediction. Appendix~F adds two different clock transitions and an explicit sensitivity estimate.}
 \clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.6}{Which energy reaches the source?}
+Two systems may conserve total energy and never exchange any. Even when they do, ordinary balance need not hold with unequal gravitational weights. For changes $(-W,W,0)$ and $(x,y,z)$ of zero sum, simultaneous balance under weights $(p_\Phi,b,k)$ first forces $p_\Phi=b$ if $W>0$, then $p_\Phi=k$ if $z\ne0$. Both weighted balance and an exchange with the receiver need justification.
+
+\sub{From the field calibration to a pulse}
+Set $p_\Phi=G_\Phi/c^4$. Six equal null beams along opposite axes give an isotropic stress with pressure one third of the density. Assume the same stress response $H(T)=G_{\hat 0\hat 0}/(8\pi)$ in both local frames, with $H(T_{\rm iso})=p_\Phi D$ at density $D$. Align one axis with the beam. A nonnegative response, additive on positive mixtures, equal on the six directions at equal intensity and calibrated on that isotropic stress, gives $p_\Phi x$ for one axial beam of local density $x$. A term proportional to squared net flux divided by density could escape the isotropic calibration alone. Opposite beams test additivity.
+
+Supply an incoming spherical pulse to a supported shell of fixed areal radius $R$, flat interior and ingoing Vaidya exterior. Let $M$ be the mass in length units, $v$ advanced length, $P=dE_\infty/dv\ge0$ and $N^2=1-2M/R>0$. The beam must actually be delivered in the same energy normalization. A work budget for an expanding cell does not specify a converter.
+
+\sub{Two constraints on one mass history}
+At the outer face $G_{vv}=2M'/R^2$. The calibrated reading $G_{vv}/(8\pi N^2)=p_\Phi x$ for $x=P/(4\pi R^2 N^2)$ requires $M'=p_\Phi P$. Independently, the surface density $\sigma=(1-N)/(4\pi kR)$ and complete absorption $\sigma'/N=x$ imply $M'=kP$. A positive net input on a continuous, interior-differentiable history forces agreement somewhere with $P>0$. The same constants then give $\Delta M=k E_{\rm received}$.
+
+Use the static preparation contrast $C_0(a,b)$ of Section~19.3.4 at positive loads $a,b$ and clock radius $r_A$. Complete absorption then gives
+\[
+ \boxed{\frac{G_\Phi}{c^4}=-\frac{R\,C_0(a,b)}{ab}
+ =\frac{r_A(\zeta_2-\zeta_1)}{E_{\rm received}}} .
+\]
+\claim{A loss can imitate a coupling.}{If only a fraction $\eta$ arrives and losses have no other effect on the scans, the clock change per sent energy measures $\eta k/r_A$. In common units $(k,\eta)=(1,1)$ and $(2,1/2)$ are indistinguishable by this test. Measure the received energy or the preparation cost separately. These comparisons share matching assumptions.}
+\clearpage
 \def\bookmarkDepth{2}
 \hd{19.4}{Which part survives a change of gravity?}
 Now keep the matter equations and the supplied physical stress of Section~17.32.1 while leaving the metric equation open. Could a different law assign a different meaning to the same readings? Write $R=R_{\rm SI}$, $\Theta_{\rm m}=\rho-3p$ and
@@ -8040,7 +8354,7 @@ Reserve the Ricci response and measure work independently. Then reserve a second
 \clearpage
 \def\bookmarkDepth{2}
 \hd{21.3}{Principal results for independent review}
-Which numbers could have come out differently? The fourteen entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
+Which numbers could have come out differently? The seventeen entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
 
 \sub{1\quad When can we combine separate tests?}
 \route{6.4}{A shared record and the questions it can settle}
@@ -8061,7 +8375,7 @@ An operation that changes at least one allocation and stabilizes upon repetition
 \route{17.9.1}{A velocity term invisible to the energy}
 For the stated smooth family the energy function over all velocities including rest fixes the velocity Hessian, leaving a term $\beta_x(v)$ linear in velocity. A nonzero exterior derivative can change the motion. Compare paths with equal measured energy and different orientations.
 
-\claim{Review guide.}{Section~21.3.1 follows gravity and the proposed measurements of $G$. Section~21.3.2 follows phase and quantum order. Sections~21.3.3--6 cover optics, heat and resolution. Sections~21.3.7--8 join the field forecast to the source response. Section~1.4 traces the assumptions behind individual parameters.}
+\claim{Review guide.}{Section~21.3.1 follows gravity and the proposed measurements of $G$. Section~21.3.2 follows phase and quantum order. Sections~21.3.3--6 cover optics, heat and resolution. Sections~21.3.7--8 join the field forecast to the source response. \hyperlink{part21.3.9.1}{Section~21.3.9} tests pressure, resolution and absorption.}
 \clearpage
 \def\bookmarkDepth{3}
 \hd{21.3.1}{Gravity, clocks and the scale of the source}
@@ -8256,6 +8570,29 @@ The last comparison needs an additional preparation at $3h$. Both rates must sta
 If the energy contrast is nonzero beyond error, the fixed pair coefficient fails for the tested preparations. If it vanishes while the clock prediction fails, check the marginal calibration and the shared reference. A zero at one step cannot certify all steps. An apparent coefficient that varies with the background need not be a change of a fundamental constant.
 
 \claim{Further comparisons.}{Appendices~B.1.1--B.1.3 ask how much a mixed reading, a ratio or a symmetry can certify in recent mathematical work. Appendix~F tests independent clock transitions and a coherent interaction phase. Each supplement states what additional evidence would decide the underlying claim.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.9}{Three tests with independent readings}
+\sub{15\quad Can a clock distinguish two pressure laws?}
+\route{16.30}{Work and thermal contact before a choice of geometry}
+\route{16.33}{Light directions, clock pairs and a missing component}
+For the common two-gain law of Section~16.31 with zero offset, radiation alone admits distinct pressure coefficients. If $Q/\rho=1$ at $p/\rho=1/3$ and $Q/\rho=3/4$ at $1/6$, reserve $1/4$. The predicted ratio is $7/8$. Vary the preparation without changing the instrument.
+
+For a separate local test, use nine null readings to predict further directions. Use three opposite clock pairs for the temporal component. They must probe the same tensor. In the units of Section~16.32, for an isotropic Einstein source with $\Lambda=0$, recover the pressure as $Q_T-H/2$ and compare with reversible work. In a static sphere compare $2r^2Q_T$ with the surface derivative $\lambda\mathcal C'$. The exact value $6/7$ for the singular radiation profile is a calculation with specified inputs.
+
+\sub{16\quad Can resolution change the inferred source?}
+\route{16.37}{The part of the shear absent from an average}
+\route{16.39}{The duration between two curvature marks}
+In the circular wave, one full cycle erases the signed shear from the mean while retaining its full quadratic power. A half cycle hides only $1-4/\pi^2$ of the power. Test both windows with the same transported frame. An effective Ricci interpretation requires the independent area measurement of Section~16.38. The curvature ratio six, even with calibrated static radiation clocks, leaves moving durations open.
+
+\sub{17\quad Does the receiving source respond as predicted?}
+\route{16.36}{Two conditional selections of an exterior geometry}
+\route{19.3.6}{How a common absorbed pulse links the couplings}
+Fix the radial law and measure the field response before sending a pulse. Reserve the second compactness. With complete absorption and the postulated local and surface laws the prediction is
+\[
+ \boxed{\zeta_{2,\rm pred}=\zeta_1+\frac{G_\Phi E_{\rm received}}{c^4 r_A}}.
+\]
+\claim{What remains open.}{The axioms leave the response law, a physical converter and the absolute coupling undetermined. Measurements of power lost in transit and independent preparations would give the joint prediction empirical content.}
 \clearpage
 \fancyhead[L]{\sffamily\small\color{ink}TECHNICAL APPENDICES}
 \pdfbookmark[0]{Technical appendices}{appendices}
@@ -8933,6 +9270,29 @@ The mathematical comparisons fix a repository revision so that later corrections
 
 \hypertarget{ref108}{[108]} J. Aziz and R. Howl. \href{https://doi.org/10.1038/s41586-025-09595-7}{Classical theories of gravity produce entanglement} (2025). For a discussion of assumptions see C. Marletto and V. Vedral, \href{https://arxiv.org/abs/2510.19969}{Classical Gravity Cannot Mediate Entanglement by Local Means} (2025).
 \clearpage
+\pdfbookmark[1]{Clocks, optical resolution and curvature}{refsclock}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Clocks, optical resolution and curvature\par}
+\sub{Thermal comparison and tidal data}
+\hypertarget{ref109}{[109]} J. A. S. Lima and A. Maia. \href{https://arxiv.org/abs/gr-qc/9505052}{Thermodynamic properties of $\gamma$-fluids and the quantum vacuum} (1995), Eq.~18. See also \href{https://doi.org/10.1103/PhysRevD.52.5628}{Physical Review D 52, 5628}.
+
+\hypertarget{ref110}{[110]} D. Puetzfeld, Y. N. Obukhov and C. Lämmerzahl. \href{https://arxiv.org/abs/1805.10673}{Gravitational clock compass in General Relativity} (2018), Eq.~16. Compare the time-index order and metric signature when translating curvature signs.
+
+\hypertarget{ref111}{[111]} C. Cherubini, D. Bini, S. Capozziello and R. Ruffini. \href{https://arxiv.org/abs/gr-qc/0302095}{Second order scalar invariants of the Riemann tensor. Applications to black hole spacetimes} (2003).
+
+\sub{Static spheres and surface mass}
+\hypertarget{ref112}{[112]} G. N. Remmen. \href{https://arxiv.org/abs/2111.08713}{Exploration of a singular fluid spacetime} (2021). The fluid model supplies a background for the duration comparison.
+
+\hypertarget{ref113}{[113]} H. C. D. Lima Junior, L. C. B. Crispino, P. V. P. Cunha and C. A. R. Herdeiro. \href{https://arxiv.org/abs/2102.07034}{Can different black holes cast the same shadow?} (2021). The circular orbit condition and a clock measurement provide different information.
+
+\hypertarget{ref114}{[114]} M. Heusler. \href{https://arxiv.org/abs/gr-qc/9411054}{A mass bound for spherically symmetric black hole spacetimes} (1994), p.~6. Our surface quantity uses twice the geometric mass.
+
+\sub{Vacuum collapse and plane waves}
+\hypertarget{ref115}{[115]} OpenAI. \href{https://github.com/openai/math/pull/12}{Mathematics release of 31 December 2026}, revision \href{https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185}{a2bbc6fd}. See the series \emph{Vacuum gravitational collapse}, V for signed curvature marks and VI for emission and arrival intervals. The source inventory links each preprint at the fixed revision.
+
+\hypertarget{ref116}{[116]} B. Cropp and M. Visser. \href{https://arxiv.org/abs/1004.2734}{General polarization modes for the Rosen gravitational wave} (2010), Eqs.~40--44.
+
+\claim{Scope of the comparison.}{The inventory records files and listings. Sections~16.34 and 16.39 compare specific protocols and exponent ranges. Neither an equal exponent nor a shared choice of observable establishes that two gravitational solutions coincide.}
+\clearpage
 \fancyhead[L]{\sffamily\small\color{ink}FORMAL SUPPLEMENT}
 \pdfbookmark[0]{Formal proof guides}{guides}
 \pdfbookmark[1]{Finding a proof in the source archive}{proofindex}
@@ -9278,4 +9638,27 @@ See \texttt{NetworkInteraction.formula}, \texttt{FieldComposition.conservative\_
 \route{F.1}{Which laboratory observations constrain a joint response?}
 \route{F.3}{What can a mixed phase tell us about the mediator?}
 \texttt{MathComparison} and \texttt{ReflectionCheck} check the stated algebra with specified arithmetic inputs. \texttt{PhysicalTrials} checks the inverse, tolerances and scale estimate. \texttt{BranchTest} concerns pure states. These modules make no claim to verify the external proof libraries or to certify an experimental preparation.
+\clearpage
+\pdfbookmark[1]{Clocks and curvature in the source archive}{guideobs}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Clocks and curvature in the source archive\par}
+The directory \texttt{observations/} separates three builds. Some module names recur with different definitions. Follow its README to reproduce them in isolation. The counts below refer to Lean declarations checked in the study modules, including intermediate steps. Supporting imports are excluded.
+
+\sub{From thermal contact to a measured tensor}
+\route{16.30}{When clock calibration gives a pressure balance}
+\route{16.34}{Tidal measurements and the Weyl contribution}
+In \texttt{clocks/}, \texttt{ContactRates}, \texttt{ResponseLaw} and \texttt{Calibration} give the equilibrium and response tests. \texttt{TidalPairs} removes acceleration. \texttt{TidalTensor} and \texttt{TidalPlanes} connect algebraic curvature blocks to directional readings. \texttt{SameRecords}, \texttt{Pulse}, \texttt{Joint} and \texttt{ExternalScale} separate records, duration and exponent. The group has 155 checked declarations.
+
+\sub{Exterior selection and a change of resolution}
+\route{16.36}{One profile from two sets of assumptions}
+\route{16.38}{Optical focusing and the Rosen family}
+In \texttt{gravity/}, the groups \texttt{uniqueness}, \texttt{exchange} and \texttt{resolution} have 83, 103 and 94 checks respectively. See \texttt{PowerSelection}, \texttt{Cases}, \texttt{Komar}, \texttt{Window}, \texttt{RosenTrace} and \texttt{Sky}. The matrix Ricci formula and the geometric interpretation of a transported screen enter as physical inputs.
+
+\sub{Cross-checks between groups}
+\route{16.33}{Recovering the missing component}
+\route{16.35}{Testing a surface derivative with local clocks}
+The two modules in \texttt{bridge/} select compatible imports. \texttt{SkyClock} and \texttt{SurfaceClock} add twelve checks, for 447 across the three builds. The synthetic controls exercise a reserved direction and the radiation example. A calculated value cannot replace a measured one.
+
+\sub{What reaches the receiver}
+\route{19.3.6}{A nonzero exchange and the role of losses}
+The separate \href{https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/5a8e8e3486d8bb0aa4f0bbb5fe9b75c15b1515fc/supplements/source-exchange}{source exchange supplement} contains \texttt{RadiationMix}, \texttt{Incoming}, \texttt{ReceivingShell}, \texttt{Joined} and \texttt{Leakage}. Its proof count is separate. The construction assumes the transfer and local matching laws.
 \end{document}

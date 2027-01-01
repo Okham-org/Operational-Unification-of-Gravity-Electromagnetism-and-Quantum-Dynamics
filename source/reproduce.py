@@ -81,6 +81,15 @@ def run(folder):
     print("Joint field and clock calculations passed. The combined records are synthetic.")
     check("response/contrasts.py", reference="response/contrasts.txt")
     print("Source response, clock and mathematical comparisons passed.")
+    check("observations/clocks/controls.py", reference="observations/clocks/controls.tsv")
+    gravity = check("observations/gravity/verify.py", "--controls")
+    if "PASS 6 independent numerical controls" not in gravity.splitlines():
+        raise ValueError(f"Incomplete gravity checks\n{gravity}")
+    print("Clock reference table and six gravity controls passed.")
+    bridge = check("observations/bridge/controls.py")
+    if "PASS synthetic clock and curvature comparisons" not in bridge.splitlines():
+        raise ValueError(f"Incomplete clock and curvature checks\n{bridge}")
+    print(bridge.strip())
     print(f"PASS {count} commands. Formal compilation and machine-dependent benchmarks are separate.")
 
 

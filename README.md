@@ -1,16 +1,24 @@
 # Operational Unification of Gravity, Electromagnetism and Quantum Dynamics
 
-**[On the Relational Foundations of Physical Reality](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf)**
+**[On the Relational Foundations of Physical Reality](On_the_Relational_Foundations_of_Physical_Reality_v0.26_Public.pdf)**
 
-[Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Preprint 0.25 · 31 December 2026 · 321 pages · Not peer reviewed
+[Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Preprint 0.26 · 1 January 2027 · 335 pages · Not peer reviewed
 
-[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public.pdf) · [Cover and abstract](Cover_v0.25.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.25_Public_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
+[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.26_Public.pdf) · [Cover and abstract](Cover_v0.26.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.26_Public_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
 [Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md)
 
 How does a source’s energy distribution shape the interference pattern of a charged quantum clock? In a static, spherically symmetric model of Einstein gravity, energy density, pressure and boundary conditions determine relative clock rates. When the clock travels along two paths, magnetic flux shifts the fringes. The difference in proper time and the splitting between two equally populated levels determine their visibility.
 
 The paper follows this prediction from the source to the detector. It also examines feedback in a coupled model, where the quantum state contributes to the current and stress that generate the fields governing its evolution. Gravity remains classical in that model. The three starting postulates leave the physical action and coupling constants open.
+
+## What do light and clocks each measure?
+
+At one event, light travelling in any direction gives the same reading for two symmetric tensors that differ by a multiple of the metric. Nine specified directions recover the remaining components. Three pairs of clocks can supply the missing one if they probe the same tensor, in the same frame and at the same scale. The quadratic model can fit any nine readings at the chosen directions. It has to predict a **different direction** to face a test.
+
+Sections 16.30–16.39 (pp. 101–110) follow the comparison from thermal contact to pressure, curvature, exterior geometry and optical resolution. Section 19.3.6 (p. 268) distinguishes the energy sent from the energy received. Section 21.3.9 (p. 292) explains what independent readings could challenge these results.
+
+[Lean sources and verification guide](source/observations/README.md) · [Clocks and curvature ZIP](Clocks_and_Curvature_v0.26_Public.zip) · [Synthetic controls](source/observations/bridge/controls.py)
 
 ## A prediction to check
 
@@ -46,14 +54,17 @@ The [source and radiation study](supplements/source-exchange/README.md) derives 
 
 ## Find a result
 
-Pages 1–5 map the argument. Sections 21.3–21.3.8 (starting on p. 272) collect fourteen conditional results and their proposed tests.
+Pages 1–5 map the argument. Sections 21.3–21.3.9 (starting on p. 283) collect seventeen conditional results and their proposed tests.
 
 | Question | Paper | Code and evidence |
 | --- | --- | --- |
+| How do light and clocks constrain pressure? | §§16.30–16.35 | [Tensor recovery](source/observations/bridge/SkyClock.lean) · [Surface derivative](source/observations/bridge/SurfaceClock.lean) |
+| What selects a spherical exterior? | §16.36 | [Shell average](source/observations/gravity/uniqueness/PowerSelection.lean) · [Conserved charge](source/observations/gravity/exchange/Komar.lean) |
+| Can resolution change the inferred curvature? | §§16.37–16.39 | [Optical windows](source/observations/gravity/resolution/Window.lean) · [Duration freedom](source/observations/clocks/SameRecords.lean) |
 | What fixes the power of the clock rate? | §§16.10.3–16.10.10 | [Response theorem and counterexamples](source/response/README.md) |
-| Could a field and spin experiment predict a clock reading? | §§17.36–17.36.3, 19.3.2–19.3.5, F.1–F.2 | [Field and clock comparison](source/joint/README.md) |
+| Could a field and spin experiment predict a clock reading? | §§17.36–17.36.3, 19.3.2–19.3.6, F.1–F.2 | [Field and clock comparison](source/joint/README.md) |
 | What would force the three gravitational estimates to agree? | Supplement to §§2, 17.10.2, 17.36 and 19.3.4 | [Counterexample](supplements/gravity-necessity/ThreeRoutes.lean#L145) · [Conditional criterion](supplements/gravity-necessity/ExchangeSpan.lean#L143) |
-| What changes if the source receives only part of the energy? | Extension of §19.3.4 | [Losses](supplements/source-exchange/Leakage.lean) · [Pulse calculation](supplements/source-exchange/Joined.lean#L114) |
+| What changes if the source receives only part of the energy? | §19.3.6 | [Losses](supplements/source-exchange/Leakage.lean) · [Pulse calculation](supplements/source-exchange/Joined.lean#L114) |
 | Can a mixed phase identify a gravitational mediator? | F.3 | [Pure state criterion](source/response/BranchTest.lean) |
 | How do arithmetic comparisons constrain a scale? | B.1.1–B.1.3 | [Regulator](source/response/MathComparison.lean) · [Finite reflection test](source/response/ReflectionCheck.lean) |
 | Can weighted balance fix the coefficient for 389a1? | Extension of Appendix B.1 | [Joint test](supplements/bsd-balance/Cross389.lean#L30) · [Working precision](supplements/bsd-balance/Full389.lean#L74) |
@@ -91,7 +102,7 @@ The [denominator criterion](supplements/bsd-balance/Full389.lean#L54) gives a pr
 
 ## Run a first check
 
-The [source directory](source/) matches the main 0.25 source archive. Each supplement has its own manifest. The quick checks below need Git and Python 3.10 or later with its standard library. The numerical and formal tests run without OKHAM services.
+The [source directory](source/) matches the main 0.26 source archive. Each supplement has its own manifest. The quick checks below need Git and Python 3.10 or later with its standard library. The numerical and formal tests run without OKHAM services.
 
 ```sh
 git clone --branch main --single-branch https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics.git foundations
@@ -112,7 +123,7 @@ The last line should read `PASS 8 independent synthetic comparisons`. See the [e
 
 ## Reproduce the numerical results
 
-Stay in `source/`. If you downloaded the main 0.25 ZIP instead, extract it into an empty directory and start there. Use Python 3.12 and the pinned dependencies. Installation requires access to the packages. The checks then run offline.
+Stay in `source/`. If you downloaded the main 0.26 ZIP instead, extract it into an empty directory and start there. Use Python 3.12 and the pinned dependencies. Installation requires access to the packages. The checks then run offline.
 
 ```sh
 python3.12 -m venv ../foundations-env
@@ -121,14 +132,16 @@ python3 -m pip install -r requirements.txt
 python3 -B reproduce.py
 ```
 
-Expect **48 successful commands**. The rational solver checks 711 systems across eight studies. Of these, 304 have a fixed value for the quantity tested, 398 leave it free and 9 have inconsistent constraints. The driver also checks numerical examples and selected proof records. It reports any use of its floating-point tolerance.
+Expect **51 successful commands**. The rational solver checks 711 systems across eight studies. Of these, 304 have a fixed value for the quantity tested, 398 leave it free and 9 have inconsistent constraints. The driver also checks numerical examples and selected proof records. It reports any use of its floating-point tolerance.
 
 For a fresh build of the [Lean proofs](source/README.md#check-the-formal-results) or the [paper](source/README.md#build-the-paper), follow the separate instructions. The particle study supplies aggregate results only. Its original trajectories and simulator are outside this supplement.
 
+The [three builds](source/observations/README.md#formal-checks) for §§16.30–16.39 check 447 Lean declarations including intermediate lemmas. They use separate module environments. Numerical examples use synthetic data. The physical identifications and the joint experiment require independent tests.
+
 ## Cite and review
 
-Cite edition 0.25 with this commit and [CITATION.cff](CITATION.cff). The [Zenodo deposit of 0.23](https://doi.org/10.5281/zenodo.25843931) corresponds to the [earlier snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/701cac3067d43693da63e156c287d686852d0671). The companion [conductor-389 paper](https://doi.org/10.5281/zenodo.25727719) has its own DOI. To report a discrepancy, please include the section, input, command, software versions and observed output in a [GitHub issue](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/issues).
+The [0.25 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/5a8e8e3486d8bb0aa4f0bbb5fe9b75c15b1515fc) retains the earlier sources and supplements. Cite edition 0.26 with this commit and [CITATION.cff](CITATION.cff). The [Zenodo deposit of 0.23](https://doi.org/10.5281/zenodo.25843931) corresponds to the [earlier snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/701cac3067d43693da63e156c287d686852d0671). The companion [conductor-389 paper](https://doi.org/10.5281/zenodo.25727719) has its own DOI. To report a discrepancy, please include the section, input, command, software versions and observed output in a [GitHub issue](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/issues).
 
 OKHAM contributed symbolic calculations and model comparisons. OpenAI Codex assisted with analysis, literature review, formalization, numerical checks and preparation. The author retains responsibility for the content.
 
-© 2026 Alejandro Teixeira Muñoz. The article is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original code uses the [MIT License](LICENSE). The [provenance notes](source/README.md#provenance) identify eleven supporting modules covered by their [original license](source/LICENSE-v0.5).
+© 2026–2027 Alejandro Teixeira Muñoz. The article is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original code uses the [MIT License](LICENSE). The [provenance notes](source/README.md#provenance) identify eleven supporting modules covered by their [original license](source/LICENSE-v0.5).

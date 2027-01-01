@@ -1,7 +1,7 @@
 # On the Relational Foundations of Physical Reality
 
 **Operational Unification of Gravity, Electromagnetism and Quantum Dynamics**  
-Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.25 · 31 December 2026
+Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.26 · 1 January 2027
 
 This supplement contains the manuscript, mathematical proofs, experimental comparisons and independent reference calculations. OKHAM contributed to the original research. The public checks use only the equations, physical inputs and mathematical statements. They do not require access to any private system.
 
@@ -22,19 +22,21 @@ sha256sum --quiet -c SHA256SUMS
 python3 -B reproduce.py
 ```
 
-Expect 48 successful commands, including five for the field and clock comparison and one for the source response and mathematical comparisons. The driver runs the numerical and finite checks in a temporary working copy. It compares selected outputs with the supplied reference data. Some floating-point results vary in their final digits. The driver reports any use of its relative tolerance of 10⁻¹², with no absolute allowance. Exact rational outcomes are checked separately. To verify the standalone integer statements with Lean and a compiled Mathlib, use `lean identities/Arithmetic.lean`. The [formal verification instructions](#check-the-formal-results) describe the separate builds for the physical models. The driver checks their inventories and selected historical records. A successful numerical run does not establish a formal proof.
+Expect `PASS 51 commands`. This counts top-level invocations. Three cover [clock and curvature comparisons](observations/README.md). One checks the clock table exactly, one runs six gravity controls and one compares the clock, light and surface calculations using rational inputs. The driver runs the numerical and finite checks in a temporary working copy. It compares selected outputs with the supplied reference data. Some floating-point results vary in their final digits. The driver reports any use of its relative tolerance of 10⁻¹², with no absolute allowance. Exact rational outcomes are checked separately. To verify the standalone integer statements with Lean and a compiled Mathlib, use `lean identities/Arithmetic.lean`. The [formal verification instructions](#check-the-formal-results) describe the separate builds for the physical models. The driver checks their inventories and selected historical records. A successful numerical run does not establish a formal proof.
 
 **What can be reproduced.** The exchange studies use exact rational elimination. The finite studies compare observations and continuations. The [integer calculations](identities/README.md) include direct Lean proofs of 257 statements and a counterexample to one proposed equality. Empirical checks use published data or the summaries specified for each study. Timing tests are optional. The distribution includes neither the original research software nor the raw trajectories of the separate particle simulation. Its aggregate data support consistency checks only. Physical interpretation and generalization require evidence beyond these tests.
 
 ## Where to start
 
-**A common gravitational coupling.** The equation on the cover compares two dimensionless strengths. Page 4 connects them to two measurements. Sections 17.36–17.36.3 (pp. 180–183) derive the forecast, Sections 19.3.2–19.3.3 (pp. 254–255) examine sensitivity and bias, and Section 21.3.7 (p. 279) lists the evidence still needed. The [joint study guide](joint/README.md) explains how to reproduce the five numerical controls and the independent Lean audit of 147 declarations. The compact response package contains the modules needed by the new comparisons. Use the full source package for the original joint experiment. Its two-state scan is an illustrative calculation, not an experimental observation.
+**From clocks and light to curvature.** Sections 16.30–16.31 state the equilibrium and calibration assumptions. Sections 16.32–16.35 combine opposite clock pairs with nine light directions, identify a remaining tidal freedom and check a spherical surface law inside matter. Sections 16.36–16.39 examine the exterior, optical resolution and the need for an independent scale. The [observation guide](observations/README.md) connects each calculation to its inputs and formal checks.
 
-**From the interaction to the clock.** Sections 16.10.3–16.10.10 (pp. 59–66) ask when two sources retain their interaction after a third is added. See p. 64 for the separate necessity tests. Sections 19.3.4–5 (pp. 256–257) connect a third estimate to the field and clock forecast. The two competing predictions for a reserved reading are on p. 280.
+**A common gravitational coupling.** The equation on the cover compares two dimensionless strengths. Sections 17.36–17.36.3 derive the forecast, Sections 19.3.2–19.3.3 examine sensitivity and bias, and Section 21.3.7 lists the evidence still needed. The [joint study guide](joint/README.md) explains how to reproduce the five numerical controls and the independent Lean audit of 147 declarations. The compact response package contains the earlier interaction and comparison studies. Use the full source package for the original joint experiment. Its two-state scan uses synthetic data.
 
-**Comparison supplements.** Appendices B.1.1–3 (pp. 287–289) examine which arithmetic conclusions survive relative calibration or reflection. Appendices F.1–3 (pp. 297–299) contrast two clock channels and a coherent phase with existing physical tests. The [response guide](response/README.md) includes the reproduction commands. Reference calculations use synthetic inputs or identified published data. The arithmetic comparisons are limited to the explicit algebra and conditional bounds.
+**From the interaction to the clock.** Sections 16.10.3–16.10.10 ask when two sources retain their interaction after a third is added. Sections 19.3.4–5 connect a third estimate to the field and clock forecast. Section 21.3.8 compares two predictions for a reserved reading.
 
-**Independent review.** Sections 21.3–21.3.8 group fourteen conditional results, their physical inputs and ways to challenge them. Start on page 272. Section 21.3.3 defines the port directions, the role of 243/64 and the rejection criterion for a new experiment.
+**Comparison supplements.** Appendices B.1.1–3 examine which arithmetic conclusions survive relative calibration or reflection. Appendices F.1–3 contrast two clock channels and a coherent phase with existing physical tests. The [response guide](response/README.md) includes the reproduction commands. Reference calculations use synthetic inputs or identified published data. The arithmetic comparisons are limited to the explicit algebra and conditional bounds.
+
+**Independent review.** Section 21.3 groups conditional results, their physical inputs and ways to challenge them. Section 21.3.3 defines the port directions, the role of 243/64 and the rejection criterion for a new experiment.
 
 Pages 1–5 give the abstract and a linked map of the predictions. Section 1.1 uses the spherical radiation profile on an interval to predict a setting of a charged-clock experiment. This is a composition of conditional models. Sections 1.2–1.3 distinguish the joint reading from the feedback problem.
 
@@ -54,7 +56,7 @@ Pages 1–5 give the abstract and a linked map of the predictions. Section 1.1 u
 
 **Precision and conclusions.** Sections 18.9.1–18.15 follow a calibration between instruments and compare errors on the same recorded targets. The [precision guide](precision/README.md) gives the recoil inputs and error propagation for the two proposals in Section 19.3.1. Sections 21–21.2 summarize what follows, which physical inputs remain necessary and what to reserve for a new experiment.
 
-**Two routes to Newton's constant.** Page 3 gives the design. Sections 17.31.1 and 17.32.1 separate a replicated source from the measured work and the signed curvature slope. Sections 17.33–17.35.1 derive the conditional integer weight, address capacity and phase sampling, and combine a counted interval with an absolute magnetic energy. Sections 19.2.1–19.2.2 give the signed inverse and the synthetic counterchecks. See the [normalization guide](normalization/README.md) for 137 Lean declarations, independent integer checks and the numerical tests. The 47 prerequisite sources in normalization/prior are identical to the earlier files listed in [prior.tsv](normalization/prior.tsv). They are kept as a self-contained verification fixture and contribute no new claims.
+**Two routes to Newton's constant.** Sections 17.31.1 and 17.32.1 separate a replicated source from the measured work and the signed curvature slope. Sections 17.33–17.35.1 derive the conditional integer weight, address capacity and phase sampling, and combine a counted interval with an absolute magnetic energy. Sections 19.2.1–19.2.2 give the signed inverse and the synthetic counterchecks. See the [normalization guide](normalization/README.md) for 137 Lean declarations, independent integer checks and the numerical tests. The 47 prerequisite sources in normalization/prior are identical to the earlier files listed in [prior.tsv](normalization/prior.tsv). They are kept as a self-contained verification fixture and contribute no new claims.
 
 **What else could the slope measure?** Sections 19.4–19.4.3 compare a constant cosmological term, a Jordan-frame scalar and metric f(R). The [gravity guide](gravity/README.md) identifies 23 mathematical statements. The experiment with opposite signs of expansion tests the quadratic correction. The local interval result uses distinct squared expansion rates at a common regular crossing of zero curvature with the same nonzero curvature velocity, the same stresses for each history under both theories and an evolution equation. It constrains the functional form on a curvature interval and leaves an overall normalization free.
 
@@ -113,6 +115,9 @@ python3 -B reconstruction/relational-gravity/verify.py --records-only
 python3 -B reconstruction/relational-compatibility/verify.py --records-only
 python3 -B measures/verify.py --records-only
 python3 -B examples/hidden_cycle.py
+python3 -B observations/clocks/controls.py | cmp observations/clocks/controls.tsv -
+python3 -B observations/gravity/verify.py --controls
+python3 -B observations/bridge/controls.py
 ```
 
 The manifest covers all supplied source files except itself. The [exchange guide](exchange/README.md) explains the independent rational solver. See the [combined formal audit](planck/README.md) for the corresponding Lean build.
@@ -123,7 +128,7 @@ Run `python3 -B examples/comparisons.py` and `python3 -B interference/checks.py`
 
 ## Reproduce the empirical comparisons
 
-The reference runs used Python 3.14.4 and NumPy 2.3.5. The required numerical inputs and source locations are in the scripts. No network access is required to evaluate them. Run the following in the extraction directory.
+The original empirical runs used Python 3.14.4 and NumPy 2.3.5. The numerical driver also passed with Python 3.12.16 and the versions in [requirements.txt](requirements.txt). The required numerical inputs and source locations are in the scripts. No network access is required to evaluate them. Run the following in the extraction directory.
 
 ~~~sh
 python3 -B examples/observable_tests.py
@@ -174,14 +179,16 @@ Run `python3 -B benchmark/dimension.py`. The two recorded runs in `benchmark/dim
 With Tectonic, Liberation Serif, Liberation Sans and DejaVu Sans Mono installed, run
 
 ```sh
-SOURCE_DATE_EPOCH=1798675200 tectonic On_the_Relational_Foundations_of_Physical_Reality.tex
+SOURCE_DATE_EPOCH=1798761600 tectonic On_the_Relational_Foundations_of_Physical_Reality.tex
 ```
 
-Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.25_Public` to the generated PDF name.
+Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.26_Public` to the generated PDF name.
 
 ## Check the formal results
 
-For the interaction, necessity and comparison studies, use the [response verification guide](response/README.md). Run python3 -B response/verify.py with Lean and Mathlib as specified. The verifier compiles 27 study modules together with 81 prerequisites. The 295 public results include auxiliary steps. They form one audited group, without a claim about the number of independent physical laws.
+For Sections 16.30–16.39, follow the [three isolated verification procedures](observations/README.md#formal-checks). The audit covers 155 clock declarations, 280 gravity declarations and 12 linking the two groups. These 447 checks include intermediate lemmas. The transcripts list the declared logical dependencies. The interpretation of the measurements and the physical laws used as hypotheses require separate justification.
+
+For the interaction, necessity and comparison studies, use the [response verification guide](response/README.md). Run `python3 -B response/verify.py` with Lean and Mathlib as specified. The verifier compiles 27 study modules together with 81 prerequisites. The 295 public results include auxiliary steps. They form one audited group, without a claim about the number of independent physical laws.
 
 For the proposed common-coupling test, run `python3 -B joint/verify.py --lean-only` in the [specified Lean environment](joint/README.md). The [joint forecast](joint/Periods.lean) and [controlled delay protocol](joint/ShortScan.lean) use the measured ratios without a numerical Newton constant. The test assumes a calibrated field preparation, idealized stationary sources and a measured energy transfer.
 
