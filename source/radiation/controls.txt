@@ -1,0 +1,6 @@
+Blackbody contrast J/m^3 9.19236590e-05, forecast dQ m^-2 1.90893031e-47
+Squared-ratio threshold for one metre 3.18155052e-48
+PASS tetrahedral and axial rules on all ten components
+PASS 27 contrasts with shared offsets and varying trace
+PASS three windows, including deliberate failures
+PASS 10890 two-receiver triples and negative controls

@@ -1,0 +1,13 @@
+Four horizontal sources. Newtonian point masses or exterior spheres.
+gamma 1.53978967e-6 s^-2, total mass 46.14085888 kg, each 11.53521472 kg
+L 0.0001 m, bare 6.15915869e-10, compensated 9.23872648e-16 m/s^2, residual 1.49999813e-6, twice radius 8.75000047e-1
+L 0.001 m, bare 6.15915869e-9, compensated 9.23758332e-13 m/s^2, residual 1.49981252e-4, twice radius 8.75004687e-1
+L 0.01 m, bare 6.15915869e-8, compensated 9.12458613e-10 m/s^2, residual 1.48146632e-2, twice radius 8.75467289e-1
+L 0.05 m, bare 3.07957934e-7, compensated 8.76011742e-8 m/s^2, residual 2.84458247e-1, twice radius 8.85865588e-1
+Mass lower bound to counter g at this distance 1.46981706e+9 kg
+A bound on acceleration at a point does not imply a stable or self-propelled vehicle.
+Support per kg in W, photon emission 2.939959708e+09, reflection 1.469979854e+09
+Onboard lower bound per final kg: 1.222222222 initial kg, 1.997233731e+16 J
+External sail incident J/kg: 4.742802834e+15 + 4.290026579e+15 = 9.032829413e+15
+Leading tidal orbital energy change 2.876876253e-05 J/kg
+PASS finite-baseline, control, energy and momentum calculations

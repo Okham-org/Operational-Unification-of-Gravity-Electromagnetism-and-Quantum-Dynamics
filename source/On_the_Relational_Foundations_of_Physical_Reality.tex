@@ -9,7 +9,7 @@
 \definecolor{ice}{RGB}{238,246,246}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
-\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.27}
+\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.28}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad /\quad Relational Foundations of Physical Reality}
 \fancyfoot[R]{\sffamily\small\color{sea}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -64,9 +64,9 @@ Proper time, magnetic flux and quantum level splitting determine an interference
 \]
 The left side uses signed flux pairs $\mathbf n_j$ in units of the flux quantum, the spin and field response $\chi$ and the fine-structure constant. The lengths $\eta_\perp,\eta_A$ and net transfer $d_\infty$ use a shared reference frequency. Changing it preserves the test. The field data, first clock scan and measured transfer predict the second compactness $\zeta_2$.}
 
-Two light readings can pass separately yet exclude a common tensor. We derive the exact threshold for opposite residuals and test how calibration changes it. Published data test individual inputs. The joint experiment and the absolute coupling remain open.
+Four light directions suffice to isolate an angular mean. With a clock sum it separates energy density from pressure under Einstein's law. Torque data set a scale for radiation forecasts. We distinguish tidal compensation from thrust. Joint tests remain open.
 
-{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part16.33.1}{Light and clocks, Section~16.33}\quad $\cdot$\quad Selected proofs checked in Lean.\\
+{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part19.3.10.1}{Torque and radiation, Section~19.3.10}\quad $\cdot$\quad Selected proofs checked in Lean.\\
 This preprint has not been peer reviewed.\par}
 \vfill
 \noindent\hyperlink{map.1}{\sffamily\color{sea}\textbf{Principal equations and tests}\hfill p.\,2\quad$\longrightarrow$}\par
@@ -87,7 +87,7 @@ In a static orthonormal frame, with $c=1$, the Einstein equation gives
 Energy density and principal pressures enter together. Recovering a rate ratio from this local equation also calls for spatial and boundary data. For radiation the stress trace vanishes, yet the source of the clock field need not vanish.
 \route{16.19.3}{One clock for many different processes}
 \route{16.23}{Stress, geometry and the reconstruction of clock rates}
-\route{16.42}{When two light readings exclude a common tensor}
+\route{16.47}{How light and clocks separate density from pressure}
 
 \sub{From a clock comparison to a detection probability}
 For a charged clock with equally populated levels on prescribed arms, the fringe coefficient is
@@ -214,7 +214,7 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \route{16.10.3}{How work, a third load and a squared clock rate connect}
 \route{16.13}{Which features of space can clocks distinguish?}
 \route{16.23}{Stress, boundary data and relative clock rates}
-\route{16.30}{Thermal contact, curvature and finite precision}
+\route{16.30}{Thermal contact, curvature, precision and radiation}
 
 \sub{IV\quad What does the quantum probe see?}
 \route{17.3.1}{Energy paths, contrasts and absolute transmissions}
@@ -237,9 +237,9 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \route{18.13}{Six optical paths, thermal scales and reciprocity}
 \route{18.14}{Precision at matched inputs and limits of a common fit}
 \route{19}{Reserved measurements of phase, energy and curvature}
-\route{19.3.4}{A third estimate, radial tests and two pulses}
+\route{19.3.4}{Transfers, torsion, tides and propulsion}
 \route{20}{Competing hypotheses and bounds from charged states}
-\route{21}{Conclusions and twenty results for independent review}
+\route{21}{Conclusions and twenty-four results for independent review}
 
 \sub{Technical material}
 \route{A.1}{Records, mathematical comparisons and computation}
@@ -3518,6 +3518,102 @@ A change from one cycle to one and a half cycles decreases $D$ by $4C/(9\pi^2)$.
  D_{[0,2h]}=(D_1+D_2)/2+|m_1-m_2|^2/4 .
 \]
 \claim{Physical interpretation.}{Compare the same calibrated windows with an independently measured area expansion before identifying missing power with effective Ricci curvature. These two controls alone do not supply that identification.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.46}{Four directions for a density measurement}
+Does the energy in a beam gravitate like the energy in a bath? A single ray is sensitive to direction. We can remove this dependence without assuming isotropic pressure. The price is that we recover only an average.
+
+Use an orthonormal frame of signature $(-,+,+,+)$ with a length coordinate $x^0$. For a symmetric form $S$ write $H_S(n)=S((1,n),(1,n))$ with $|n|=1$. Both sets below have mean direction zero and mean second moment $I_3/3$.
+\[
+ \{\pm e_1,\pm e_2,\pm e_3\},\qquad
+ \frac1{\sqrt3}\{(1,1,1),(1,-1,-1),(-1,1,-1),(-1,-1,1)\}.
+\]
+Average equally within either set. The odd flux terms and mixed spatial terms cancel. With $\operatorname{tr}_g S=-S_{00}+\sum_i S_{ii}$,
+\[
+ \boxed{\overline H_S=S_{00}+\tfrac13\sum_i S_{ii}
+       =\tfrac13(4 S_{00}+\operatorname{tr}_g S)} .
+\]
+This is also the uniform spherical average. A pair of opposite directions removes flux but retains the stress along one axis.
+
+\sub{Why three directions cannot suffice in general}
+For any three fixed rays in four dimensions there is a nonzero covector $v$ annihilating all three. The form $v\otimes v$ gives the same three readings as the zero form, yet its average is $v_0^2+|\mathbf v|^2/3>0$. No rule on just those readings can distinguish them. Four is therefore sharp for unrestricted symmetric forms with no additional information. Reconstructing the angular pattern in Section~16.33 is a different task.
+
+\sub{Restore the physical units}
+Put $S=\mathrm{Ric}$, $Q=S_{00}$, $\overline H=\overline H_S$. Let $u=T_{00}$ and $t=\operatorname{tr}_g T$ in $\mathrm{J\,m^{-3}}$. Supply the Einstein equation $S-\tfrac12\operatorname{tr}_g(S)g+\Lambda g=\kappa T$, $\kappa=8\pi G/c^4$. Its trace and null contractions give
+\[
+ \boxed{\overline H=\kappa(4u+t)/3,\qquad Q=\kappa(u+t/2)-\Lambda .}
+\]
+\claim{A check before calibration.}{Compare the two angular averages in the same frame and at the same scale. Disagreement beyond the joint error budget challenges the common quadratic description. Agreement alone leaves $\kappa$ unknown.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.47}{When pressure changes between readings}
+Take differences, second preparation minus first. Compare corresponding local measurements with fixed units, null normalization and frame prescription. Use one $\kappa$ and one $\Lambda$. Constant additive biases in the processed readings cancel. Zeros in raw data need separate treatment if conversion is nonlinear.
+
+\sub{A combination insensitive to the stress trace}
+Suppose the clock pairs of Section~16.32 supply the temporal component of the same Ricci tensor. Eliminate $t$ before taking differences,
+\[
+ C=\tfrac32\overline H-Q=\kappa u+\Lambda,\qquad
+ \boxed{G=\frac{c^4}{8\pi}\frac{\tfrac32\Delta\overline H-\Delta Q}{\Delta u}} .
+\]
+Here $\Delta u\ne0$ must be a calibrated change in \emph{total} local energy density. Even if pressure changes unpredictably, it cancels in $C$. A varying cosmological term would add $\Delta\Lambda$ to the numerator of the ratio. An unknown gain can survive subtraction even when the zero is stable.
+
+\sub{Can we reserve one of the instruments?}
+For a source change with $\Delta t=0$, the channels also give separate estimates,
+\[
+ \boxed{G_Q=\frac{c^4\Delta Q}{8\pi\Delta u},\qquad
+ G_{\rm light}=\frac{3c^4\Delta\overline H}{32\pi\Delta u}} .
+\]
+Classical Maxwell radiation has zero trace even for a directed beam. Other changing sources must be accounted for. A measurement of light alone now predicts $\Delta Q=3\Delta\overline H/4$. The residual $3\Delta\overline H/4-\Delta Q=-\kappa\Delta t/4$ tests the trace assumption under the stated controls. Agreement does not establish a thermal spectrum or even isotropy.
+
+For a pure trace-free source with absolute readings, $\Lambda=3\overline H/4-Q$. Uncalibrated zeros shift this answer. If only relative source densities are known, replacing $\kappa$ by $s\kappa$ and $T$ by $T/s$ for $s>0$ preserves the entire equation.
+
+\claim{What sets the scale?}{The singular profile of Section~16.27 has $u=3c^4/(56\pi G r^2)$ in physical units. Substituting this expression into the estimate would reuse the unknown constant. A calibrated source or an independent measurement must supply the density.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.48}{From a thermal spectrum to a length}
+One possible calibration uses the population comparison of Section~18.13.23. Let $\nu$ be a probe frequency in cycles per second, $h$ Planck's constant and $L>0$ the logarithm of the ground to excited population ratio. For a nondegenerate two-level probe in thermal equilibrium, $k_{\rm B}T=h\nu/L$.
+
+\sub{Which step requires a spectrum?}
+A population ratio samples one transition. To infer a total density, assume separately an equilibrium photon gas with two polarizations and zero chemical potential. Integration of Planck's spectrum \hyperlink{ref119}{[119]} gives
+\[
+ u=\frac{8\pi^5(k_{\rm B}T)^4}{15h^3c^3}
+   =\frac{8\pi^5 h}{15c^3}W,\qquad W=(\nu/L)^4 .
+\]
+Let this bath supply the entire density change, with $\Delta W\ne0$ and unchanged total stress trace. Section~16.47 yields
+\[
+ \boxed{G=\frac{45c^7\Delta\overline H}{256\pi^6 h\,\Delta W},
+ \qquad \ell_{\rm P}^2=\frac{\hbar G}{c^3}
+ =\frac{45 c^4\Delta\overline H}{512\pi^7\Delta W}.}
+\]
+The second expression has dimensions of area. Cancellation of $h$ leaves a calibrated frequency and a curvature in inverse square metres. This estimates a conventional length under the model. It establishes no minimum measurable distance. A constant unknown dilution $f$ of the inferred density change returns $fG$ in the first formula.
+
+\sub{How small is the proposed effect?}
+Use $G=6.67430\times10^{-11}$ in SI \hyperlink{ref77}{[77]} only for a forward estimate. Two ideal baths at 300 and 600 K differ by about $9.19\times10^{-5}\,\mathrm{J\,m^{-3}}$. They give $\Delta Q\simeq1.91\times10^{-47}\,\mathrm{m^{-2}}$. These are separate preparations. Their temperatures imply no gravitational redshift between them.
+
+\claim{A design limit.}{With three clock pairs per preparation, spacing $d$ and the box condition of Section~16.43, the error on the difference of the sums is bounded by $6e/d^2$. At $d=1$ m even a reading centred on the forecast needs approximately $e<3.18\times10^{-48}$ to exclude zero by this bound. Wall stresses, gradients and thermal shifts need independent controls. A local response alone cannot predict the exterior field of a heated vessel \hyperlink{ref120}{[120]}.}
+\clearpage
+\def\bookmarkDepth{1}
+\hd{16.49}{Is the light reading a material signal?}
+In the vacuum example of Section~16.38 the microscopic null Ricci component vanishes. Unresolved shear nevertheless contributes positive optical power. Assigning this power $D$ a material density $c^4 D/(8\pi G)$ and inverting the same equation would return any input $G$.
+
+\sub{A conditional separation using two windows}
+Fix a direction, an affine length normalization and a transported screen. Use an independently determined angular frequency $\nu$ per unit length, the convention of Section~16.38. Suppose the difference $X_j$ between two preparations at window width $w_j$ obeys
+\[
+ X_j=M+f_j C,\qquad f_j=1-\operatorname{sinc}^2(\nu w_j/2).
+\]
+Here $M$ is a window-independent material contrast and $C$ a signed change of unresolved amplitude in curvature units. This additive model requires separate justification even if the pure wave law holds. Both preparations must share the same window factors. For $f_2\ne f_1$,
+\[
+ M=\frac{f_2 X_1-f_1 X_2}{f_2-f_1},\qquad
+ C=\frac{X_2-X_1}{f_2-f_1}.
+\]
+Errors bounded by $e_1,e_2$ perturb $M$ by at most $(|f_2|e_1+|f_1|e_2)/|f_2-f_1|$. Nearby factors can make this separation unusable.
+
+\sub{Reserve the third window}
+Take half, one and one and a half cycles within a regular patch. For windows starting at zero in the Rosen example this requires $\nu>6|\alpha|$ so that $\cos(\alpha u)>0$ throughout. Then $f_1=1-4/\pi^2$, $f_2=1$, $f_3=1-4/(9\pi^2)$. The worst amplification of a common error bound on the first two readings is $\pi^2/2-1$. With independently adjustable absolute errors, an exact fit to all three intervals exists precisely when
+\[
+ \boxed{|9X_3-X_1-8X_2|\le e_1+8e_2+9e_3 .}
+\]
+\claim{Order of operations.}{Test each direction before averaging the inferred material contrasts. A failed test challenges the separation or its controls. A pass cannot exclude a window-independent contaminant. Only an independent optical and geometric calibration licenses the Ricci interpretation.}
 \clearpage
 \pdfbookmark[0]{IV. What does the quantum probe see?}{groupIV}
 \def\bookmarkDepth{1}
@@ -8184,6 +8280,80 @@ Instead suppose a single unknown additive zero $z$ with $|z|\le3/100$ accounts f
 \]
 \claim{Decision.}{At $k=1$ and $d=3/50$ the common zero fails. The individual error bars have the same size in both tests. The change comes entirely from which corrections can occur together.}
 \clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.8}{Measure both parts of the transfer}
+Instead of estimating a loss independently for each pulse, instrument both destinations. Use the same energy convention at the two receivers. Take their mass-length changes $x=r_A\Delta\zeta_A$ and $y=r_B\Delta\zeta_B$ after settling, with fixed calibrated scan radii. Supply the exterior law, the link between retained energy and mass change and the absence of other changes at each receiver.
+
+\sub{A split we need not measure}
+For calibrated energy $E>0$, suppose a fraction $p\in[0,1]$ goes to the first receiver and all the rest to the second. With a common gain $k=G/c^4>0$ the equations give
+\[
+ x=kpE,\quad y=k(1-p)E,\qquad
+ \boxed{k=(x+y)/E,\quad p=x/(x+y)} .
+\]
+An unknown absolute energy gain still matters. Multiplying $E$ by a factor and dividing $k$ by the same factor preserves both readings. A common coupling can instead be challenged using independent radiation and magnetic preparations. From Sections~16.47 and 17.32, for a trace-preserving change with density contrast $\Delta u\ne0$, sector field energy density $u_B>0$ and wave number $k_m$,
+\[
+ \boxed{\underbrace{\frac{x+y}{E}}_{\text{two receivers}}
+ \ \stackrel{?}{=}\ \underbrace{\frac{3\Delta\overline H}{32\pi\Delta u}}_{\text{local radiation}}
+ \ \stackrel{?}{=}\ \underbrace{\frac{k_m^2\chi}{16\pi u_B}}_{\text{field and spin}} .}
+\]
+All three terms have units of metres per joule. Use the field data to predict $\Delta\overline H$ and $x+y$ before opening either record. Identify the same coupling across these geometries only as a hypothesis.
+
+\sub{If some energy escapes}
+Let the admissible nonnegative readings have intervals $[a,b],[d,f]$, the sent energy $[L,U]$ with $L>0$, and the unknown lost fraction $[0,\lambda]$ with $\lambda<1$. With unrestricted splitting and independent intervals, the sharp set is
+\[
+ k\in(0,\infty)\cap\left[\frac{a+d}{U},\frac{b+f}{(1-\lambda)L}\right].
+\]
+The possible sums fill $[a+d,b+f]$. A candidate passes exactly when this intersects $[k(1-\lambda)L,kU]$. Shared calibration constraints require revisiting this interval.
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.9}{Can the receivers disagree?}
+The sum in Section~19.3.8 presupposes a common gain. To test that assumption deliver the same total energy $E>0$ twice with different unknown splits $p_i$. Require stable, positive gains $k_A,k_B$, no cross-talk and known zeros. Write
+\[
+ x_i=k_A p_i E,\qquad y_i=k_B(1-p_i)E,\qquad
+ \frac{x_i}{k_A}+\frac{y_i}{k_B}=E .
+\]
+The points lie on a line whose axis intercepts encode the two gains. Define $D=x_1y_2-x_2y_1$. For $D\ne0$, elimination gives
+\[
+ \boxed{k_A=\frac{D}{E(y_2-y_1)},\qquad
+ k_B=\frac{D}{E(x_1-x_2)}} .
+\]
+Require nonzero denominators and positive answers. For nonnegative readings these conditions suffice, since $p_i=x_i/(k_AE)$ and the complementary expression sum to one. Equal gains are equivalent to $x_1+y_1=x_2+y_2$ in this nondegenerate case. A small determinant warns of a poorly resolved split change.
+
+\sub{A third transfer without an absolute energy scale}
+Keep the same delivered total. Before opening the third record, predict
+\[
+ \boxed{x_3(y_2-y_1)+y_3(x_1-x_2)=D .}
+\]
+For example, the pairs $(2,6)$ and $(6,2)$ require $x_3+y_3=8$. A reading $(3,4)$ violates the prediction although each individual channel could accommodate its own split. With $E=4$ the two gains are both 2 in the chosen units. Replacing $E$ by 8 halves both gains and leaves the third test unchanged.
+
+\claim{What could overturn the comparison?}{The condition uses a repeated \emph{delivered} total. If only the launched total is repeated, a changing loss can move a point off the line without changing the receivers. A line through all points may also conceal a common calibration error. Independently meter the losses or bound their changes before attributing a discrepancy to the gravitational law.}
+\route{19.3.7}{What remains when delivery varies between pulses}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.3.10}{From measured torque to a light source}
+Can we supply an absolute scale without inserting a tabulated $G$? Use the BIPM torsion balance at NIST \hyperlink{ref121}{[121]}. Here masses source the attraction. The optical readout measures an angle.
+
+\sub{Reconstruction from published aggregates}
+Let $\tau$ be peak-to-peak torque, $R$ the source circle radius, $m_s,m_t$ the mean individual masses and $\Gamma$ the positive extremum of the geometry factor. Approximating the opposite extremum by $-\Gamma$ gives $G_\tau=\tau R/(16M)$ with $M=m_s m_t\Gamma$. For sapphire, Tables~2 and 15 supply $m_s=5.01560$ kg, $m_t=1.150156$ kg, $R=0.2139680$ m and $\Gamma=0.485613$.
+\[
+\begin{array}{lrrr}
+ &\tau\ (\mathrm{nN\,m})& 10^{11}G_\tau\ (\mathrm{SI})&\text{Table 16}\\ \hline
+ \text{Free deflection}&13.9799&6.673643&6.673636\\
+ \text{Servo}&13.9778&6.672640&6.672637
+\end{array}
+\]
+The two reconstructions differ by 150 parts per million relative to servo. Published relative standard uncertainties are 94 and 38 parts per million respectively. Extra digits show the arithmetic on rounded inputs. The eight reconstructions including copper share calibrations. We use neither the combined estimate nor its prior.
+
+\sub{Two predictions with the same input}
+For beam power $P$ during a pulse and distance $b$ from its axis, the near-beam approximation of \hyperlink{ref122}{[122]} gives inward acceleration $a\simeq4GP/(c^3b)$. The local radiation experiment of Section~16.47 requires $\Delta t=0$ for the light-only estimate. Both must satisfy, within their respective approximations,
+\[
+ \boxed{4c^3bMa=P\tau R,\qquad
+ 3c^4 M\Delta\overline H=2\pi\tau R\Delta u .}
+\]
+For positive calibration factors and $\Delta u\ne0$, these equalities characterize a shared positive coupling if $\tau>0$. They give the further check $3cP\Delta\overline H=8\pi ba\Delta u$.
+
+\claim{The missing measurement.}{At 200 GW and 2 mm the two sapphire inputs each predict about $9.91\times10^{-22}\,\mathrm{m\,s^{-2}}$. This is a forecast during a pulse. A test needs independent acceleration data or a calibrated detector response, with thermal, mechanical and electromagnetic backgrounds controlled.}
+\clearpage
 \def\bookmarkDepth{2}
 \hd{19.4}{Which part survives a change of gravity?}
 Now keep the matter equations and the supplied physical stress of Section~17.32.1 while leaving the metric equation open. Could a different law assign a different meaning to the same readings? Write $R=R_{\rm SI}$, $\Theta_{\rm m}=\rho-3p$ and
@@ -8320,6 +8490,98 @@ Both homogeneous equations therefore hold, yet $f_{RR}(0)=u_*/\upsilon\ne0$. Thi
 Exact histories and their derivatives are strong inputs. A practical test needs error bounds, particularly for the high derivatives entering $\Box F$. The preferred-frame matter model supplies the stated stress. A general covariant completion of that matter theory remains open.
 \clearpage
 
+\def\bookmarkDepth{2}
+\hd{19.5}{Can a drive remove gravity?}
+An engine can reduce the reading on a scale. A freely falling cabin can also make a scale read zero. Test the difference with two initially comoving proof masses, two accelerometers and the clock pairs of Section~16.32. The relevant comparison is local. For the clock expansion and sign convention see \hyperlink{ref110}{[110]}.
+
+\sub{Removing a load or changing a tide}
+In units $c=1$, take a nonrotating local frame and a unit axis $n$. Write $q=R_{0n0n}$ so the leading relative gravitational acceleration at displacement $x$ is $-qx$. Correct the observed motion for platform acceleration. Allow applied proper acceleration $f(x)=u+vx$ on the probes. The resulting kinematic response is $b(x)=f(x)-qx$. For endpoints $\pm L$, $L>0$,
+\[
+ \boxed{\max\{|b(L)|,|b(-L)|\}=|u|+|v-q|L .}
+\]
+A common thrust leaves at least $|q|L$. Choosing $u=0,v=q$ instead cancels both responses. The accelerometers then differ by $2qL$. Releasing the probes restores the tidal difference if the field is unchanged.
+
+\sub{Ask the clocks the same question}
+Let $A$ be the central proper acceleration component. For clocks momentarily at rest, write the squared rate ratios as $P_\pm=(1\pm AL)^2+qL^2$ to the retained order. Compare
+\[
+ q_C=\frac{P_++P_--2}{2L^2}-A^2,\qquad
+ q_M=\frac{(f_+-f_-)-(b_+-b_-)}{2L} .
+\]
+For exact $A$ and per-reading absolute errors $\eta,\epsilon,\delta$ on $P,f,b$, including remainders, the common model requires
+\[
+ |q_C-q_M|\le \frac{\eta}{L^2}+\frac{\epsilon+\delta}{L}.
+\]
+\claim{What to measure.}{Use released probes and modulate a known source with the device alternately active and inactive. Repeat with a dummy load and bound electromagnetic, thermal, vibration and alignment effects. A change of source response requires more evidence than a lighter load. A zero along one axis leaves other tides open. Even complete Ricci data can miss vacuum tidal curvature, as in Section~16.34.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.5.1}{A local test with four positive masses}
+A change of frame cannot remove curvature. Adding matter changes the physical field. To separate these operations, consider a nonrotating Newtonian model at radius $r$ outside a spherical Earth. Set $\gamma=g/r$ and take $z$ vertically upward. The acceleration gradient is $A_E=\gamma\,\mathrm{diag}(-1,-1,2)$.
+
+\sub{Cancel the gradient at the centre}
+Place four equal spherical sources of total mass $M$ at $\pm a e_x,\pm a e_y$, with the probes outside each sphere. Each contributes $GM(3nn^\top-I)/(4a^3)$ to the central gradient, with $n$ its unit direction. The central forces cancel in pairs. Summing the gradients gives
+\[
+ A_{\rm tot}=\left(\gamma-\frac{GM}{2a^3}\right)
+   \mathrm{diag}(-1,-1,2),\qquad
+ \boxed{A_{\rm tot}=0\ \Longleftrightarrow\ M=2\gamma a^3/G .}
+\]
+The acceleration at the centre remains $-g e_z$. This calculation concerns the local Newtonian tide. It neither supplies upward thrust nor screens the terrestrial source.
+
+\sub{Reserve a second separation}
+For two probes at $z=\pm L$, $0<L<r$, require $r-L>R_\oplus$ in the spherical model. At the tuned mass the ratio of the residual vertical acceleration difference to its Earth-only value is
+\[
+ \boxed{1-\frac{(1-L^2/r^2)^2}{(1+L^2/a^2)^{3/2}} .}
+\]
+Indeed the terrestrial difference is $4\gamma L/(1-L^2/r^2)^2$ and the added one is $-2GML/(a^2+L^2)^{3/2}$. The finite baseline retains a signal.
+
+Take illustrative inputs $g=9.81\,\mathrm{m\,s^{-2}}$, $r=6371$ km, $a=0.10$ m and the reference $G$ of Section~16.48. Each mass is about 11.54 kg. The residual fraction rises from $0.000150$ at $L=1$ mm to $0.0148$ at $L=10$ mm. Doubling $a$ with masses fixed restores $7/8$ of the central gradient.
+
+\claim{Independent controls.}{Survey positions and the gravity of supports. Measure the profile with the original masses, then change the radius without refitting. Spacecraft gravitational balancing \hyperlink{ref123}{[123]} and atom interferometry \hyperlink{ref124}{[124]} motivate these controls. Neither tested this configuration.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.5.2}{Where does the momentum go?}
+A local tidal correction provides no momentum reservoir for an isolated spacecraft. In a flat inertial frame, include matter, stresses, heat, power supply and fields in a symmetric conserved stress tensor. For finite energy $E$ and first moments, with vanishing boundary fluxes, integration of $\partial_\mu T^{\mu\nu}=0$ gives
+\[
+ E X^i=\int x^i T^{00}\,d^3x,\quad
+ P^i=c^{-1}\int T^{0i}\,d^3x,\quad
+ \boxed{\frac{dX^i}{dt}=\frac{c^2 P^i}{E}} .
+\]
+Both $E$ and $P^i$ are constant. The hull can recoil against an internal pulse. Returning every internal part and field to its initial momentum cannot leave the complete system with a net impulse.
+
+\sub{An external field changes the problem}
+An extended body in orbit can exchange internal work with orbital energy through a nonuniform field \hyperlink{ref125}{[125]}. In the Newtonian quadrupole approximation take two equal masses on a light strut held radial. At length $\ell\ll r$ the additional potential per unit mass is $-\mu\ell^2/(4r^3)$, where $\mu$ is the central gravitational parameter. Shortening from $L$ to $l$ near periapsis and extending back near apoapsis gives, for ideal rapid switches,
+\[
+ \Delta E_{\rm orb}/m\simeq
+ \frac{\mu(L^2-l^2)}4\left(r_p^{-3}-r_a^{-3}\right).
+\]
+For $\mu=3.986\times10^{14}\,\mathrm{m^3\,s^{-2}}$, lengths 20 and 10 m and radii 7000 and 8000 km, this gives $2.88\times10^{-5}$ J/kg per cycle. Reverse the switches to reverse the sign. The controller supplies the work. We omit orientation costs.
+
+\sub{What if photons provide the support?}
+For a stationary vehicle with mean weight $W$, radiation alone must supply impulse $W\Delta t$. The bound $c|p|\le E$ applied to incoming and outgoing light gives $cW\Delta t\le E_{\rm in}+E_{\rm out}$. A downward emitter needs at least $cW$ in optical power. A passive mirror needs at least $cW/2$ intercepted per unit time in a single pass \hyperlink{ref126}{[126]}.
+\claim{Scale.}{At $9.80665\,\mathrm{m\,s^{-2}}$ these ideals require 2.94 and 1.47 GW per kilogram, respectively. The supported vehicle still feels acceleration. The gravitational pull of the light in Section~19.3.10 is a different effect.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{19.5.3}{Include the cost of stopping}
+Consider a one-dimensional flight in flat spacetime. Start and finish at rest in one inertial frame, reaching $v=0.1c$ between the two legs. Ignore external gravity and drag. Two energy accounts answer different engineering questions.
+
+\sub{All energy carried on board}
+Let $m_i,m,m_f$ be initial, cruising and delivered rest masses. The cruise mass includes the braking system. Write $E,p>0$ for the cruising vehicle's energy and momentum. Each leg has no incoming supply or recovered exhaust. For causal exhaust the exported energy is at least $c$ times the magnitude of its net momentum \hyperlink{ref127}{[127]}. Thus
+\[
+ m_i c^2\ge E+cp,\qquad m_f c^2\le E-cp,\qquad
+ \boxed{\frac{m_i}{m_f}\ge\frac{1+\beta}{1-\beta}=\frac{11}{9}} ,
+ \qquad\beta=v/c.
+\]
+Equality requires collimated null exhaust, realized ideally by two opposite photon pulses. Each carries $m_f c^2/9$ in the starting frame. For every kilogram delivered the minimum consumed rest energy is $2.00\times10^{16}$ J. No practical conversion efficiency is assumed.
+
+\sub{External light and a constant mass sail}
+Now let a perfectly reflecting sail of constant mass $m_s$ receive light first from behind and then from a second source ahead. In the same frame set $D=\sqrt{(1+\beta)/(1-\beta)}$. Energy and momentum balance including reflected light \hyperlink{ref128}{[128]} give intercepted energies
+\[
+ \boxed{E_{\rm acc}=\frac{m_s c^2}{2}(D-1),\qquad
+ E_{\rm brake}=\frac{m_s c^2}{2}(1-D^{-1}) .}
+\]
+For 1 kg, these are $4.74\times10^{15}$ and $4.29\times10^{15}$ J. With the second source absent this braking protocol is unavailable. The two sources bear recoil. Intercepted energy excludes missed light, generation losses, heat management and deployment.
+
+\claim{Measured and proposed.}{JAXA inferred from orbit data 1.12 mN of solar radiation thrust on IKAROS \hyperlink{ref129}{[129]}. That observation tests photon momentum transfer. The relativistic figures are ideal limits. Neither calculation demonstrates a vehicle at $0.1c$ or a way of switching off gravity.}
+\clearpage
 \def\bookmarkDepth{1}
 \hd{20}{What would distinguish the hypothesis?}
 \sub{A prediction that separate calibrations miss}
@@ -8561,7 +8823,7 @@ Reserve the Ricci response and measure work independently. Then reserve a second
 \clearpage
 \def\bookmarkDepth{2}
 \hd{21.3}{Principal results for independent review}
-Which numbers could have come out differently? The twenty entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
+Which numbers could have come out differently? The twenty-four entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
 
 \sub{1\quad When can we combine separate tests?}
 \route{6.4}{A shared record and the questions it can settle}
@@ -8825,6 +9087,50 @@ Two pulses with a bound on efficiency drift can impose a lower bound on $k=G/c^4
 
 \claim{Evidence.}{These examples are constructed controls. The results state exactly which readings would reject the stipulated models, subject to the given calibrations. An experimental test still requires measured inputs, justified error sets and a common physical preparation.}
 \clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.11}{How much of the scale is measured?}
+\sub{21\quad Can a local experiment isolate the radiation response?}
+\route{16.46}{Why four fixed directions suffice and three cannot}
+\route{16.47}{Eliminating the pressure contribution}
+\route{16.48}{A population reading, a blackbody spectrum and a length}
+\route{16.49}{A test for an unresolved optical contribution}
+The angular mean $\overline H$ and the clock sum $Q$ have different sensitivities to stress. Under the local Einstein law their combination $3\overline H/2-Q$ responds to the total density even when the stress trace varies. If that trace stays fixed, light alone predicts the change of the clock sum. Test this prediction before using the clocks to constrain the density.
+
+A calibrated energy contrast fixes the SI scale under these assumptions. A spectral temperature can supply it only with an independent model of the radiation density. The resulting Planck length inherits that calibration. The sensitivity estimate for two thermal baths illustrates how demanding a local test would be.
+
+\sub{22\quad Does one value of G predict other experiments?}
+\route{19.3.8}{Two destinations, one change of density and a spin response}
+\route{19.3.9}{Testing the equality of receiver gains}
+\route{19.3.10}{Torsion data and two radiation forecasts}
+One receiver can confuse weak coupling with incomplete delivery. Measuring the complementary transfer breaks this ambiguity if the total is known. Changing the split can test equal gains even before calibrating that total. For $\Delta t=0$ compare four independent estimates.
+\[
+ \boxed{\frac{\tau R}{16Mc^4}
+ \ \stackrel{?}{=}\ \frac{x+y}{E}
+ \ \stackrel{?}{=}\ \frac{3\Delta\overline H}{32\pi\Delta u}
+ \ \stackrel{?}{=}\ \frac{k_m^2\chi}{16\pi u_B} .}
+\]
+If the trace varies, replace the third term by $(3\Delta\overline H/2-\Delta Q)/(8\pi\Delta u)$.
+\claim{Status of the comparison.}{The torsion term uses measured inputs. The other terms require matched independent measurements. The three axioms organize the comparison and leave the physical conversion laws open. A discrepancy could identify faulty source accounting, a failure of a response law or unequal couplings. Reusing the torsion estimate to simulate the other readings cannot discriminate among them.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.12}{What would count as propulsion?}
+\sub{23\quad Does the field change when the load disappears?}
+\route{19.5}{A simultaneous clock and proof-mass comparison}
+\route{19.5.1}{A finite test of local gravitational compensation}
+The two questions can have opposite answers. Support forces can change the reading on a scale at fixed field. Conversely, four symmetric sources can leave the acceleration at the centre unchanged and cancel the local Newtonian gradient. Their finite-distance prediction depends on the ratio of the probe separation to the source radius. Repeating the test with the same mass at a different radius distinguishes a tuned cancellation from a universal suppression.
+
+For an apparent shield, reserve a source modulation. Compare its amplitude on released probes in the two states of the apparatus. Include the gravity of any displaced material. Vary composition, orientation and baseline, keeping the acceleration and clock comparisons independent. A static zero at a single point cannot establish shielding.
+
+\sub{24\quad Can a cycle change the trajectory?}
+\route{19.5.2}{A closed momentum balance and an external tidal field}
+\route{19.5.3}{Accounting for both acceleration and braking}
+Motion of a hull relative to its contents is compatible with a fixed total momentum. In a nonuniform external field, changes of shape can instead transfer work into orbital motion. A sail exchanges momentum with external radiation. For a self-contained photon rocket the initial mass includes the braking supply. Each comparison depends on what crosses the boundary of the system.
+
+\sub{Would a prescribed geometry suffice?}
+Specifying a moving metric still leaves its source to be constructed. For the class of warp geometries studied in \hyperlink{ref130}{[130]}, the authors find violations of the null energy condition under their assumptions. A positive energy density in one frame cannot check this condition. Section~16.46 recovers a mean over directions. Even a positive mean does not imply a nonnegative value in every null direction.
+
+\claim{Scope.}{The calculations give controls for local gravity and ideal costs for two ways of exchanging momentum. They establish neither gravitational shielding nor a propulsion system powered by a closed internal cycle. A new mechanism would need an independently specified source, a momentum balance and a measured response outside the calibration data.}
+\clearpage
 \fancyhead[L]{\sffamily\small\color{ink}TECHNICAL APPENDICES}
 \pdfbookmark[0]{Technical appendices}{appendices}
 \def\bookmarkDepth{1}
@@ -8968,7 +9274,7 @@ The geometric constructions of \hyperlink{ref18}{[18]} and \hyperlink{ref19}{[19
 \clearpage
 \def\bookmarkDepth{2}
 \hd{B.1.1}{What survives a comparison of regulators?}
-A mixed difference measures the interaction of two increments. Its independence of the starting state gives a test for a quadratic energy. In arithmetic one can ask a converse question. Given a quadratic height, which comparisons retain its absolute scale? We use the conventions of the OpenAI preprints on Birch and Swinnerton-Dyer (BSD), at the \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md}{December 2026 snapshot \texttt{0364b3e06d}}.
+A mixed difference measures the interaction of two increments. Its independence of the starting state gives a test for a quadratic energy. In arithmetic one can ask a converse question. Given a quadratic height, which comparisons retain its absolute scale? We use the conventions of the OpenAI preprints on Birch and Swinnerton-Dyer (BSD), at the \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md}{December 2026 snapshot \texttt{0364b3e06d}} \hyperlink{ref101}{[101]}.
 
 \sub{From the same four readings to a determinant}
 Let $P,Q$ be an integral basis modulo torsion for a rank-two elliptic curve over $\mathbb Q$. Write $H(x,y)$ for the canonical height of $xP+yQ$ for the divisor $2[0]$. The arithmetic input is a symmetric bilinear pairing with this height on the diagonal. Thus $H(x,y)=a x^2+2bxy+c y^2$ for integer coordinates. The mixed reading is
@@ -9001,7 +9307,7 @@ Each height is smaller than the sum of the other two throughout the box. The det
 \clearpage
 \def\bookmarkDepth{2}
 \hd{B.1.2}{What fixes the leading coefficient?}
-The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{19 December rank preprint} (Theorem~1.1, p.~1) identifies the order $r$ at $s=1$. The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf}{25 December strong BSD preprint} (Theorem~1.1, p.~1) also claims $L^*(E)=\mathcal B(E)$. Here $L^*=L^{(r)}(E,1)/r!$ and $\mathcal B$ is the product of the real period, regulator, Tate--Shafarevich order and Tamagawa numbers divided by the squared rational torsion order.
+The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{19 December rank preprint} (Theorem~1.1, p.~1) identifies the order $r$ at $s=1$. The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf}{25 December strong BSD preprint} \hyperlink{ref103}{[103]} (Theorem~1.1, p.~1) also claims $L^*(E)=\mathcal B(E)$. Here $L^*=L^{(r)}(E,1)/r!$ and $\mathcal B$ is the product of the real period, regulator, Tate--Shafarevich order and Tamagawa numbers divided by the squared rational torsion order.
 
 \sub{A comparison with two independent calibrations}
 Take the conductor-389 curve $E$ and its twists $F_0,F_1$ by $-2,-1$, of respective ranks $2,0,1$. For the products $E\times F_0$ and $F_1^2$ the orders cancel. The second equality below requires the separate comparison of the geometrically isomorphic products,
@@ -9024,7 +9330,7 @@ Every comparison of products with equal dimension and equal rank is unchanged by
 \clearpage
 \def\bookmarkDepth{2}
 \hd{B.1.3}{Does reflection locate all the zeros?}
-The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf}{19 December manuscript on elliptic curves and symmetric powers} states, in Theorems~1.1 and~1.3, that the zeros of the completed functions for an elliptic curve over $\mathbb Q$ and its positive symmetric powers lie on their critical lines. In the arithmetic normalization the centre for the $m$th power is $c=(m+1)/2$. The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/386.md}{formalization guide for family 386} includes the elliptic case and explicitly excludes the higher symmetric powers from that verification. The separate Dedekind zeta statement in the manuscript, including the case of $\mathbb Q$, lies outside this comparison.
+The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf}{19 December manuscript on elliptic curves and symmetric powers} states, in Theorems~1.1 and~1.3, that the zeros of the completed functions for an elliptic curve over $\mathbb Q$ and its positive symmetric powers lie on their critical lines. In the arithmetic normalization the centre for the $m$th power is $c=(m+1)/2$. The \href{https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/386.md}{formalization guide for family 386} \hyperlink{ref102}{[102]} includes the elliptic case and explicitly excludes the higher symmetric powers from that verification. The separate Dedekind zeta statement in the manuscript, including the case of $\mathbb Q$, lies outside this comparison.
 
 \sub{Which part can a finite record certify?}
 Set $z=s-c$ and suppose a completed function written in this variable obeys $f(-z)=\epsilon f(z)$ with $\epsilon=\pm1$. A zero away from the centre line would have a reflected partner. Reflection alone contains no contradiction. The issue resembles Section~16.10.4, where an entire class of perturbations was invisible to all two-block tests at one total.
@@ -9234,7 +9540,7 @@ Alejandro Teixeira Muñoz formulated the three axioms and seven principles and r
 Suppose two different transitions agree on a redshift. They could still agree on the wrong response to an energy transfer. To separate these possibilities, use both transitions to measure the same two stationary exteriors. Reserve a third prediction from the field and spin experiment. This proposal adds a second clock channel to the comparison in Section~17.36.
 
 \sub{What three existing experiments constrain}
-\textbf{Clock dependence.} \href{https://doi.org/10.1103/PhysRevLett.126.011102}{Lange et al.\ (2021)} fitted changes of clock frequency ratios $R$ to the annual variation of the solar potential $\Phi$. Their Table II gives
+\textbf{Clock dependence.} \href{https://doi.org/10.1103/PhysRevLett.126.011102}{Lange et al.\ (2021)} \hyperlink{ref104}{[104]} fitted changes of clock frequency ratios $R$ to the annual variation of the solar potential $\Phi$. Their Table II gives
 \[
  \frac{c^2}{R}\frac{dR}{d\Phi}=
  \begin{cases}
@@ -9244,14 +9550,14 @@ Suppose two different transitions agree on a redshift. They could still agree on
 \]
 The first comparison changes the transition within one species. The second also changes the species. A common multiplicative change in both frequencies cancels from each ratio. These measurements constrain differential sensitivity to a varying potential. They leave the size of a common response open.
 
-\textbf{Universality of free fall.} The \href{https://doi.org/10.1103/PhysRevLett.129.121102}{MICROSCOPE collaboration (2022)} compared titanium and platinum alloy test masses in orbit. Its E\"otv\"os parameter was
+\textbf{Universality of free fall.} The \href{https://doi.org/10.1103/PhysRevLett.129.121102}{MICROSCOPE collaboration (2022)} \hyperlink{ref105}{[105]} compared titanium and platinum alloy test masses in orbit. Its E\"otv\"os parameter was
 \[
  \eta(\mathrm{Ti},\mathrm{Pt})=
  (-1.5\pm2.3_{\rm stat}\pm1.5_{\rm syst})\,10^{-15}.
 \]
 This constrains a differential acceleration in the Earth's field. Converting it to a bound on either clock coefficient would require a theory coupling the test materials to the internal transitions.
 
-\textbf{Instrument agreement.} \href{https://doi.org/10.1038/s41586-026-11072-8}{Arnold et al.\ (2026)} compared two $^{176}\mathrm{Lu}^+$ references and found a relative frequency difference of $(-0.1\pm5.7_{\rm stat}\pm1.0_{\rm sys})\,10^{-19}$. The comparison provides a scale for laboratory precision. A separated pair of clocks would also require a frequency transfer link.
+\textbf{Instrument agreement.} \href{https://doi.org/10.1038/s41586-026-11072-8}{Arnold et al.\ (2026)} \hyperlink{ref106}{[106]} compared two $^{176}\mathrm{Lu}^+$ references and found a relative frequency difference of $(-0.1\pm5.7_{\rm stat}\pm1.0_{\rm sys})\,10^{-19}$. The comparison provides a scale for laboratory precision. A separated pair of clocks would also require a frequency transfer link.
 
 \sub{From four measured ratios to two changes of compactness}
 Use fixed areal radii $r_A$ and $r_B=2r_A$. At each radius operate both transitions $X,Y$. For each transition $j$ and source state $i=1,2$, let $s_{ji}$ be the square of the inner to outer rate ratio after correcting instrument and link shifts. In a static Schwarzschild exterior, with identical local transition standards at the two radii and $\zeta_i=\mu_i/r_A\in[0,1/2)$,
@@ -9298,7 +9604,7 @@ bounds the change of the unsquared ratio by $5\times10^{-36}$ for both $\zeta_i<
 \clearpage
 \def\bookmarkDepth{1}
 \hd{F.3}{Can an interaction phase identify its mediator?}
-In the proposals of \href{https://arxiv.org/abs/1707.06050}{Bose et al.} and \href{https://arxiv.org/abs/1707.06036}{Marletto and Vedral}, two initially separate quantum systems acquire branch-dependent phases. The inference from entanglement to the nature of gravity depends on the allowed channels. We can test a narrower prediction using exactly the mixed energy difference of Section~16.10.3.
+In the proposals of \href{https://arxiv.org/abs/1707.06050}{Bose et al.} and \href{https://arxiv.org/abs/1707.06036}{Marletto and Vedral} \hyperlink{ref107}{[107]}, two initially separate quantum systems acquire branch-dependent phases. The inference from entanglement to the nature of gravity depends on the allowed channels. We can test a narrower prediction using exactly the mixed energy difference of Section~16.10.3.
 
 \sub{From four calibrated energies to a pure state}
 Start with an equal-weight product state with independently calibrated local phases. Assume two binary paths, a diagonal phase response and a pure final state. Let $s$ be the signed conversion from energy to phase, fixed across the four branches. A time-independent energy acting for a common duration $T$ would give $s=-T/\hbar$. Denote the four energies by $U_{ij}$. Up to a global phase, the normalized coefficient matrix is
@@ -9321,7 +9627,7 @@ If the four energies are realized by the calibrated loads $q,q+b,q+a,q+a+b$, the
 \sub{What a successful test would establish}
 A nontrivial mixed phase would exclude products of local phase operations on the specified pure input. Residual electromagnetic coupling could also produce it. A gravitational interpretation requires bounding competing interactions, leakage and decoherence, and specifying locality and matter dynamics.
 
-\claim{Scope of the inference.}{The debate over \href{https://doi.org/10.1038/s41586-025-09595-7}{classical descriptions} and the \href{https://arxiv.org/abs/2510.19969}{role of locality} concerns the permitted models of mediation. The magnitude $4|\det A|=2|\sin(sD/2)|$ loses the sign and winding number. It cannot identify a unique mediator.}
+\claim{Scope of the inference.}{The debate over \href{https://doi.org/10.1038/s41586-025-09595-7}{classical descriptions} and the \href{https://arxiv.org/abs/2510.19969}{role of locality} \hyperlink{ref108}{[108]} concerns the permitted models of mediation. The magnitude $4|\det A|=2|\sin(sD/2)|$ loses the sign and winding number. It cannot identify a unique mediator.}
 \clearpage
 \fancyhead[L]{\sffamily\small\color{ink}REFERENCES}
 \pdfbookmark[0]{References}{refs}{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont References\par}\vspace{3pt}
@@ -9917,4 +10223,53 @@ See \texttt{FinitePairs.sharp\_cap}, \texttt{RadiationIntervals.predict7}, \text
 \hypertarget{ref117}{[117]} S. Boyd and L. Vandenberghe. \href{https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf}{Convex Optimization}, Cambridge University Press (2004), Section~2.5.1. The proof uses strict separation of a compact convex set from a disjoint closed subspace.
 
 \hypertarget{ref118}{[118]} E. Walter and H. Piet-Lahanier. \href{https://www.sciencedirect.com/science/article/pii/037847549090002Z}{Estimation of parameter bounds from bounded-error data. A survey}. Mathematics and Computers in Simulation 32 (1990), 449--468.
+\clearpage
+\pdfbookmark[1]{Radiation and absolute calibration}{radproofs}
+{\sffamily\bfseries\color{ink}\fontsize{21}{26}\selectfont Radiation and absolute calibration\par}
+The directory \texttt{radiation/} contains ten Lean modules. Run \texttt{bash verify.sh} with the specified Lean and Mathlib environment. The script checks the proofs and imports all six modules together. It does not derive a field equation, an instrument model or the photon spectrum.
+
+\sub{Which hypotheses enter each proof?}
+\route{16.46}{An angular average for any symmetric form}
+\route{16.47}{Differences of two local preparations}
+\texttt{Tetra.lower\_bound} gives the obstruction for three fixed directions. \texttt{RadiationScale.arbitrary\_trace\_scale} permits changing stresses. \texttt{ThermalBridge.absolute} takes a density contrast and a common coupling as inputs. \texttt{WindowBridge.turns\_errors} tests three windows.
+
+\route{19.3.8}{The sharp interval with unobserved losses}
+\route{19.3.10}{Torque and radiation in physical units}
+See \texttt{Complementary.lean} for positive gain and repeated transfers. \texttt{TorqueBeam.shared\_iff} tests the two independent equalities in the idealized scalar laws. Run \texttt{controls.py} for synthetic tests and \texttt{torque.py} for the published aggregates and forecasts. The latter uses printed masses and geometry factors. It propagates only the torque contribution to Type A uncertainty.
+
+\sub{Further references}
+\hypertarget{ref119}{[119]} D. Tong. \href{https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html}{Statistical Physics, Chapter 3}. University of Cambridge. The photon energy density and the distinction between energy density and outgoing flux.
+
+\hypertarget{ref120}{[120]} C. W. Misner and P. Putnam. \href{https://doi.org/10.1103/PhysRev.116.1045}{Active gravitational mass}. Physical Review 116 (1959), 1045. Stresses in the walls confining radiation matter for an integrated source.
+
+\hypertarget{ref121}{[121]} S. Schlamminger et al. \href{https://doi.org/10.1088/1681-7575/ae570f}{Redetermination of the gravitational constant with the BIPM torsion balance at NIST}. Metrologia 63 (2026), 025012. \href{https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=961075}{Open text}, Eq.~(5) and Tables~2, 15 and 16.
+
+\hypertarget{ref122}{[122]} F. Spengler, D. R\"atzel and D. Braun. \href{https://doi.org/10.1088/1367-2630/ac5372}{Perspectives of measuring gravitational effects of laser light and particle beams}. New Journal of Physics 24 (2022), 053021. \href{https://arxiv.org/abs/2104.09209}{Preprint}, Eq.~(19) and cavity example.
+\clearpage
+\pdfbookmark[1]{Tidal tests and propulsion}{flightproofs}
+{\sffamily\bfseries\color{ink}\fontsize{21}{26}\selectfont Tidal tests and propulsion\par}
+\route{19.5}{Clock and proof-mass comparison}
+\route{19.5.1}{Local compensation and the change of baseline}
+\route{19.5.2}{The power needed for support}
+\route{19.5.3}{Causal exhaust and intercepted light}
+In \texttt{radiation/}, \texttt{Tides.joint} compares two readings in the local model. \texttt{Compensation.mass} characterizes cancellation for the supplied Newtonian gradient. \texttt{PhotonForce.passive} bounds the energy incident on a passive receiver. \texttt{Rocket.two\_legs} and \texttt{Rocket.sail} specify different system boundaries.
+
+Run \texttt{flight.py} for independent arithmetic including the finite baseline and the orbital example. The Lean files treat the specified scalar and tensor models. The continuum argument for the centre of energy, the orbital approximation, the experimental apparatus and the metric result in \hyperlink{ref130}{[130]} are outside these checks.
+
+\sub{Further references}
+\hypertarget{ref123}{[123]} V. Ferroni. \href{https://arxiv.org/abs/1604.08360}{Constraints on LISA Pathfinder's self-gravity. Design requirements, estimates and testing procedures} (2016). Gravitational balancing of spacecraft components.
+
+\hypertarget{ref124}{[124]} G. Rosi et al. \href{https://doi.org/10.1103/PhysRevLett.114.013001}{Measurement of the Gravity-Field Curvature by Atom Interferometry}. Physical Review Letters 114 (2015), 013001. A spatial variation of the acceleration gradient.
+
+\hypertarget{ref125}{[125]} A. I. Harte and M. T. Gaffney. \href{https://arxiv.org/abs/2002.10922}{Extended-body effects and rocket-free orbital maneuvering} (2020). Sections 2 and 3. Newtonian control of orbital motion by changing the quadrupole.
+
+\hypertarget{ref126}{[126]} P. A. Williams et al. \href{https://doi.org/10.1088/1681-7575/abcd81}{Axial force radiometer for primary standard laser power measurements using photon momentum}. Metrologia 58 (2021), 015010. Eq.~(1).
+
+\hypertarget{ref127}{[127]} A. L. Bruce. \href{https://arxiv.org/abs/1504.07205}{A General Quadrature Solution for Relativistic, Non-relativistic, and Weakly-Relativistic Rocket Equations} (2015). Background on the relativistic rocket equation.
+
+\hypertarget{ref128}{[128]} D. M. Kipping. \href{https://doi.org/10.3847/1538-3881/aa729d}{Relativistic Light Sails}. Astronomical Journal 153 (2017), 277. Momentum transfer to moving sails.
+
+\hypertarget{ref129}{[129]} JAXA. \href{https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html}{Small Solar Power Sail Demonstrator IKAROS. Confirmation of Photon Acceleration} (9 July 2010).
+
+\hypertarget{ref130}{[130]} J. Santiago, S. Schuster and M. Visser. \href{https://doi.org/10.1103/PhysRevD.105.064038}{Generic warp drives violate the null energy condition}. Physical Review D 105 (2022), 064038.
 \end{document}

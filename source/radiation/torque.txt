@@ -1,0 +1,15 @@
+Preliminary matter-source results. SI units. Torque uncertainty only.
+material angle mode G u_A_torque
+sapphire - free 6.673642865e-11 9.5475e-16
+sapphire - servo 6.672640379e-11 1.4321e-15
+copper 0 free 6.673946060e-11 6.4177e-16
+copper 0 servo 6.673582391e-11 8.5569e-16
+copper 120 free 6.673897170e-11 6.4205e-16
+copper 120 servo 6.673597549e-11 1.2841e-15
+copper 240 free 6.674253631e-11 4.2803e-16
+copper 240 servo 6.673825597e-11 6.4205e-16
+Sapphire free/servo relative difference, ppm 150.2382
+Conditional predictions from the sapphire rows. No radiation measurement.
+free G/c^4 [m/J] 8.26190411e-45 8 pi G/c^4 [m/J] 2.07644298e-43 beam |a| [m/s^2] 9.90742617e-22
+servo G/c^4 [m/J] 8.26066305e-45 8 pi G/c^4 [m/J] 2.07613107e-43 beam |a| [m/s^2] 9.90593792e-22
+PASS eight torque reconstructions and algebraic consistency checks
