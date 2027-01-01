@@ -9,7 +9,7 @@
 \definecolor{ice}{RGB}{238,246,246}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
-\fancyhead[R]{\sffamily\small\color{sea}PREPRINT\quad 0.28}
+\fancyhead[R]{\sffamily\small\color{sea}DRAFT\quad 0.29}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad /\quad Relational Foundations of Physical Reality}
 \fancyfoot[R]{\sffamily\small\color{sea}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -8329,6 +8329,40 @@ For example, the pairs $(2,6)$ and $(6,2)$ require $x_3+y_3=8$. A reading $(3,4)
 \claim{What could overturn the comparison?}{The condition uses a repeated \emph{delivered} total. If only the launched total is repeated, a changing loss can move a point off the line without changing the receivers. A line through all points may also conceal a common calibration error. Independently meter the losses or bound their changes before attributing a discrepancy to the gravitational law.}
 \route{19.3.7}{What remains when delivery varies between pulses}
 \clearpage
+\def\bookmarkDepth{4}
+\hd{19.3.9.1}{What if the receiver zeros are unknown?}
+For a delivered total $E>0$, write the exact readings as
+\[
+ X_i=a+k_A E p_i,\qquad Y_i=b+k_B E(1-p_i),\qquad 0\le p_i\le1 .
+\]
+Keep the positive gains and the additive zeros $a,b$ fixed across preparations. Put $z_i=(X_i,Y_i)$. At fixed $E$ the points satisfy $X_i/k_A+Y_i/k_B=E+a/k_A+b/k_B$. Two different splits fix the slope. With $n=(Y_1-Y_2,X_2-X_1)$ the third reading must satisfy
+\[
+ \boxed{n\cdot(z_3-z_1)=0}.
+\]
+For the first two pairs $(2,6),(6,2)$ in Section~19.3.9, the gains must agree. Their value remains free. At $E=4$, both $(k_A,k_B,a,b)=(2,2,0,0)$ and $(1,1,2,2)$ fit. The respective splits are $(1/4,3/4)$ and $(0,1)$. The exact third pair $(3,4)$ violates $X+Y=8$.
+
+\sub{How much error can reconcile the three readings?}
+Allow each reported coordinate to move separately by at most $\varepsilon$. Normalize the two reciprocal gains to weights $u,1-u$, with $0<u<1$. The three reported levels $uX+(1-u)Y$ are $6-4u$, $2+4u$ and $4-u$. Each level can move by at most $\varepsilon$. Subtract the third level from the first two to obtain
+\[
+ 2\varepsilon\ \ge\ \max\{2-3u,\,5u-2\}\ \ge\ \tfrac12 .
+\]
+At $\varepsilon=1/4$, the corrected pairs $(7/4,23/4)$, $(23/4,7/4)$ and $(13/4,17/4)$ all sum to $15/2$. They work with zero offsets and $k_A=k_B=15/(2E)$.
+\claim{Sharp threshold.}{The three error boxes admit a common line with positive reciprocal gains exactly when $\varepsilon\ge1/4$. At the threshold the bound forces $u=1/2$, hence exactly equal gains. Larger error boxes allow small changes of slope.}
+
+\sub{Recovering both gains with a second energy}
+Use the first two exact readings and an additional $z_4$ at a calibrated delivered total $F\ne E$. Since $n$ is proportional to the reciprocal gains, setting $\Delta=n\cdot(z_4-z_1)$ gives
+\[
+ \boxed{k_A=\frac{\Delta}{(F-E)n_x},\qquad k_B=\frac{\Delta}{(F-E)n_y}} .
+\]
+At $E=4$, $F=8$ and $z_4=(4,12)$ both gains are 2. Check that the recovered gains are positive. Small energy or split differences amplify error. A change of loss can invalidate the assumed delivered total.
+
+\sub{Can both deposits be nonnegative?}
+For exact records with delivered energies $E_i$, first check that $C=X_i/k_A+Y_i/k_B-E_i$ is constant. Feasible common zeros exist exactly when
+\[
+ C \le \frac{\min_i X_i}{k_A}+\frac{\min_i Y_i}{k_B}.
+\]
+Each zero must lie below or at the smallest reading of that receiver. Conversely, set $a=\min_i X_i$ and $b=k_B(C-a/k_A)$. Both deposits are then nonnegative and sum to $E_i$. The individual zeros need not be unique.
+\clearpage
 \def\bookmarkDepth{3}
 \hd{19.3.10}{From measured torque to a light source}
 Can we supply an absolute scale without inserting a tabulated $G$? Use the BIPM torsion balance at NIST \hyperlink{ref121}{[121]}. Here masses source the attraction. The optical readout measures an angle.
@@ -9101,8 +9135,9 @@ A calibrated energy contrast fixes the SI scale under these assumptions. A spect
 \sub{22\quad Does one value of G predict other experiments?}
 \route{19.3.8}{Two destinations, one change of density and a spin response}
 \route{19.3.9}{Testing the equality of receiver gains}
+\route{19.3.9.1}{Unknown zeros and the threshold for equal gains}
 \route{19.3.10}{Torsion data and two radiation forecasts}
-One receiver can confuse weak coupling with incomplete delivery. Measuring the complementary transfer breaks this ambiguity if the total is known. Changing the split can test equal gains even before calibrating that total. For $\Delta t=0$ compare four independent estimates.
+Changing a split at fixed delivered energy tests equal gains. If the zeros are unknown, a second calibrated energy can fix the scale. Use offset-corrected readings $x,y$ in the sum below. For $\Delta t=0$ compare four independent estimates.
 \[
  \boxed{\frac{\tau R}{16Mc^4}
  \ \stackrel{?}{=}\ \frac{x+y}{E}
@@ -10226,7 +10261,7 @@ See \texttt{FinitePairs.sharp\_cap}, \texttt{RadiationIntervals.predict7}, \text
 \clearpage
 \pdfbookmark[1]{Radiation and absolute calibration}{radproofs}
 {\sffamily\bfseries\color{ink}\fontsize{21}{26}\selectfont Radiation and absolute calibration\par}
-The directory \texttt{radiation/} contains ten Lean modules. Run \texttt{bash verify.sh} with the specified Lean and Mathlib environment. The script checks the proofs and imports all six modules together. It does not derive a field equation, an instrument model or the photon spectrum.
+The directory \texttt{radiation/} contains ten Lean modules. Run \texttt{bash verify.sh} with the specified Lean and Mathlib environment. The script checks the proofs and imports all ten modules together. It does not derive a field equation, an instrument model or the photon spectrum.
 
 \sub{Which hypotheses enter each proof?}
 \route{16.46}{An angular average for any symmetric form}
@@ -10234,8 +10269,11 @@ The directory \texttt{radiation/} contains ten Lean modules. Run \texttt{bash ve
 \texttt{Tetra.lower\_bound} gives the obstruction for three fixed directions. \texttt{RadiationScale.arbitrary\_trace\_scale} permits changing stresses. \texttt{ThermalBridge.absolute} takes a density contrast and a common coupling as inputs. \texttt{WindowBridge.turns\_errors} tests three windows.
 
 \route{19.3.8}{The sharp interval with unobserved losses}
+\route{19.3.9.1}{Stable receiver zeros and a second delivered total}
 \route{19.3.10}{Torque and radiation in physical units}
-See \texttt{Complementary.lean} for positive gain and repeated transfers. \texttt{TorqueBeam.shared\_iff} tests the two independent equalities in the idealized scalar laws. Run \texttt{controls.py} for synthetic tests and \texttt{torque.py} for the published aggregates and forecasts. The latter uses printed masses and geometry factors. It propagates only the torque contribution to Type A uncertainty.
+In \texttt{receivers/Robust.lean}, \texttt{physical\_threshold} and \texttt{boundary} give the sharp error and equality case. For exact data, \texttt{identify} recovers the reciprocal gains and \texttt{offset\_criterion} tests the two zeros. Run \texttt{python3 -B receivers/check.py} from the source directory.
+
+In \texttt{radiation/}, \texttt{Complementary.lean} treats the split. \texttt{TorqueBeam.shared\_iff} tests the two independent equalities in the idealized scalar laws. Run \texttt{controls.py} for synthetic tests and \texttt{torque.py} for the published aggregates and forecasts. The latter uses printed masses and geometry factors. It propagates only the torque contribution to Type A uncertainty.
 
 \sub{Further references}
 \hypertarget{ref119}{[119]} D. Tong. \href{https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S3.html}{Statistical Physics, Chapter 3}. University of Cambridge. The photon energy density and the distinction between energy density and outgoing flux.

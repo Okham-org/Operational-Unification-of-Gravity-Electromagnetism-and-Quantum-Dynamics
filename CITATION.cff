@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite the edition of the preprint and include the commit used for the checks."
+message: "Please cite the draft version and include the commit used for the checks."
 type: software
 title: "Operational Unification of Gravity, Electromagnetism and Quantum Dynamics"
 authors:
   - family-names: "Teixeira Muñoz"
     given-names: "Alejandro"
     orcid: "https://orcid.org/0009-0004-0151-035X"
-version: "0.28"
+version: "0.29"
 date-released: "2027-01-01"
 repository-code: "https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics"
 url: "https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics"
@@ -19,5 +19,5 @@ preferred-citation:
       given-names: "Alejandro"
       orcid: "https://orcid.org/0009-0004-0151-035X"
   year: 2027
-  version: "0.28"
-  url: "https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/blob/main/On_the_Relational_Foundations_of_Physical_Reality_v0.28_Public.pdf"
+  version: "0.29"
+  url: "https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/blob/main/On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft.pdf"

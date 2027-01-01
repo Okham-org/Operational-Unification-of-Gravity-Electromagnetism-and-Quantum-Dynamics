@@ -1,7 +1,7 @@
 # On the Relational Foundations of Physical Reality
 
 **Operational Unification of Gravity, Electromagnetism and Quantum Dynamics**  
-Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Public research supplement 0.28 · 1 January 2027
+Alejandro Teixeira Muñoz · [ORCID 0009-0004-0151-035X](https://orcid.org/0009-0004-0151-035X) · Draft research supplement 0.29 · 1 January 2027
 
 This supplement contains the manuscript, mathematical proofs, experimental comparisons and independent reference calculations. OKHAM contributed to the original research. The public checks use only the equations, physical inputs and mathematical statements. They do not require access to any private system.
 
@@ -27,6 +27,8 @@ Expect `PASS 58 commands`. This counts top-level invocations. Three check [radia
 **What can be reproduced.** The exchange studies use exact rational elimination. The finite studies compare observations and continuations. The [integer calculations](identities/README.md) include direct Lean proofs of 257 statements and a counterexample to one proposed equality. Empirical checks use published data or the summaries specified for each study. Timing tests are optional. The distribution includes neither the original research software nor the raw trajectories of the separate particle simulation. Its aggregate data support consistency checks only. Physical interpretation and generalization require evidence beyond these tests.
 
 ## Where to start
+
+**Receiver calibration.** Section 19.3.9.1 studies two positive gains with unknown stable zeros. The [receiver guide](receivers/Chapter.md) gives the analytic threshold, the equality case and reproduction instructions. The ten statements in [Robust.lean](receivers/Robust.lean) and the [rational check](receivers/check.py) are independent additions to the original inventories. Run them separately from the 58 commands above.
 
 **Finite precision.** Sections 16.40–16.45 ask whether light and clock measurements admit a common correction. Section 19.3.7 compares a pair of pulses at fixed and changing efficiency. The [formal guide](finite/README.md) identifies 77 checked declarations in ten additional modules. Section 21.3.10 summarizes the three proposed tests.
 
@@ -184,7 +186,7 @@ With Tectonic, Liberation Serif, Liberation Sans and DejaVu Sans Mono installed,
 SOURCE_DATE_EPOCH=1798761600 tectonic On_the_Relational_Foundations_of_Physical_Reality.tex
 ```
 
-Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.28_Public` to the generated PDF name.
+Section 17.33.4 uses the supplied vector figure [sampling.pdf](normalization/sampling.pdf). Its regeneration is optional. The supplied PDF was built with Tectonic 0.17.0, using its cached TeX resources and the system fonts. A first run may download TeX resources. Use `--only-cached` for an offline build with an already populated cache. Font and bundle versions can affect line breaks. The distributed filename appends `_v0.29_Draft` to the generated PDF name.
 
 ## Check the formal results
 
