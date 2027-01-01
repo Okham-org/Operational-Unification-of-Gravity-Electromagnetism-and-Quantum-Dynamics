@@ -9,7 +9,7 @@
 \definecolor{ice}{RGB}{238,246,246}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\sffamily\small\color{ink}FOUNDATIONS OF PHYSICAL REALITY}
-\fancyhead[R]{\sffamily\small\color{sea}DRAFT\quad 0.29}
+\fancyhead[R]{\sffamily\small\color{sea}DRAFT\quad 0.30}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}Alejandro Teixeira Muñoz\quad /\quad Relational Foundations of Physical Reality}
 \fancyfoot[R]{\sffamily\small\color{sea}\thepage}
 \setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
@@ -18,7 +18,7 @@
 \raggedbottom
 \widowpenalty=9000\clubpenalty=9000
 \hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
-pdftitle={On the Relational Foundations of Physical Reality},
+pdftitle={On the Relational Foundations of Physical Reality (Draft 0.30)},
 pdfauthor={Alejandro Teixeira Muñoz},pdfsubject={Operational Unification of Gravity, Electromagnetism and Quantum Dynamics}}
 \newcommand{\hd}[2]{\pdfbookmark[\bookmarkDepth]{#1. #2}{outline#1}\label{sec#1}\par{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont\hypertarget{part#1.1}{\textcolor{sea}{#1}}\quad #2\par}\vspace{4pt}}
 \newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}\nopagebreak}
@@ -47,13 +47,13 @@ Independent researcher\quad $\cdot$ \quad 1 January 2027
 
 {\color{sea}\rule{\linewidth}{0.7pt}}
 \sub{Abstract}
-Can field and spin measurements predict how clocks in another system respond to an energy transfer? We test operational unification by comparing independently calibrated preparations.
+Can magnetic flux and spin measurements predict a clock reading in a separate gravitational experiment? We formulate operational unification as a prediction across independently calibrated systems. The common language records transformations relative to a stable reference and accounts for energy exchanged across a chosen boundary.
 
-Three axioms specify a stable reference, energy balance and the recording of change. With reversible work and calibrated thermal contact we derive $d\log N=-dp/(\rho+p)$ for a relative clock rate $N$ before choosing a metric. A single fluid can conceal different responses to pressure.
+With reversible work and calibrated thermal contact we derive $d\log N=-dp/(\rho+p)$ for a relative clock rate $N$. Under Einstein's equation, density, pressure and boundary data constrain static clock rates. Nine light directions and three clock pairs can recover a common Ricci tensor under specified sampling conditions.
 
-Nine suitably chosen null directions determine a symmetric tensor up to a multiple of the metric. Three clock pairs supply the missing component if both probes measure the same Ricci tensor in the same frame and at the same scale. In a static sphere we relate this measurement to the radial change of surface mass. Two sets of additional assumptions select the same exterior profile.
+Proper time, magnetic flux and quantum level splitting jointly determine a fringe. In a separate expanding model a quantum state sources classical fields that govern its evolution. The proposed comparison below asks whether two preparations share one gravitational coupling.
 
-Proper time, magnetic flux and quantum level splitting determine an interference signal. In an expanding model a quantum state sources classical fields that govern its evolution. A second system tests whether the coupling inferred from those fields predicts how a source responds to the energy it receives.
+Two quadrature readings also define a calculational test. We prove that weighted arms compose through finite sums and products, bound a series truncation and identify when two linear exchanges preserve a common observable. A change of preparation distinguishes laws that agree on an entire trajectory.
 
 \claim{A joint test without an input value of Newton's constant.}{For a flat expanding source with twelve equivalent sectors and two stationary Schwarzschild exteriors, all with zero cosmological constant, a common coupling requires
 \[
@@ -64,9 +64,9 @@ Proper time, magnetic flux and quantum level splitting determine an interference
 \]
 The left side uses signed flux pairs $\mathbf n_j$ in units of the flux quantum, the spin and field response $\chi$ and the fine-structure constant. The lengths $\eta_\perp,\eta_A$ and net transfer $d_\infty$ use a shared reference frequency. Changing it preserves the test. The field data, first clock scan and measured transfer predict the second compactness $\zeta_2$.}
 
-Four light directions suffice to isolate an angular mean. With a clock sum it separates energy density from pressure under Einstein's law. Torque data set a scale for radiation forecasts. We distinguish tidal compensation from thrust. Joint tests remain open.
+The joint experiment remains open. The three axioms alone leave the physical action and the values of the couplings undetermined.
 
-{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part19.3.10.1}{Torque and radiation, Section~19.3.10}\quad $\cdot$\quad Selected proofs checked in Lean.\\
+{\small \hyperlink{jointoverview.1}{Joint test, p.\,4}\quad $\cdot$\quad \hyperlink{part20.6.1}{From readings to calculation, Section~20.6}\quad $\cdot$\quad Selected proofs checked in Lean.\\
 This preprint has not been peer reviewed.\par}
 \vfill
 \noindent\hyperlink{map.1}{\sffamily\color{sea}\textbf{Principal equations and tests}\hfill p.\,2\quad$\longrightarrow$}\par
@@ -233,13 +233,13 @@ Review the \hyperlink{part21.3.1}{principal results}, the \hyperlink{partB.1.1.1
 \sub{VI\quad Which predictions can we test?}
 \route{18}{Motion, heat, clocks, photon counts and torsion}
 \route{18.9.2}{The Planck scale and limits on observation}
-\route{18.10}{Electrical work and nuclear calibration}
 \route{18.13}{Six optical paths, thermal scales and reciprocity}
 \route{18.14}{Precision at matched inputs and limits of a common fit}
 \route{19}{Reserved measurements of phase, energy and curvature}
 \route{19.3.4}{Transfers, torsion, tides and propulsion}
 \route{20}{Competing hypotheses and bounds from charged states}
-\route{21}{Conclusions and twenty-four results for independent review}
+\route{20.6}{Arm arithmetic, precision and the laws an exchange can reveal}
+\route{21}{Conclusions and twenty-six results for independent review}
 
 \sub{Technical material}
 \route{A.1}{Records, mathematical comparisons and computation}
@@ -257,7 +257,7 @@ We use \emph{operational unification} for a description that relates separately 
 \sub{Changing the boundary of the system}
 First place the source outside the experiment. The geometry and the electromagnetic field specify inputs to the clock. In a separate model with twelve field sectors, include the source among the unknowns. The same quantum state must account for the current, part of the stress and the response to the evolving fields. This change in the question turns a calculation of interference into a problem of coupled evolution.
 
-Given a total transfer, which part reaches each receiver? Sections~6.6--6.9 derive a conditional law and ask how the next split may change. Sections~17.3.3--17.3.5 and 18.13 test the links between three optical ports.
+Which part of a transfer reaches each receiver? Sections~6.6--6.9 and 18.13 study allocation and optical tests. Sections~20.6--20.20 ask which rules a record of exchanges can identify and what a new preparation can overturn.
 
 \sub{The observer's paradox}
 Consider two histories of an isolated system. In the first, all physical processes stop and then resume from their previous states. The interruption affects the motion of the bodies, the oscillations of the clocks and the physical processes underlying the observer's memory. It leaves no trace. In the second history, the same transformations occur in the same order without interruption.
@@ -8785,6 +8785,394 @@ Consider now a ray of positive integer charges. Write $P(k)$ for the existence o
 
 These are arithmetic predicates which separate logical implications. A physical refutation would require realizing the spectrum in an admissible theory of quantum gravity.
 \clearpage
+\def\bookmarkDepth{2}
+\hd{20.6}{Two projections predict the next reading}
+Section~20.5 asked when a finite test controls an infinite family. Return now to the detector of Section~6.2. Can two readings predict the outcome of every finite sequence of commands? We first solve this problem for a rotating arm and then identify the same measurements in an interference experiment.
+
+In the pendulum construction \hyperlink{ref22}{[22]}, the first two terms sum to $1-2^{-s}$. Write $s=\sigma+it$, $r=2^{-\sigma}$ and $\theta=t\log 2$. Here $t$ parametrizes phase. The horizontal projection of the endpoint is
+\[
+ X(\theta)=\Re(1-2^{-s})=1-r\cos\theta .
+\]
+Keep the radius fixed and allow either a hold or a positive quarter turn. The two phases $\pi/2$ and $-\pi/2$ both give $X=1$. After a turn the readings are $1+r$ and $1-r$. Even knowing the radius leaves the next reading ambiguous.
+
+\sub{Which preparations can share a record?}
+Store the current projection and the projection one quarter turn ahead. Cosine addition gives
+\[
+ p_r(\theta)=\bigl(X(\theta),X(\theta+\pi/2)\bigr)
+   =(1-r\cos\theta,1+r\sin\theta),\qquad T(X,Y)=(Y,2-X).
+\]
+A hold leaves the pair unchanged. A turn applies $T$. To initialize the record from consecutive measurements $X_-,X$ separated by a known quarter turn, store $(X,2-X_-)$. This puts the record at the second measurement.
+
+\claim{An exact test of sufficiency.}{Two preparations agree on every future reading precisely when their pairs coincide. Equal pairs stay equal by induction. Conversely the empty sequence and one turn recover both coordinates. Thus every exact predictor must distinguish unequal pairs, even across unknown radii. See \texttt{ArmProjection.least\_record} and \texttt{necessary}.}
+
+\sub{What the analyser measures}
+For a fixed nonzero fringe coefficient $F$ in Section~17.5, set $r=|F|$ and $\theta=\beta+\arg F+\pi$. Then
+\[
+ 2P_+(\beta)-1=\Re(e^{i\beta}F)=X(\theta)-1 .
+\]
+Two calibrated settings therefore suffice at the level of exact probabilities. Estimating each probability takes repeated trials. If $F=0$, the contrast vanishes at every setting and the data carry no orientation.
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.7}{When the prediction drives the arm}
+The record predicts a quarter turn even if the arm never takes it. Can the predicted direction itself supply the next rotation? We now allow the actuator to compose two variable orientations. This extends the two commands of Section~20.6.
+
+For an exact record $(X,Y)=p_r(\theta)$ the radius and oriented unit vector, written as a complex number, are
+\[
+ r=\sqrt{(X-1)^2+(Y-1)^2},\qquad z=\frac{1-X+i(Y-1)}{r}=e^{i\theta}.
+\]
+The predicted pair $T(X,Y)$ has direction $iz$. Choose to apply this direction as a rotation to the present state, keeping its radius. The resulting feedback law is
+\[
+ \widehat z=iz,\qquad z'=\widehat z\,z=iz^2,\qquad
+ f(\theta)=2\theta+\pi/2\pmod{2\pi}.
+\]
+The choice of how to use the prediction enters here. Once the rule is specified, the pair supplies every subsequent command. The direct calculation $iz^2$ gives the same output, so observing that output alone cannot establish that a device stores a separate forecast.
+
+\sub{What survives every step?}
+Let $H$ be a continuous real function of the record, invariant under this update at every phase. For each target angle choose successive preimages
+\[
+ \theta_n=-\pi/2+2^{-n}(\theta+\pi/2),\qquad
+ f(\theta_{n+1})\equiv\theta_n\pmod{2\pi}.
+\]
+All these records have the same value of $H$ as the target. Their limit has phase $-\pi/2$. Continuity there gives $H(p_r(\theta))=H(1,1-r)$. Thus $H$ factors through the radius. Conversely any continuous function of radius is invariant. The proof uses preimages without requiring a physical inverse.
+
+\claim{A cycle limits the interpretation.}{The phases $\pi/6$ and $5\pi/6$ map to one another and give distinct records. A score that fell at every change would have to fall twice on returning to its initial value. This excludes strict descent even for discontinuous scores.}
+
+Lean verifies the feedback rule in \texttt{ArmFeedback.self\_from\_pair}. The proofs of the invariant and the obstruction appear in \texttt{ArmEcho.radius\_criterion} and \texttt{ArmEcho.no\_strict\_descent}.
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.8}{From the circle to the square}
+Does the feedback law require a circular display? A ray from the origin meets both the unit circle and the boundary of $[-1,1]^2$ exactly once. For a nonzero vector $v=(x,y)$ define
+\[
+ Q(v)=\frac{v}{\max(|x|,|y|)},\qquad C(v)=\frac{v}{\sqrt{x^2+y^2}},
+ \qquad q_\theta=Q(\cos\theta,\sin\theta).
+\]
+Each normalization cancels a positive rescaling. Thus $C(Q(v))=v$ on the circle and $Q(C(v))=v$ on the square boundary. The corner $(1,1)$ represents the diagonal unit vector. Keeping the original radius separately lets us recover both projections from Section~20.6. The two square coordinates still describe one degree of freedom since at least one component has absolute value one. This correspondence concerns the two boundaries. It makes no assertion about enclosed areas.
+
+\sub{Composing directions on the boundary}
+For two points on the square perimeter take their complex product and project it radially back to the perimeter. The positive factors introduced by the two projections cancel in the last normalization. Hence
+\[
+ (x,y)\star(a,b)=Q(xa-yb,xb+ya),\qquad
+ q_\alpha\star q_\beta=q_{\alpha+\beta}.
+\]
+Starting from $(1,0)$, repeat this operation with $q_\theta$ to obtain $q_{n\theta}$ for every nonnegative integer $n$. Reflection across the horizontal axis supplies the negative multiples. In particular, $(q_\theta\star q_\theta)\star(0,1)$ implements Section~20.7 directly on the square.
+
+\sub{A calculation with rational coordinates}
+Take a ray of slope $1/2$ in the first quadrant. The first two products give
+\[
+ q_\theta=(1,1/2),\qquad q_{2\theta}=(3/4,1),\qquad
+ q_{3\theta}=Q(1/4,11/8)=(2/11,1).
+\]
+After encoding, these steps use arithmetic, absolute values and maxima. Computing the unit vector for a final Euclidean reading can still require a square root.
+
+\claim{Which step loses information?}{The coordinate change is reversible. Doubling sends both $q_0$ and $q_\pi$ to $(1,0)$, so even exact coordinates cannot recover the input direction from that output. See \texttt{ArmSquare.boundaries}, \texttt{signed\_correct} and \texttt{ArmMultiples.doubling\_forgets}.}
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.9}{Using one calculation inside another}
+A direction can represent a phase, but how can it represent a sum whose magnitude changes? Give each arm a signed real weight $w$ and represent a sum by a finite list of arms. Identify a unit vector with its complex coordinate. A single arm and a list $L$ have readings
+\[
+ D(q_\theta,w)=w\,C(q_\theta)=w e^{i\theta},\qquad
+ V(L)=\sum_{p\in L}D(p),
+\]
+where the sum counts repeated entries. Phase zero admits any real input. Physical readings require compatible units at each addition and a specified conversion to dimensionless phase.
+
+\sub{Two operations on lists}
+Add by concatenating lists. To multiply, form one arm for every pair of entries, one from each list. Write $L\otimes M$ for this new list. Section~20.8 gives the elementary rule
+\[
+ (q,w)\odot(u,h)=(q\star u,wh),\qquad D(p\odot p')=D(p)D(p').
+\]
+Concatenation adds the readings. Summing the pair identity first over the second list and then over the first gives $V(L\otimes M)=V(L)V(M)$, including empty lists.
+
+\claim{Correctness for nested expressions.}{Let $a$ assign a signal to each input. For every finite formula $f$ built from inputs, addition and multiplication, \texttt{ArmCalculator.correct} proves
+\[
+ V(\operatorname{circuit}(a,f))=\operatorname{value}(D\circ a,f).
+\]
+The proof starts with singleton lists and applies the two identities at each successive operation. Intermediate lists can enter the next calculation without decoding their angles.}
+
+\sub{What the representation costs}
+Lists of lengths $m,n$ give $m+n$ entries for addition and $mn$ for multiplication. A product of $k$ two-term sums thus produces $2^k$ entries in this implementation. The theorem concerns exact arithmetic and gives no bound on precision or speed.
+
+For example, let $S_{64}$ be the alternating sum of the first 64 terms $n^{-s}$ in Section~20.10. With three single arms $A,B,W$, the expression $(S_{64}+A)(B+W)$ uses $65\cdot2=130$ arms at the final reading. To reach the Riemann zeta function we still need the phases, weights and a bound on the omitted terms.
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.10}{A walk on the faces of a cube}
+Which measurements should enter the calculator? In an interference experiment one measures a phase and a contrast. Here we can specify both analytically, which lets us compare the encoded result with an independent calculation. The weights and the progression of the phases come from the series we choose to evaluate.
+
+\sub{From an index to a point}
+For $s=\sigma+it$, $\sigma>0$ and each integer $n\ge1$, set
+\[
+  \phi_n=-t\log n,\qquad h_n=n^{-\sigma},\qquad
+  P_s(n)=(q_{\phi_n},h_n).
+\]
+The two coordinates of $q$ have maximum absolute value one. Mapping $h$ to $2h-1$ places every point on a lateral face of $[-1,1]^3$. This path occupies only part of the surface. The two horizontal coordinates encode one direction. For fixed $\sigma$, the height decreases strictly with $n$, so an exact height still distinguishes indices even when their directions agree.
+
+\claim{Changing the index.}{Decoding gives $D(P_s(n))=n^{-s}$. For a positive real ratio put $B_s(u)=(q_{-t\log u},u^{-\sigma})$ for $u>0$. From the logarithm of a product and the composition law of Section~20.9,
+\[
+ P_s(mn)=P_s(m)\odot P_s(n),\qquad
+ P_s(n+1)=P_s(n)\odot B_s(1+1/n).
+\]
+The same multiplier advances every index to its double. Consecutive indices require a changing multiplier.}
+
+\sub{Which sum is being read?}
+The alternating signs are separate data. Give the $n$th arm weight $(-1)^{n-1}h_n$ while retaining its direction. The list in \texttt{ArmCalculator.bank} then reads
+\[
+  S_M(s)=\sum_{n=1}^M (-1)^{n-1}n^{-s}.
+\]
+This sign convention agrees with the first two arms of Section~20.6. In the public \texttt{Eta} module \hyperlink{ref22}{[22]}, these sums converge to $\eta(s)$. For $s\ne 1$ in this half-plane, $\eta(s)=(1-2^{1-s})\zeta(s)$. Here $\zeta(s)$ denotes the Riemann zeta function, distinct from the clock compactness readings $\zeta_j$ of Section~19.
+
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.11}{How many arms does a reading need?}
+Two errors can survive a perfect change of coordinates. A finite list omits the rest of the series. A finite instrument may also fail to resolve the arms it includes. First suppose the coordinates and all arithmetic are exact.
+
+\sub{A bound without knowing the answer}
+Stop at $M=2N$ with $N\ge1$. Pair each omitted odd index with the following even one. For $j\ge N$ let $a=2j+1$. The derivative of $x^{-s}$ on the positive real axis has magnitude $|s|x^{-\sigma-1}$. On an interval of length one this gives
+\[
+ |a^{-s}-(a+1)^{-s}|\le |s|a^{-\sigma-1}.
+\]
+On the preceding interval $[a-2,a]$, the magnitude of the derivative of $x^{-\sigma}$ is at least $\sigma a^{-\sigma-1}$. Consequently
+\[
+ |s|a^{-\sigma-1}
+ \le \frac{|s|}{2\sigma}\bigl((a-2)^{-\sigma}-a^{-\sigma}\bigr).
+\]
+The series telescopes. Passing to the limit proves \texttt{even\_tail\_tighter}.
+
+\claim{A precision budget.}{Write $d=1-2^{1-s}$. If $|V-S_M|\le\delta$, $s\ne1$ and $d\ne0$, then
+\[
+ \boxed{\quad\left|\zeta(s)-\frac{V}{d}\right|
+ \le\frac{1}{|d|}\left(
+   \underbrace{\frac{|s|}{2\sigma}(M-1)^{-\sigma}}_{\text{omitted arms}}
+   +\underbrace{\delta}_{\text{error in the finite sum}}\right).\quad}
+\]
+The proof in \texttt{ArmCalculator.zeta\_error} uses the triangle inequality and the identity from Section~20.10.}
+
+\sub{Choosing a resolution}
+For a requested absolute error $\varepsilon$, the bound certifies a reading when the sum inside the parentheses is at most $\varepsilon|d|$. If $\delta$ already consumes the budget, this test cannot certify the result by lengthening the list alone. A small $|d|$ amplifies both contributions. One must bound the actual measurement and arithmetic errors separately for each proposed cut.
+
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.12}{Resolution and the price of rounding}
+A good match to a finite sum can coexist with a poor approximation to the infinite series. We can separate the two effects by keeping the same index range in two calculations and using a third method for the comparison with $\zeta$.
+
+\sub{Two tests of the same readings}
+At $s=1/2+3i$, let $V$ be the sum decoded from the square directions and heights. Let $S_M^{\rm dir}$ denote a direct floating-point sum of the same alternating powers. The reference for the third column uses Euler--Maclaurin summation with six corrections at cuts 96 and 192. The final column evaluates only the truncation term of Section~20.11 after division by $|d|$.
+\[
+\begin{array}{r|ccc}
+ M&|V-S_M^{\rm dir}|&|V/d-\zeta_{\rm ref}|&\text{truncation bound}\\ \hline
+ 64&0&0.02976&0.1832\\
+ 1\,024&1.11\times10^{-16}&0.007466&0.04545\\
+ 16\,384&2.22\times10^{-16}&0.001867&0.01136
+\end{array}
+\]
+The bounds are rounded upwards. The reference is numerical. Lean checks the bound symbolically under its hypotheses. The zero in the first row means agreement at the precision of this calculation.
+
+\sub{Holding the number of arms fixed}
+Round each coordinate of $(q,h)$ to the nearest multiple of $2^{-b}$ with ties to even. For $M=4\,096$ the extra distance from the unrounded finite sum of $\eta$ is
+\[
+ \begin{array}{r|rrr}
+ b &8&12&16\\ \hline
+ \text{direction only}&0.000526&0.000129&0.00000444\\
+ \text{height only}&0.02524&0.003147&0.000331\\
+ \text{both}&0.02534&0.003271&0.000330
+ \end{array}
+\]
+These errors can partially cancel. At $s=2+3i$ with $b=12$, rounding removes 4\,006 of the 4\,096 heights. The remaining small finite-sum discrepancy, about $0.0001003$, reflects the rapidly decreasing weights.
+
+\claim{What to retain.}{For this example, refining height gives a larger improvement than refining direction. The criterion depends on what the instrument is asked to predict. The next question is what a new observation can force us to revise before we choose a numerical score.}
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.13}{What the exchanges force}
+The arm can use one prediction to generate the next command. Can the exchanges themselves tell us which proposed rules to keep? Start with a set $X$ of distinguishable records. Write $uRv$ when an exchange has taken record $u$ to record $v$. We retain the ordered pairs, ignoring frequency and duration. An absent edge remains an open possibility.
+
+A conserved label $g$ keeps its value across each exchange. A persistent predicate $p$ may become true, but once true must remain true. Write $\mathcal C_R$ and $\mathcal P_R$ for the respective families of binary tests. Their defining conditions are
+\[
+ uRv\ \Longrightarrow\ g(u)=g(v),\qquad
+ uRv\ \Longrightarrow\ \bigl(p(u)\Rightarrow p(v)\bigr).
+\]
+
+\sub{Two ways to follow a path}
+Write $x\leadsto y$ for a directed path and $x\sim y$ for a path allowing either direction on each edge. Both include paths of length zero. The following equivalences classify exactly which comparisons the observations force.
+\[
+ \begin{aligned}
+ x\sim y &\iff \forall g\in\mathcal C_R,\quad g(x)=g(y),\\
+ x\leadsto y &\iff \forall p\in\mathcal P_R,\quad p(x)\Rightarrow p(y).
+ \end{aligned}
+\]
+Equality propagates in either direction. Implication propagates along the arrows. For the converses, mark the component containing $x$ in the undirected graph. Its indicator is conserved and separates $x$ from every record outside it. Mark instead all records reachable from $x$. This mark persists and supplies a counterexample to every proposed implication from $x$ to an unmarked record. See \texttt{ExchangeRevision.forced\_equal} and \texttt{forced}.
+
+Thus a conserved label of any type can be chosen freely on each undirected component. A persistent predicate marks whole groups of mutually reachable records. Any choice of groups works precisely when it includes all groups downstream of each marked group.
+
+\claim{What enters the criterion.}{We supply the distinctions between records and the two forms of rule. The observed exchanges determine every surviving candidate within each family without a reward signal. Composing edges gives logical consequences even when hidden conditions prevent replaying a path in the laboratory.}
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.14}{What a return changes}
+Suppose an exchange $a\to b$ arrives. We can decide whether to revise either family before enumerating a single candidate. A previously conserved label is lost exactly when it distinguishes the endpoints. A previously persistent predicate is lost exactly when it holds at $a$ and fails at $b$. By Section~20.13 some label is lost if $a\not\sim b$, and some predicate is lost if $a\not\leadsto b$. Each condition is also necessary.
+
+Let $P$ be the old reachability relation. Then \texttt{ExchangeRevision.one\_update} gives
+\[
+ P'=P\ \cup\ \bigl(\{u\mid u\,P\,a\}\times\{v\mid b\,P\,v\}\bigr).
+\]
+Indeed, a new path reaches $a$ before its first use of the edge and leaves $b$ after its last use. The intervening segment can be replaced by one crossing. Conversely each pair in the product admits that crossing. For undirected connectivity apply the update in both directions.
+
+\sub{Two observations of the arm}
+With the feedback of Section~20.7 and $r=2^{-\sigma}>0$, consider
+\[
+ x=p_r(\pi/6),\qquad y=p_r(5\pi/6),\qquad
+ x\longrightarrow y\longrightarrow x .
+\]
+The angles double and advance by a quarter turn, reaching $13\pi/6$ on the second step. Opposite signs of the cosines distinguish the records. Starting with no edges, the first exchange forces equality of every conserved label at the two records. The test $p(v)=[v=y]$ still persists. The return refutes it. Every subsequent step from this preparation repeats one of these edges, so both families now remain fixed on this orbit (\texttt{ArmRevision.arm\_return}).
+
+\claim{Exhaustive check on three records.}{For all 512 directed relations, \texttt{revision.py} tries all nine edge insertions, including loops and repeats. It recomputes both closures and tests all eight binary predicates independently. Of 4,608 updates, 3,456 change neither family, 816 change persistence alone and 336 change both. Conservation alone cannot change because every directed path also connects its endpoints when directions are ignored.}
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.15}{Which histories may share a record?}
+Two records can agree on every conserved label yet permit different next exchanges. Can a second participant expose the difference? We specialize the future tests of \hyperlink{partA.1.1}{Appendix~A.1} to a single question. Can the participants complete a proposed sequence together?
+
+We now require a partial deterministic transition rule. For each state $x$ and command $a$ from an alphabet $A$, the successor $T_a x$ is unique if enabled. An undefined transition means that the command is disabled. A missing observation in Section~20.13 would not justify that conclusion. Let $L_T(x)$ contain the finite words executable from $x$, including the empty word. After an enabled command,
+\[
+ L_T(T_a x)=\{w\in A^*\mid aw\in L_T(x)\}.
+\]
+Thus equal languages give the same enabled commands and remain equal after each of them. A memory $M$ admits an exact decoder of executability precisely when
+\[
+ M(x)=M(y)\quad\Longrightarrow\quad L_T(x)=L_T(y).
+\]
+A distinguishing word would require two answers from the same memory. Conversely, for a given memory value take the union of the languages of all states with that value. Each represented state has exactly this language.
+
+\sub{A participant that exposes a lost distinction}
+Let a second system $U$ start at $u$. A joint step requires both participants to perform the same command. Induction on the word gives
+\[
+ L_{T\otimes U}(x,u)=L_T(x)\cap L_U(u).
+\]
+If a word distinguishes two preparations, give a participant that word as its script. It accepts the next prescribed command and removes it until the script is empty. The whole script succeeds with exactly one preparation. This construction requires only equality tests on commands.
+
+\claim{The limit of the test.}{Equality of languages is therefore necessary and sufficient for agreement with every synchronous participant. If every command is always enabled, all states pass the same tests even when their measured outputs differ. See \texttt{ArmContinuations.coarsest}, \texttt{joint\_iff} and \texttt{partners}.}
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.16}{How far must a test look?}
+The criterion in Section~20.15 quantifies over words of arbitrary length. Suppose the system has $N\geq1$ states. Group preparations according to the words they can complete through length $k$. Write $c_k$ for the number of groups and define
+\[
+ L_k(x)=\{w\in L_T(x)\mid |w|\leq k\},\qquad
+ x\equiv_k y\iff L_k(x)=L_k(y).
+\]
+Longer tests can split a group. They cannot merge two groups already separated by a shorter word. To compute the next partition, compare the enabled commands $E(x)$ and the groups of the corresponding successors.
+\[
+ x\equiv_{k+1}y\iff E(x)=E(y)\ \text{ and }\
+      T_a x\equiv_k T_a y\ \text{ for every }a\in E(x).
+\]
+
+\sub{Why a single unchanged partition suffices}
+Suppose the partitions at depths $k$ and $k+1$ coincide on the entire state set. Equivalent states then agree on the first command and their successors remain equivalent at depth $k$. Repeating this argument along any word proves agreement for every finite length. An unchanged pair alone gives no such certificate.
+
+All states admit the empty word, so $c_0=1$. Each strict refinement adds at least one group, and $c_k\leq N$. Either a partition stabilizes earlier or every state stands alone by depth $N-1$. Hence
+\[
+ x\equiv_{N-1}y\iff L_T(x)=L_T(y).
+\]
+The bound is sharp. For $N\geq2$, take levels $0,\ldots,N-1$ with a single command that consumes one unit when available. The two highest levels first disagree on the command repeated $N-1$ times. See \texttt{FiniteDiscovery.lean}, especially \texttt{stabilized}, \texttt{horizon\_bound} and \texttt{sharp}.
+
+\claim{Experimental scope.}{A finite alphabet, repeatable preparation of every state and reliable detection of refusal make exhaustive testing possible. Even with these resources the number of test words may grow exponentially with the horizon. One observed trajectory can miss a distinguishing command. No fixed horizon works for all system sizes.}
+
+Executability determines which distinctions to retain. We next ask which numerical coefficients the exchanges determine when the proposed law is linear.
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.17}{Learning a conserved reading}
+The preceding tests ask when a new exchange forces a revision. We now ask whether its measured endpoints can determine a quantity to retain. Suppose we observe both coordinates of three consecutive states $v_0,v_1,v_2$ in a fixed frame. We assume that the same unknown real linear map $T$ of the plane produces both steps and acts on every other preparation. We supply no conservation weights.
+
+\sub{Reconstructing the response}
+Write $[u,v]$ for the determinant with columns $u,v$. Separate the initial state from the two changes by putting
+\[
+ a=v_0,\qquad d=v_1-v_0,\qquad e=v_2-v_1,\qquad [a,d]\ne0.
+\]
+We know $Ta=a+d$. Subtracting the observed transitions gives $Td=e$. These two images determine $T$ on a basis. For a fresh state $z$, its first coordinate in this basis and the predicted response are
+\[
+ I(z)=\frac{[z,d]}{[a,d]},\qquad
+ Tz=I(z)(a+d)+\frac{[a,z]}{[a,d]}\,e .
+\]
+
+\claim{An exact test.}{A nonzero conserved linear reading exists if and only if $[d,e]=0$. Every such reading is a multiple of $I$. Indeed, a conserved form must annihilate both observed changes. If they span the plane it vanishes everywhere. Otherwise $e$ is parallel to $d$, so the reconstruction gives $I(Tz)=I(z)$ for every $z$. Since $a,d$ form a basis, fixing $I(a)=1$ determines the form uniquely.}
+
+\sub{A sum that changes}
+Take the successive records $(4,0),(3,2),(5/2,3)$. Their sums increase. Yet $d=(-1,2)$, $e=d/2$ and $[a,d]=8$. Substitution gives
+\[
+ \boxed{ I(x,y)=\frac{2x+y}{8},\qquad
+ T(x,y)=\left(\frac{3x}{4}+\frac y8,\frac x2+\frac{3y}{4}\right). }
+\]
+Twice the first output plus the second is $2x+y$. The relative weight follows from the records in the chosen coordinates. Interpreting this combination as energy would require a physical calibration of both channels. The proofs of \texttt{transfer}, \texttt{exact\_test} and \texttt{all\_linear} in \texttt{Discovery.lean} concern exact readings. Nearly parallel basis vectors can amplify experimental errors.
+
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.18}{Predicting the resting state}
+Suppose the determinant test of Section~20.17 succeeds. Since $Td=e$ is parallel to $d$, the next change is a scalar multiple of the previous one. We can calculate this multiplier from the same three records. Impose the additional test
+\[
+ e=\lambda d,\qquad \lambda=\frac{[a,e]}{[a,d]},\qquad |\lambda|<1 .
+\]
+This bounds the motion along one direction. States with distinct conserved readings can remain separated indefinitely.
+
+\sub{Which information survives?}
+The vector $b=a+d/(1-\lambda)$ satisfies $Tb=b$ and $I(b)=1$. Every state splits uniquely into $I(z)b$ and a multiple of $d$. Applying $T$ repeatedly to these two components gives
+\[
+ \boxed{ Pz=I(z)b=\frac{Tz-\lambda z}{1-\lambda},\qquad
+ T^n z=Pz+\lambda^n(z-Pz). }
+\]
+Thus $Pz$ is the unique fixed point with the original reading. Two preparations have the same limit exactly when their readings agree. For any continuous real invariant $F$, passage to the limit gives $F(z)=F(Pz)=g(I(z))$ with $g(t)=F(tb)$. Conversely every continuous function of $I$ is conserved. Thus even a nonlinear continuous conserved reading retains only information carried by $I$. See \texttt{all\_continuous} in \texttt{Discovery.lean}.
+
+\sub{What would a single correction require?}
+Suppose an actuator can apply $z_k=z+k(Tz-z)$ and the chosen goal is that the next exchange leave $z_k$ unchanged. Since $Tz-z$ is parallel to $d$, linearity gives
+\[
+ Tz_k-z_k=\bigl(1-k(1-\lambda)\bigr)(Tz-z).
+\]
+For a moving state the only real gain achieving the goal is $k=1/(1-\lambda)$, giving $z_k=Pz$. A positive multiplier requires extrapolation beyond the ordinary step.
+
+\claim{Prediction and intervention.}{In the example $\lambda=1/2$. Doubling the first displacement sends $(4,0)$ directly to $(2,4)$. Ordinary iteration approaches this point without reaching it in finitely many steps. The proof in \texttt{Intervention.lean} uses the additional ability to scale the displacement. The observed exchange determines the required gain once we supply that operation and the goal.}
+
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.19}{When two exchanges agree}
+Consider two linear exchanges $T_1,T_2$ on the same calibrated plane. For each, take its own three observations with $[a_i,d_i]\ne0$, $e_i=\lambda_i d_i$ and $|\lambda_i|<1$. Can a single reading survive both exchanges, even if they lead to different resting states?
+
+\claim{A common reading.}{By \texttt{ExchangeDiscovery.joint}, a nonconstant continuous real function $F$ with $F(T_1z)=F(T_2z)=F(z)$ for every $z$ exists exactly when
+\[
+ [d_1,d_2]=0 .
+\]
+Section~20.18 makes $F$ constant along every line parallel to either displacement. If the directions are independent, two translations along these lines connect any pair of points. If they are parallel, $I_1$ annihilates both directions of change. It survives every finite sequence of the two operations in any order.}
+
+\sub{Two reservoirs}
+Let $x,y$ denote amounts in common units. Each reservoir transfers a fixed fraction of its contents to the other, with $0\le p,q\le1$. Write
+\[
+ S=x+y,\quad J=px-qy,\qquad (x',y')=(x-J,y+J).
+\]
+Here the transfer rule already imposes conservation of $S$. Substitution gives $J'=(1-p-q)J$. For $0<p+q<2$ this imbalance tends to zero, so the limiting split is
+\[
+ (x_\infty,y_\infty)=\frac{S}{p+q}(q,p).
+\]
+Every continuous invariant therefore depends only on $S$, since its value equals its value at this split. The choices $(p,q)=(1/2,1/2)$ and $(1/4,3/4)$ preserve the same total. Their fixed lines meet only at the origin.
+
+\sub{What one channel reveals}
+Under the same strict bound and with $x_1\ne x_0$, three readings of the first reservoir determine its multiplier and limiting amount. Applying \texttt{PairExchange.infer} gives
+\[
+ r=\frac{x_2-x_1}{x_1-x_0}=1-p-q,\qquad
+ x_\infty=x_0+\frac{x_1-x_0}{1-r}.
+\]
+This prediction uses neither transfer fraction as input. The strict bound matters. At $p=q=1$ the reservoirs swap. The product $xy$ then survives and distinguishes $(0,2)$ from $(1,1)$ despite equal totals. See \texttt{PairExchange.swap\_obstruction}.
+\clearpage
+\def\bookmarkDepth{2}
+\hd{20.20}{What one trajectory leaves open}
+In \texttt{identify.py} the estimator receives three states from each of twelve linear maps. The maps combine weights $1/2,2,3$ on $x$ relative to $y$ with multipliers $-1/2,0,1/2,3/4$. Five fresh preparations per map and nine states per preparation give $12\cdot5\cdot9=540$ exact rational checks of the response, evolution and conserved reading. These are synthetic data. A stationary record at $(2,4)$ leaves even the linear problem ambiguous. The map $T$ of Section~20.17 fixes that point. So does the following map, whose outputs sum to $x+y$ as one sees directly from
+\[
+ B(x,y)=\left(\frac{3x}{4}+\frac y8,\frac x4+\frac{7y}{8}\right).
+\]
+
+\sub{A second preparation can decide}
+Even an infinite moving record may fail to reveal a nonlinear response. Write $H(x,y)=2x+y$ and define
+\[
+ U(x,y)=T(x,y)+\left(\frac{(H(x,y)-8)^2}{64},0\right).
+\]
+Starting from $(4,0)$, every iterate of $T$ has $H=8$. The correction vanishes there, so induction gives identical records forever. Starting instead from $(0,4)$ gives
+\[
+ T(0,4)=(1/2,3),\qquad U(0,4)=(3/4,3).
+\]
+The second output changes $H$ from $4$ to $9/2$. See \texttt{blind} and \texttt{test\_start} in \texttt{Counterexample.lean}. Section~19.3.9.1 illustrates the same experimental principle. Two different gains fit the receiver data at a single delivered energy. Changing the energy with calibration held fixed separates them. Here we change the initial level of $H$.
+
+\claim{Can the exchange choose a goal?}{Suppose swapping the channels commutes with the deterministic memory update and the decision rule. If the swap fixes the initial memory and every incoming event, induction fixes the memory after every step. The output must also be fixed. A choice of exactly one channel is impossible. Unequal amounts permit two opposite rules, retaining the larger or the smaller, each respecting relabelling and abstaining on ties. The symmetry alone selects neither. See \texttt{no\_binary\_choice} and \texttt{opposite\_criteria} in \texttt{Symmetry.lean}.}
+\clearpage
 \def\bookmarkDepth{1}
 \hd{21}{What has been unified?}
 The same energy ledger can describe sources that respond differently to a third load. With a calibrated marginal cost, independence of that load is exactly what makes the squared clock rate affine in distant energy. Sections~16.10.3--10 separate this rule from the operational axioms.
@@ -8857,7 +9245,7 @@ Reserve the Ricci response and measure work independently. Then reserve a second
 \clearpage
 \def\bookmarkDepth{2}
 \hd{21.3}{Principal results for independent review}
-Which numbers could have come out differently? The twenty-four entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
+Which numbers could have come out differently? The twenty-six entries pair an assumption with a test. Compare the \hyperlink{part21.3.7.1}{field forecast} with the \hyperlink{part21.3.8.1}{source response}.
 
 \sub{1\quad When can we combine separate tests?}
 \route{6.4}{A shared record and the questions it can settle}
@@ -9165,6 +9553,26 @@ Motion of a hull relative to its contents is compatible with a fixed total momen
 Specifying a moving metric still leaves its source to be constructed. For the class of warp geometries studied in \hyperlink{ref130}{[130]}, the authors find violations of the null energy condition under their assumptions. A positive energy density in one frame cannot check this condition. Section~16.46 recovers a mean over directions. Even a positive mean does not imply a nonnegative value in every null direction.
 
 \claim{Scope.}{The calculations give controls for local gravity and ideal costs for two ways of exchanging momentum. They establish neither gravitational shielding nor a propulsion system powered by a closed internal cycle. A new mechanism would need an independently specified source, a momentum balance and a measured response outside the calibration data.}
+\clearpage
+\def\bookmarkDepth{3}
+\hd{21.3.13}{What can the record decide?}
+\sub{25\quad Can a computation predict a withheld reading?}
+\route{20.6}{Two quadratures of a phase measurement}
+\route{20.9}{Arithmetic with lists of weighted arms}
+\route{20.11}{An independent error budget for a finite sum}
+
+At a fixed preparation, measure the fringe at two analyser settings separated by a quarter turn. Reconstruct its two signed quadratures, reserve a third setting and predict its probability. Under the sinusoidal response model the prediction is unique. At zero contrast its value remains fixed even though the orientation cannot be recovered. An experimental comparison needs an uncertainty model for counts, drift and the analyser calibration.
+
+The calculation with the alternating series tests a different link. Its exact inputs are specified. The square and the circle produce the same finite answer, so any disagreement between implementations at that cut probes numerical error. A comparison with the infinite series also has to account for the omitted terms. The two comparisons answer different questions.
+
+\sub{26\quad Does a learned law transfer to a new preparation?}
+\route{20.14}{Which observations invalidate a rule?}
+\route{20.17}{A conserved reading recovered from three states}
+\route{20.20}{A change of preparation that separates two laws}
+
+The sequence $(4,0),(3,2),(5/2,3)$ determines a linear response if the state consists of two complete real coordinates and the same linear map acts throughout. From $(0,4)$ it predicts $(1/2,3)$. A nonlinear rival agrees on the entire first orbit and predicts $(3/4,3)$ in the second preparation. An independent measurement of the first component with absolute error strictly below $1/8$ would separate these two exact predictions if the preparation and the models had no further uncertainty.
+
+\claim{Implication for the gravitational comparison.}{The clock and field estimates must share a calibration and a response law to yield a common coupling. Agreement on the data used to construct that law leaves other responses possible. The second clock reading in Section~19.3.2 therefore has to be reserved before fitting the model.}
 \clearpage
 \fancyhead[L]{\sffamily\small\color{ink}TECHNICAL APPENDICES}
 \pdfbookmark[0]{Technical appendices}{appendices}
@@ -10310,4 +10718,26 @@ Run \texttt{flight.py} for independent arithmetic including the finite baseline 
 \hypertarget{ref129}{[129]} JAXA. \href{https://www.jaxa.jp/press/2010/07/20100709_ikaros_e.html}{Small Solar Power Sail Demonstrator IKAROS. Confirmation of Photon Acceleration} (9 July 2010).
 
 \hypertarget{ref130}{[130]} J. Santiago, S. Schuster and M. Visser. \href{https://doi.org/10.1103/PhysRevD.105.064038}{Generic warp drives violate the null energy condition}. Physical Review D 105 (2022), 064038.
+\clearpage
+\pdfbookmark[1]{Arm calculations and exchange criteria}{armproofs}
+{\sffamily\bfseries\color{ink}\fontsize{19}{23}\selectfont Arm calculations and exchange criteria\par}
+The \texttt{arm} directory in the source archive contains twenty Lean modules, the public dependencies they import and four numerical checks. The group audits 158 declarations, including auxiliary lemmas and an equivalence of boundaries. The verification script checks the reported dependencies on logical axioms. The files are grouped below by the question a reader can check.
+
+\sub{Which transformations preserve the result?}
+\route{20.6}{From a pair of projections to a prediction}
+\texttt{ArmEcho} imports the arm definition through the original composition module. \texttt{Square}, \texttt{Multiples} and \texttt{SquareMultiples} transport the calculation between the circle and the perimeter of the square. \texttt{Calculator} proves the expression law. Run \texttt{python3 -B square.py} for exact arithmetic checks.
+
+\sub{How close is the finite reading?}
+\route{20.10}{A nonuniform path and its truncation error}
+\texttt{CubeScale} and \texttt{CubeProduct} encode the terms. \texttt{TailBound} and \texttt{Nested} connect the alternating sum to the zeta function with an explicit error budget. Run \texttt{python3 -I -S -B cube.py} for the floating-point comparisons of Section~20.12. The script prints the finite-sum discrepancy separately from the estimate of the omitted tail's effect.
+
+\sub{What changes after a new observation?}
+\route{20.13}{Conservation, persistence and future tests}
+\texttt{Revision} and \texttt{ArmRevision} separate the implications of one transition. \texttt{Continuations} and \texttt{FiniteDiscovery} compare future inputs. The 4\,608 cases in \texttt{revision.py} count all one-edge insertions into relations on three states, including repeated edges.
+
+\sub{Which conclusions depend on the class of models?}
+\route{20.17}{Linear identification and a nonlinear alternative}
+\texttt{Discovery}, \texttt{Joint} and \texttt{Intervention} give the identification and control theorems. \texttt{Counterexample}, \texttt{PairExchange} and \texttt{Symmetry} specify the limits. Run \texttt{identify.py} for exact tests on twelve maps. \texttt{KernelChecks} gives independent Lean proofs of thirteen integer identities obtained with OKHAM and three further deductions.
+
+\claim{Reproduction.}{From the \texttt{arm} directory, run \texttt{bash verify.sh} with the Lean and Mathlib versions specified in its guide. The public calculation requires no private software.}
 \end{document}

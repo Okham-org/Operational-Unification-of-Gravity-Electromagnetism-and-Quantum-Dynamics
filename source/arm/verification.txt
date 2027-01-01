@@ -1,0 +1,217 @@
+Lean (version 4.38.0-rc2, x86_64-unknown-linux-gnu, commit f0762daa887268d43a6198ba4c4eed7f8e3ad59b, Release)
+Public pendulum dependencies verified
+Rebuilt Eta and six public dependencies
+Checking Discovery
+'ExchangeDiscovery.observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.no_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.keep_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.all_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.split_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.anchored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.same_reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.all_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.unique_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.same_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Intervention
+'ExchangeDiscovery.effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.forced_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.replay_is_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.repeat_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.blend_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.pure_iteration_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Joint
+'ExchangeDiscovery.insensitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Counterexample
+'ExchangeDiscovery.Examples.preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.Examples.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.Examples.test_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.Examples.common_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeDiscovery.Examples.no_common_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PairExchange
+'PairExchange.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.conserved_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.flux_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.iterates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.continuous_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.infer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairExchange.swap_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking KernelChecks
+'ExchangeInteger.duplicate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.translate_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.outgoing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.flipped_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.reassociate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.translate_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExchangeInteger.maximum_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Continuations
+'ArmContinuations.advance' depends on axioms: [propext, Quot.sound]
+'ArmContinuations.congruence' depends on axioms: [propext, Quot.sound]
+'ArmContinuations.coarsest' depends on axioms: [propext, Quot.sound]
+'ArmContinuations.joint_iff' depends on axioms: [propext, Quot.sound]
+'ArmContinuations.script_runs' depends on axioms: [propext]
+'ArmContinuations.partners' depends on axioms: [propext, Quot.sound]
+'ArmContinuations.all_enabled' does not depend on any axioms
+'ArmContinuations.fuel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmContinuations.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiniteDiscovery
+'ArmContinuations.Discovery.chain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmContinuations.Discovery.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmContinuations.Discovery.agree' depends on axioms: [propext, Quot.sound]
+'ArmContinuations.Discovery.stabilized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmContinuations.Discovery.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmContinuations.Discovery.horizon_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Symmetry
+'ExchangeSymmetry.symmetric_run' does not depend on any axioms
+'ExchangeSymmetry.fixed_answer' does not depend on any axioms
+'ExchangeSymmetry.no_binary_choice' does not depend on any axioms
+'ExchangeSymmetry.retained_equivariant' does not depend on any axioms
+'ExchangeSymmetry.larger_equivariant' depends on axioms: [propext]
+'ExchangeSymmetry.smaller_equivariant' depends on axioms: [propext]
+'ExchangeSymmetry.opposite_criteria' depends on axioms: [propext]
+Checking ArmEcho
+'ArmEcho.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmEcho.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmEcho.record_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmEcho.phase_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmEcho.radius_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmEcho.two_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmEcho.no_strict_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Revision
+'ExchangeRevision.follows' does not depend on any axioms
+'ExchangeRevision.forced' does not depend on any axioms
+'ExchangeRevision.constant_on' does not depend on any axioms
+'ExchangeRevision.forced_equal' depends on axioms: [propext]
+'ExchangeRevision.update_conserved' does not depend on any axioms
+'ExchangeRevision.update_persistent' does not depend on any axioms
+'ExchangeRevision.no_revision_conserved' depends on axioms: [propext]
+'ExchangeRevision.no_revision_persistent' depends on axioms: [propext]
+'ExchangeRevision.old_path' does not depend on any axioms
+'ExchangeRevision.one_update' does not depend on any axioms
+Checking ArmRevision
+'ArmRevision.cycle_revision' depends on axioms: [propext]
+'ArmRevision.all_later' does not depend on any axioms
+'ArmRevision.arm_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Square
+'ArmSquare.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.box_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.radial_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.lands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.from_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.from_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.unit_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.echo_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.record_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Multiples
+'ArmMultiples.powers_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmMultiples.harmonic_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmMultiples.read_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmMultiples.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmMultiples.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmMultiples.doubling_forgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SquareMultiples
+'ArmSquare.ignore_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.scale_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.box_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.add_angles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.forward_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.signed_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmSquare.direct_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CubeScale
+'ArmCube.on_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.direction_recovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.decode_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.eta_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.height_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.height_identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CubeProduct
+'ArmCube.ratio_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.point_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.point_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCube.point_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TailBound
+'Okham.Eta.pair_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.even_tail_tighter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.excludes_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.power_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.tail_by_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Okham.Eta.even_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Calculator
+'ArmCalculator.input_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.real_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.wraps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.combine_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.append_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.scale_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.product_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Nested
+'ArmCalculator.term_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.bank_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.exact_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.combined_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArmCalculator.zeta_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+158 checked declarations in 20 new Lean modules
+From (4,0), (3,2), (5/2,3): conserved (2x+y)/8, rate 1/2, limit (2,4)
+540 exact state checks across 12 maps and 5 held-out starts each
+Rejected: no nonzero conserved linear form
+Rejected: no strict contraction of the increment
+Rejected: unidentified off the observed line
+Nonlinear twin at (0,4): prediction (1/2,3), actual (3/4,3)
+Arm return: both families revised, then only persistence, then stable
+AB, BC, AC, CA: [(True, True), (True, True), (False, False), (False, True)]
+4608 single-edge checks on all 512 three-state relations
+Revisions (conserved, persistent): {(False, False): 3456, (True, True): 336, (False, True): 816}
+1200 exact harmonic checks on 48 input vectors and 48 feedback checks
+Nested product, 130 arms, final discrepancy 0
+Zeta benchmark: Euler-Maclaurin, 96 and 192
+         s      N  eta-diff   zeta-err  tail-bound
+         2     64          0   0.0002403    0.000252
+         2   1024          0   9.527e-07   9.555e-07
+         2  16384          0   3.725e-09   3.726e-09
+    (2+3j)     64          0    9.12e-05   0.0001723
+    (2+3j)   1024          0   3.614e-07   6.535e-07
+    (2+3j)  16384          0   1.413e-09   2.548e-09
+  (0.5+3j)     64          0     0.02976      0.1831
+  (0.5+3j)   1024   1.11e-16    0.007466     0.04545
+  (0.5+3j)  16384   2.22e-16    0.001867     0.01136
+ (0.5+10j)     64   2.29e-16     0.07233       1.461
+ (0.5+10j)   1024   2.37e-16     0.01809      0.3626
+ (0.5+10j)  16384    4.7e-16    0.004524      0.0906
+Maximum n to 2n point discrepancy: 4.72e-14
+Extra absolute error relative to unrounded eta_N at N=4096
+         s bits   direction      height        both erased
+  (0.5+3j)    8   0.0005259     0.02524     0.02534      0
+  (0.5+3j)   12   0.0001287    0.003147    0.003271      0
+  (0.5+3j)   16   4.443e-06   0.0003313     0.00033      0
+    (2+3j)    8   0.0001764     0.00156    0.001667   4074
+    (2+3j)   12   6.332e-06    0.000106   0.0001003   4006
+    (2+3j)   16   1.376e-06    8.51e-05   8.628e-05   3734

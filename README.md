@@ -1,10 +1,10 @@
 # Operational Unification of Gravity, Electromagnetism and Quantum Dynamics
 
-**[On the Relational Foundations of Physical Reality](On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft.pdf)**
+**[On the Relational Foundations of Physical Reality](On_the_Relational_Foundations_of_Physical_Reality_v0.30_Draft.pdf)**
 
-[Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Draft 0.29 · 1 January 2027 · 360 pages · Not peer reviewed
+[Alejandro Teixeira Muñoz](https://orcid.org/0009-0004-0151-035X) · Draft 0.30 · 1 January 2027 · 377 pages · Not peer reviewed
 
-[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft.pdf) · [Cover and abstract](Cover_v0.29.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
+[Read the paper](On_the_Relational_Foundations_of_Physical_Reality_v0.30_Draft.pdf) · [Cover and abstract](Cover_v0.30.pdf) · [Main source ZIP](On_the_Relational_Foundations_of_Physical_Reality_v0.30_Draft_Sources.zip) · [Reproduction guide](source/README.md) · [Equation plate](supplements/equations/README.md) · [When must the three estimates agree?](supplements/gravity-necessity/README.md) · [Conductor 389](supplements/bsd-independent/README.md) · [Exactness and Sha](supplements/bsd-exactness/README.md)
 
 [Energy received by the source](supplements/source-exchange/README.md) · [Weighted balance and the conductor-389 coefficient](supplements/bsd-balance/README.md) · [Pendulum projection and adaptive control](supplements/pendulum-projection/README.md)
 
@@ -12,9 +12,28 @@ How does a source’s energy distribution shape the interference pattern of a ch
 
 The paper follows this prediction from the source to the detector. It also examines feedback in a coupled model, where the quantum state contributes to the current and stress that generate the fields governing its evolution. Gravity remains classical in that model. The three starting postulates leave the physical action and coupling constants open.
 
+## Read by topic
+
+The [twelve thematic PDFs](readings/v0.30/README.md) reproduce all 377 article pages with a short guide for each volume. [Download the collection](Readings_v0.30.zip). For a quick assessment, begin with [the 26 results selected for review](readings/v0.30/11-review.pdf) and [the proof guides](readings/v0.30/12-evidence.pdf).
+
+| Foundations and gravity | Quantum dynamics and measurement | Predictions and review |
+| --- | --- | --- |
+| [1. What can a measurement preserve?](readings/v0.30/01-foundations.pdf) | [5. When the state acts on its source](readings/v0.30/05-dynamics.pdf) | [9. What would challenge the model?](readings/v0.30/09-predictions.pdf) |
+| [2. Geometry from relative clock rates](readings/v0.30/02-clock-geometry.pdf) | [6. Recovering a gravitational coupling](readings/v0.30/06-gravitational-scale.pdf) | [10. The arm as a calculator](readings/v0.30/10-arm.pdf) |
+| [3. Gravity, pressure and curvature](readings/v0.30/03-gravity.pdf) | [7. From mechanics to the Planck scale](readings/v0.30/07-observations.pdf) | [11. Which claims survive a new test?](readings/v0.30/11-review.pdf) |
+| [4. Energy exchange and interference](readings/v0.30/04-interference.pdf) | [8. Optical paths and thermal response](readings/v0.30/08-optics.pdf) | [12. How to check the results](readings/v0.30/12-evidence.pdf) |
+
+## When can one calculation become the input to another?
+
+[Sections 20.6–20.20](readings/v0.30/10-arm.pdf) begin with the two settings of an interference measurement. A pair of projections can supply its next command. A change of coordinates puts the direction on a square boundary. Weighted arms then evaluate finite sums and products, including a nested test with 130 arms. For the alternating series the paper separates the error of the representation from the error of omitting the remaining terms.
+
+The same chapters ask which rules a new exchange invalidates. Under a fixed linear response on the plane, three complete readings can determine a conserved quantity. The points (4,0), (3,2) and (5/2,3) identify a reading proportional to **2x+y**. Another law fits the entire orbit but disagrees on a new preparation. For two linear responses with the contraction and identification hypotheses of Section 20.19, a common nonconstant continuous invariant exists exactly when the two directions of change are parallel.
+
+[Proofs and examples](source/arm/README.md) · [Guía en español](source/arm/README.es.md) · [158 audited declarations](source/arm/verification.txt) · [Download the arm study](Arm_Calculations_v0.30.zip)
+
 ## What can two receivers tell us without a known zero?
 
-[Section 19.3.9.1, page 282](On_the_Relational_Foundations_of_Physical_Reality_v0.29_Draft.pdf#page=282) asks whether two detectors with fixed gains and unknown offsets can explain three pairs of readings. For the synthetic pairs (2, 6), (6, 2) and (3, 4), the smallest feasible error per coordinate is **1/4**. At that threshold the gains must agree. Their common scale remains free at one delivered energy.
+[Section 19.3.9.1, page 282](On_the_Relational_Foundations_of_Physical_Reality_v0.30_Draft.pdf#page=282) asks whether two detectors with fixed gains and unknown offsets can explain three pairs of readings. For the synthetic pairs (2, 6), (6, 2) and (3, 4), the smallest feasible error per coordinate is **1/4**. At that threshold the gains must agree. Their common scale remains free at one delivered energy.
 
 A second, independently calibrated delivered energy can identify both gains if the first two splits differ and the offsets and gains stay fixed. These are conditional calibration results. The experiment to measure a shared gravitational coupling remains open.
 
@@ -32,7 +51,7 @@ Pages 280–283 compare a split energy transfer, a field and spin measurement an
 
 At one event, light travelling in any direction gives the same reading for two symmetric tensors that differ by a multiple of the metric. Nine specified directions recover the remaining components. Three pairs of clocks can supply the missing one if they probe the same tensor, in the same frame and at the same scale. The quadratic model can fit any nine readings at the chosen directions. It has to predict a **different direction** to face a test.
 
-Sections 16.30–16.39 (pp. 101–110) follow the comparison from thermal contact to pressure, curvature, exterior geometry and optical resolution. Section 19.3.6 (p. 278) distinguishes the energy sent from the energy received. Section 21.3.9 (p. 311) explains what independent readings could challenge these results.
+Sections 16.30–16.39 (pp. 101–110) follow the comparison from thermal contact to pressure, curvature, exterior geometry and optical resolution. Section 19.3.6 (p. 278) distinguishes the energy sent from the energy received. Section 21.3.9 (p. 326) explains what independent readings could challenge these results.
 
 [Lean sources and verification guide](source/observations/README.md) · [Clocks and curvature ZIP](Clocks_and_Curvature_v0.26_Public.zip) · [Synthetic controls](source/observations/bridge/controls.py)
 
@@ -40,7 +59,7 @@ Sections 16.30–16.39 (pp. 101–110) follow the comparison from thermal contac
 
 For a pair of opposite light directions, one set of nine shared readings predicts two further values. In the synthetic example on **page 113**, deviations of +0.03 and −0.03 fit separately at tolerance 0.01. No common tensor fits all eleven readings at this tolerance. The smallest possible uniform error is 297/24400, about 0.01217. A shared calibration error has a different effect from two freely adjustable offsets.
 
-Pages 111–116 apply a common error model to the sky, clock spacing, radiation and optical resolution. Page 279 tests two pulses under a bound on changing losses. Page 312 collects the proposed checks and their limitations.
+Pages 111–116 apply a common error model to the sky, clock spacing, radiation and optical resolution. Page 279 tests two pulses under a bound on changing losses. Page 327 collects the proposed checks and their limitations.
 
 [Reproduce these tests](source/finite/README.md) · [Finite precision ZIP](Finite_Precision_v0.27_Public.zip) · [Lean transcript](source/finite/verification.txt)
 
@@ -78,7 +97,7 @@ The [source and radiation study](supplements/source-exchange/README.md) derives 
 
 ## Find a result
 
-Pages 1–5 map the argument. Sections 21.3–21.3.12 (starting on p. 302) collect twenty-four conditional results and their proposed tests.
+Pages 1–5 map the argument. Sections 21.3–21.3.13 (starting on p. 317) collect twenty-six conditional results and their proposed tests.
 
 | Question | Paper | Code and evidence |
 | --- | --- | --- |
@@ -137,12 +156,14 @@ A single horizontal detector can support alignment even when two opposite orient
 
 ## Run a first check
 
-The [source directory](source/) matches the main 0.29 source archive. Each supplement has its own manifest. The quick checks below need Git and Python 3.10 or later with its standard library. The numerical and formal tests run without OKHAM services.
+The [source directory](source/) matches the main 0.30 source archive. Each supplement has its own manifest. The quick checks below need Git and Python 3.10 or later with its standard library. The numerical and formal tests run without OKHAM services.
 
 ```sh
 git clone --branch main --single-branch https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics.git foundations
 cd foundations
 sha256sum --quiet -c SHA256SUMS
+(cd readings/v0.30 && sha256sum --quiet -c SHA256SUMS)
+(cd source/arm && sha256sum --quiet -c SHA256SUMS && python3 -B identify.py && python3 -B revision.py && python3 -B square.py && python3 -I -S -B cube.py)
 (cd supplements/bsd-independent && sha256sum --quiet -c SHA256SUMS && python3 -E -B manin.py && python3 -E -B compare.py)
 (cd supplements/bsd-exactness && sha256sum --quiet -c SHA256SUMS)
 (cd supplements/equations && sha256sum --quiet -c SHA256SUMS)
@@ -160,7 +181,7 @@ The last line should read `PASS 8 independent synthetic comparisons`. See the [e
 
 ## Reproduce the numerical results
 
-Stay in `source/`. If you downloaded the main 0.29 ZIP instead, extract it into an empty directory and start there. Use Python 3.12 and the pinned dependencies. Installation requires access to the packages. The checks then run offline.
+Stay in `source/`. If you downloaded the main 0.30 ZIP instead, extract it into an empty directory and start there. Use Python 3.12 and the pinned dependencies. Installation requires access to the packages. The checks then run offline.
 
 ```sh
 python3.12 -m venv ../foundations-env
@@ -169,7 +190,7 @@ python3 -m pip install -r requirements.txt
 python3 -B reproduce.py
 ```
 
-Expect **58 successful commands**. The rational solver checks 711 systems across eight studies. Of these, 304 have a fixed value for the quantity tested, 398 leave it free and 9 have inconsistent constraints. The driver also checks numerical examples and selected proof records. It reports any use of its floating-point tolerance.
+Expect **62 successful commands**. The four arm controls cover exact transfer, rule revision, square coordinates and a numerical series comparison. See the [run report](source/controls-0.30.txt). The rational solver checks 711 systems across eight studies. Of these, 304 have a fixed value for the quantity tested, 398 leave it free and 9 have inconsistent constraints. The driver also checks numerical examples and selected proof records. It reports any use of its floating-point tolerance.
 
 For a fresh build of the [Lean proofs](source/README.md#check-the-formal-results) or the [paper](source/README.md#build-the-paper), follow the separate instructions. The particle study supplies aggregate results only. Its original trajectories and simulator are outside this supplement.
 
@@ -177,7 +198,7 @@ The [finite precision study](source/finite/README.md) adds 77 checked declaratio
 
 ## Cite and review
 
-The [0.28 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/ed01883e42cf3d058f954f82da30ba03c0ac040c) preserves the radiation and propulsion edition. The [0.27 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/ea2cfa6724ddd7cadaee1749195d9f33694c8524) preserves the finite precision edition. The [0.26 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/01871474e44c5e8b7520084b285727a36ccaba12) includes the original clock and curvature archive. The [0.25 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/5a8e8e3486d8bb0aa4f0bbb5fe9b75c15b1515fc) retains the earlier sources and supplements. Cite draft 0.29 with this commit and [CITATION.cff](CITATION.cff). The [Zenodo deposit of 0.23](https://doi.org/10.5281/zenodo.25843931) corresponds to the [earlier snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/701cac3067d43693da63e156c287d686852d0671). The companion [conductor-389 paper](https://doi.org/10.5281/zenodo.25727719) has its own DOI. To report a discrepancy, please include the section, input, command, software versions and observed output in a [GitHub issue](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/issues).
+The [0.29 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/a3f70b14e8b319b7012460fb1ec754f8162f6d48) preserves the preceding article and its six-page arm appendix. The [0.28 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/ed01883e42cf3d058f954f82da30ba03c0ac040c) preserves the radiation and propulsion edition. The [0.27 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/ea2cfa6724ddd7cadaee1749195d9f33694c8524) preserves the finite precision edition. The [0.26 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/01871474e44c5e8b7520084b285727a36ccaba12) includes the original clock and curvature archive. The [0.25 snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/5a8e8e3486d8bb0aa4f0bbb5fe9b75c15b1515fc) retains the earlier sources and supplements. Cite draft 0.30 with this commit and [CITATION.cff](CITATION.cff). The [Zenodo deposit of 0.23](https://doi.org/10.5281/zenodo.25843931) corresponds to the [earlier snapshot](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/tree/701cac3067d43693da63e156c287d686852d0671). The companion [conductor-389 paper](https://doi.org/10.5281/zenodo.25727719) has its own DOI. To report a discrepancy, please include the section, input, command, software versions and observed output in a [GitHub issue](https://github.com/Okham-org/Operational-Unification-of-Gravity-Electromagnetism-and-Quantum-Dynamics/issues).
 
 OKHAM contributed symbolic calculations and model comparisons. OpenAI Codex assisted with analysis, literature review, formalization, numerical checks and preparation. The author retains responsibility for the content.
 

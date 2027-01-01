@@ -96,6 +96,9 @@ def run(folder):
     for study in ("controls", "torque", "flight"):
         check(f"radiation/{study}.py", reference=f"radiation/{study}.txt")
     print("Radiation, torque, finite tides and propulsion checks passed.")
+    for study in ("identify", "revision", "square", "cube"):
+        check(f"arm/{study}.py")
+    print("Transfer, revision, harmonic and arm arithmetic checks passed.")
     print(f"PASS {count} commands. Formal compilation and machine-dependent benchmarks are separate.")
 
 

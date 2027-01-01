@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "01-foundations",
+    "a": 1,
+    "b": 45,
+    "title": "What can a measurement preserve?"
+  },
+  {
+    "slug": "02-clock-geometry",
+    "a": 46,
+    "b": 84,
+    "title": "Geometry from relative clock rates"
+  },
+  {
+    "slug": "03-gravity",
+    "a": 85,
+    "b": 120,
+    "title": "Gravity, pressure and curvature"
+  },
+  {
+    "slug": "04-interference",
+    "a": 121,
+    "b": 143,
+    "title": "Energy exchange and interference"
+  },
+  {
+    "slug": "05-dynamics",
+    "a": 144,
+    "b": 180,
+    "title": "When the state acts on its source"
+  },
+  {
+    "slug": "06-gravitational-scale",
+    "a": 181,
+    "b": 203,
+    "title": "Recovering a gravitational coupling"
+  },
+  {
+    "slug": "07-observations",
+    "a": 204,
+    "b": 230,
+    "title": "From mechanics to the Planck scale"
+  },
+  {
+    "slug": "08-optics",
+    "a": 231,
+    "b": 266,
+    "title": "Optical paths and thermal response"
+  },
+  {
+    "slug": "09-predictions",
+    "a": 267,
+    "b": 298,
+    "title": "What would challenge the model?"
+  },
+  {
+    "slug": "10-arm",
+    "a": 299,
+    "b": 313,
+    "title": "The arm as a calculator"
+  },
+  {
+    "slug": "11-review",
+    "a": 314,
+    "b": 349,
+    "title": "Which claims survive a new test?"
+  },
+  {
+    "slug": "12-evidence",
+    "a": 350,
+    "b": 377,
+    "title": "How to check the results"
+  }
+]

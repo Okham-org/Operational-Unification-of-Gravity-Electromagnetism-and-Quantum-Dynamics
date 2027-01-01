@@ -1,0 +1,16 @@
+711 rational systems across eight studies. 304 fixed, 398 free, 9 inconsistent.
+36 further tests reversed the order of the equations.
+  em.txt agrees to relative tolerance 1e-12
+Examples, finite controls, interferometry, resolution and precision passed.
+Dynamics, reconstruction, tensor calculations and proof inventories passed.
+Geometry, compatibility, scaling and phase controls passed.
+Joint field and clock calculations passed. The combined records are synthetic.
+Source response, clock and mathematical comparisons passed.
+Clock reference table and six gravity controls passed.
+Clock sum 7. Both tensors predict 127/9 in the reserved direction.
+Radiation at r = 7. Curvature ratios 2 and 6. Surface comparison 6/7.
+PASS synthetic clock and curvature comparisons
+Finite resolution, shared calibration, optics and pulse controls passed.
+Radiation, torque, finite tides and propulsion checks passed.
+Transfer, revision, harmonic and arm arithmetic checks passed.
+PASS 62 commands. Formal compilation and machine-dependent benchmarks are separate.
